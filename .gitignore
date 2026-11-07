@@ -1,0 +1,16 @@
+# secrets
+groq_key.txt
+.env
+
+# environment and caches
+env/
+__pycache__/
+
+# generated at runtime
+logs/
+stt_input/
+tts_output/
+piper_models/
+
+# editor settings
+.vscode/

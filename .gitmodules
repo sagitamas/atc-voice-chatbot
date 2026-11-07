@@ -1,0 +1,4 @@
+[submodule "bluesky"]
+	path = bluesky
+	url = https://github.com/sagitamas/bluesky.git
+	branch = atc-voice-chatbot
