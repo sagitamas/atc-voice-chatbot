@@ -24,13 +24,13 @@ ATC_VOCAB = ("ATC radio instruction. Climb, descend and maintain flight level, "
 
 @dataclass
 class Transcript:
-    text: str = ""
-    backend: str = ""
-    model: str = ""
-    latency_ms: int = 0
-    duration_s: float = 0.0
-    radio: dict | None = None # RadioChannel parameters applied before transcription
-    error: str | None = None
+    text: str = "" # the heard text
+    backend: str = "" # the backend that produced it e.g. "groq"
+    model: str = "" # exact model name
+    latency_ms: int = 0 # the time it took to transcribe, in milliseconds 
+    duration_s: float = 0.0 # the duration of the audio, in seconds
+    radio: dict | None = None # RadioChannel parameters applied before transcription, 
+    error: str | None = None # why there is no text: empty or too quiet, API error
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -55,11 +55,13 @@ def speech_problem(wav_bytes: bytes, min_level: float = 0.005, min_duration_s: f
 
 
 def written_callsign(callsign: str) -> str:
-    """As Whisper writes it: 'WZZ9655' -> 'Wizz Air 9655', 'RYR69TW' -> 'Ryanair 69TW'."""
+    """As model writes it: 'WZZ9655' -> 'Wizz Air 9655', 'RYR69TW' -> 'Ryanair 69TW'."""
     cs = callsign.upper().strip()
     m = re.match(r"^([A-Z]{2,3})(\d+[A-Z]*)$", cs)
-    return f"{TELEPHONY.get(m[1], m[1])} {m[2]}" if m else cs
-
+    if not m:
+        return cs
+    name = TELEPHONY.get(m[1])
+    return f"{name.title() if name else m[1]} {m[2]}"
 
 def build_prompt(callsigns: list[str] | None = None) -> str:
     """
