@@ -17,10 +17,7 @@ def extract_json(raw: str) -> dict:
 
 def validate_commands(commands, allowed, warnings: list) -> list:
     """
-    Keeps the commands whose type is in `allowed` (the role's command types) and whose value is
-    plausible; the others are dropped with a warning.
-    ALT / HDG / SPD: integer values for BlueSky. FREQ: a radio frequency "120.380" (the pilot
-    tunes the radio - not a BlueSky command).
+    Keeps the commands whose type is in `allowed` (the role's command types), the others are dropped with a warning.
     """
     valid = []
     if not isinstance(commands, list):
@@ -86,7 +83,6 @@ class LLMEngine:
                  role: Role | None = None, client=None):
         """
         role: the default role of this engine (PilotRole if not given).
-        client: a Groq-compatible client; tests can pass a fake one (no network needed).
         """
         if client is None:
             from groq import Groq
