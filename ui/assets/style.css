@@ -1,0 +1,336 @@
+/* Dark theme for the controller UI (Dash loads every file in ui/assets/ automatically) */
+
+:root {
+  --bg: #0d1117;
+  --panel: #151b23;
+  --panel-2: #1b2330;
+  --border: #283241;
+  --border-strong: #3a4656;
+  --text: #e6edf3;
+  --muted: #8b98a8;
+  --faint: #5d6876;
+  --primary: #4ea1ff;
+  --primary-strong: #2f81f7;
+  --ok: #3fb950;
+  --warn: #d29922;
+  --orange: #e3873b;
+  --error: #f85149;
+  --code-bg: #0a0e13;
+  --radius: 10px;
+}
+
+/* Dash 4 components (dropdown, checklist, input) take their colours from these variables.
+   They are defined on :root by Dash; redefining them on body makes everything inside inherit ours. */
+body {
+  --Dash-Fill-Inverse-Strong: var(--panel-2);
+  --Dash-Text-Primary: var(--text);
+  --Dash-Text-Strong: var(--text);
+  --Dash-Text-Weak: var(--muted);
+  --Dash-Text-Disabled: var(--faint);
+  --Dash-Stroke-Strong: var(--border-strong);
+  --Dash-Stroke-Weak: var(--border);
+  --Dash-Fill-Interactive-Strong: var(--primary);
+  --Dash-Fill-Interactive-Weak: rgba(78, 161, 255, 0.08);
+  --Dash-Fill-Primary-Hover: rgba(255, 255, 255, 0.05);
+  --Dash-Fill-Primary-Active: rgba(255, 255, 255, 0.09);
+  --Dash-Fill-Disabled: rgba(255, 255, 255, 0.04);
+  --Dash-Shading-Strong: rgba(0, 0, 0, 0.6);
+  --Dash-Shading-Weak: rgba(0, 0, 0, 0.4);
+  --Dash-Tooltip-Background-Color: var(--panel-2);
+  --Dash-Tooltip-Border-Color: var(--border-strong);
+
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+a { color: var(--primary); }
+
+/* ── Top bar & navigation ─────────────────────────────── */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 10px 24px;
+  background: rgba(13, 17, 23, 0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border);
+}
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 16px; }
+.brand .logo {
+  display: inline-grid; place-items: center;
+  width: 30px; height: 30px; border-radius: 8px;
+  background: linear-gradient(135deg, var(--primary-strong), #1f4f8f);
+  font-size: 16px;
+}
+.nav { display: flex; gap: 4px; flex: 1; flex-wrap: wrap; }
+.nav-link {
+  padding: 7px 14px;
+  border-radius: 8px;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+}
+.nav-link:hover { color: var(--text); background: rgba(255, 255, 255, 0.05); }
+.nav-link.active { color: var(--text); background: var(--panel-2); box-shadow: inset 0 -2px 0 var(--primary); }
+.topbar-right { display: flex; align-items: center; gap: 10px; }
+
+.pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.pill.ok { color: var(--ok); border-color: rgba(63, 185, 80, 0.35); background: rgba(63, 185, 80, 0.08); }
+.pill.error { color: var(--error); border-color: rgba(248, 81, 73, 0.35); background: rgba(248, 81, 73, 0.08); }
+.pill.warn { color: var(--warn); border-color: rgba(210, 153, 34, 0.45); background: rgba(210, 153, 34, 0.10); }
+.quit-msg { color: var(--error); text-align: center; }
+.quit-msg:empty { display: none; }
+
+/* ── Page ─────────────────────────────────────────────── */
+.page { max-width: 1200px; margin: 0 auto; padding: 20px 24px 40px; }
+.page-header { margin: 4px 0 18px; }
+.page-header h1 { margin: 0; font-size: 24px; font-weight: 600; }
+.page-header p { margin: 4px 0 0; color: var(--muted); }
+.page-header p:empty { display: none; }
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+.card h2 {
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+.card h3 {
+  margin: 18px 0 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--faint);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.card-title-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.card-title-row h2 { margin-bottom: 12px; }
+
+.grid-2 { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 16px; }
+.grid-2 .col { min-width: 0; }
+.grid-2 .card { margin-bottom: 16px; }
+@media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+
+.row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.hint { color: var(--muted); font-size: 13px; margin-top: 8px; }
+.muted { color: var(--muted); }
+.warn-text { color: var(--warn); }
+.placeholder {
+  padding: 22px;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius);
+  color: var(--muted);
+  text-align: center;
+}
+.placeholder.error { color: var(--error); border-color: rgba(248, 81, 73, 0.4); }
+
+/* ── Controls ─────────────────────────────────────────── */
+.btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--panel-2);
+  color: var(--text);
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn:hover { border-color: var(--primary); }
+.btn:disabled { opacity: 0.45; cursor: default; border-color: var(--border-strong); }
+.btn.primary { background: var(--primary-strong); border-color: var(--primary-strong); color: #fff; font-weight: 600; }
+.btn.primary:hover { background: var(--primary); }
+.btn.danger { color: var(--error); border-color: rgba(248, 81, 73, 0.5); background: transparent; }
+.btn.small { padding: 5px 12px; font-size: 13px; }
+.btn.record { min-width: 150px; }
+.btn.record.on {
+  background: var(--error);
+  border-color: var(--error);
+  color: #fff;
+  animation: pulse 1.2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(248, 81, 73, 0.55); }
+  50% { box-shadow: 0 0 0 7px rgba(248, 81, 73, 0); }
+}
+
+.dd { min-width: 200px; }
+.dd.search-wide { flex: 1; min-width: 280px; }
+.dd.model { flex: 1; min-width: 260px; }
+.dd.aircraft { flex: 1; min-width: 240px; }
+
+.opts { color: var(--text); }
+.opts label { margin-right: 18px; cursor: pointer; }
+.addressee-row { margin-top: 12px; }
+
+/* ── Traffic page: aircraft details ───────────────────── */
+.ac-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.ac-callsign { font-family: Consolas, "Cascadia Mono", monospace; font-size: 30px; font-weight: 700; letter-spacing: 0.04em; }
+.ac-spoken { font-size: 17px; color: var(--primary); margin-top: 2px; }
+.ac-airline { color: var(--muted); margin-top: 4px; font-size: 14px; }
+.badges { display: flex; gap: 6px; flex-wrap: wrap; }
+.badge {
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  background: var(--panel-2);
+  border: 1px solid var(--border-strong);
+  font-family: Consolas, monospace;
+}
+.badge.warn { color: var(--orange); border-color: rgba(227, 135, 59, 0.5); }
+.badge.info { color: var(--primary); border-color: rgba(78, 161, 255, 0.45); font-family: inherit; }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.tile {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.tile-label { font-size: 12px; color: var(--muted); }
+.tile-value { font-size: 22px; font-weight: 600; font-family: Consolas, "Cascadia Mono", monospace; margin-top: 2px; }
+.tile-sub { font-size: 12.5px; color: var(--faint); min-height: 1.2em; }
+.tile.moving { border-color: rgba(78, 161, 255, 0.55); }
+.tile.moving .tile-value { color: var(--primary); }
+.tile.moving .tile-sub { color: var(--primary); }
+
+/* ── Traffic page: table ──────────────────────────────── */
+.table-wrap { overflow-x: auto; }
+.traffic-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.traffic-table th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 12px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+.traffic-table td { padding: 7px 10px; border-bottom: 1px solid rgba(40, 50, 65, 0.6); white-space: nowrap; }
+.traffic-table tbody tr { cursor: pointer; }
+.traffic-table tbody tr:hover { background: rgba(255, 255, 255, 0.04); }
+.traffic-table tr.selected { background: rgba(78, 161, 255, 0.12); box-shadow: inset 3px 0 0 var(--primary); }
+.traffic-table tr.conflict td:first-child { color: var(--orange); }
+.mono { font-family: Consolas, "Cascadia Mono", monospace; }
+.strong { font-weight: 600; }
+.accent { color: var(--primary); }
+
+/* ── Addressed aircraft (Push-to-talk pilot) ──────────── */
+.target { font-size: 14px; margin-bottom: 8px; }
+.target.ok { color: var(--primary); }
+.target.warn { color: var(--warn); }
+.target.error { color: var(--error); }
+.target .sub { color: var(--muted); margin-top: 2px; font-family: Consolas, monospace; font-size: 12.5px; }
+
+/* ── Push-to-talk page ────────────────────────────────── */
+.ptt-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 210px;
+  border-radius: 14px;
+  border: 2px dashed var(--border-strong);
+  background: var(--panel-2);
+  cursor: pointer;
+  user-select: none;
+  touch-action: none;
+  transition: background 0.12s, border-color 0.12s, transform 0.08s;
+  outline: none;
+}
+.ptt-button:hover { border-color: var(--primary); }
+.ptt-icon { font-size: 44px; line-height: 1; }
+.ptt-label { font-size: 18px; font-weight: 700; letter-spacing: 0.06em; }
+.ptt-sub { color: var(--muted); font-size: 13px; }
+.ptt-label .on, .ptt-label .busy { display: none; }
+
+.ptt-button.on {
+  border: 2px solid var(--error);
+  background: rgba(248, 81, 73, 0.14);
+  transform: scale(0.99);
+  animation: ptt-glow 1.1s infinite;
+}
+.ptt-button.on .ptt-label { color: var(--error); }
+.ptt-button.on .ptt-label .idle { display: none; }
+.ptt-button.on .ptt-label .on { display: inline; }
+.ptt-button.on .ptt-sub { visibility: hidden; }
+@keyframes ptt-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(248, 81, 73, 0.45); }
+  50% { box-shadow: 0 0 0 10px rgba(248, 81, 73, 0); }
+}
+
+.ptt-button.busy { border: 2px solid var(--primary); background: rgba(78, 161, 255, 0.10); cursor: progress; }
+.ptt-button.busy .ptt-label { color: var(--primary); }
+.ptt-button.busy .ptt-label .idle { display: none; }
+.ptt-button.busy .ptt-label .busy { display: inline; }
+.ptt-button.busy .ptt-sub { visibility: hidden; }
+
+.ptt-button.refused { border-color: var(--warn); }
+.ptt-status { text-align: center; min-height: 1.4em; }
+.ptt-opts { margin-top: 12px; }
+.monitor { max-height: 360px; overflow-y: auto; }
+.dd.speed { width: 200px; }
+.ok-text { color: var(--ok); }
+.audio-row { margin-top: 12px; }
+.dd.audio { flex: 1; min-width: 240px; }
+.stt-row .label, .row .label { color: var(--muted); font-size: 14px; }
+
+/* exchanges */
+.ex-line { display: flex; gap: 10px; align-items: baseline; margin: 6px 0; }
+.who {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 2px 7px;
+  border-radius: 5px;
+  flex: none;
+}
+.who.atc { color: #9ecbff; background: rgba(78, 161, 255, 0.12); }
+.who.pilot { color: #7ee2a1; background: rgba(63, 185, 80, 0.12); }
+.said { font-size: 17px; }
+.readback-text { font-size: 19px; }
+.error-text { color: var(--error); }
+.ex-meta { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 10px; color: var(--muted); font-size: 13px; }
+.status-chip { font-weight: 700; letter-spacing: 0.03em; }
+
+.log-entry {
+  display: flex;
+  gap: 14px;
+  padding: 9px 2px;
+  border-bottom: 1px solid rgba(40, 50, 65, 0.6);
+  font-size: 14px;
+}
+.log-entry:last-child { border-bottom: none; }
+.log-time { color: var(--faint); font-family: Consolas, monospace; font-size: 12.5px; padding-top: 2px; flex: none; }
+.log-body > div { margin: 1px 0; }
+.log-body .who { margin-right: 6px; font-size: 10.5px; padding: 1px 6px; }
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 6px; }
+::-webkit-scrollbar-track { background: transparent; }

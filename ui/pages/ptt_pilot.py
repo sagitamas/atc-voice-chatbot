@@ -1,0 +1,196 @@
+"""
+push to talk pilot page: you are the pilot, the AI controller answers
+"""
+from datetime import datetime
+import dash
+from dash import Input, Output, State, callback, dcc, html
+from dash.exceptions import PreventUpdate
+from ui.components import STATUS_COLORS, page_header, placeholder, target_view
+from ui.controls import audio_output_control, model_dropdown, register_voice_callbacks
+from ui.state import get_session
+
+dash.register_page(__name__, path="/push-to-talk", name="Push-to-talk pilot",
+                   title="Push-to-talk pilot - ATC pilot simulator", order=2)
+
+READY = "Ready - hold Space (or the button) and speak; release to transmit."
+
+
+def layout(**_):
+    s = get_session()
+    return html.Div([
+        page_header("Push-to-talk pilot", "Hold Space while you speak, release it to transmit - "
+                                          "the transcript, the pilot's readback and the command follow automatically."),
+        html.Div(className="grid-2", children=[
+            html.Div(className="col", children=[
+                html.Section(className="card ptt-card", children=[
+                    html.H2("Transmit"),
+                    html.Div(id="ptt-button", className="ptt-button", role="button", tabIndex="-1", **{"data-ptt": "ptt"},
+                             children=[
+                                 html.Div("🎙", className="ptt-icon"),
+                                 html.Div(className="ptt-label", children=[
+                                     html.Span("HOLD SPACE TO TALK", className="idle"),
+                                     html.Span("● TRANSMITTING - release to send", className="on"),
+                                     html.Span("PROCESSING…", className="busy"),
+                                 ]),
+                                 html.Div("or hold this button", className="ptt-sub"),
+                             ]),
+                    html.Div(READY, id="ptt-status", className="hint ptt-status"),
+                ]),
+                html.Section(className="card", children=[
+                    html.H2("Settings"),
+                    html.Div(className="row", children=[html.Span("Speech model:", className="label"),
+                                                        model_dropdown("ptt")]),
+                    dcc.Checklist(id="ptt-opts", inline=True, className="opts ptt-opts", value=["tts", "exec"],
+                                  options=[{"label": "Read aloud (TTS)", "value": "tts"},
+                                           {"label": "Execute in BlueSky", "value": "exec"}]),
+                    audio_output_control("ptt"),
+                ]),
+            ]),
+            html.Div(className="col", children=[
+                html.Section(className="card response-card", children=[
+                    html.H2("Last exchange"),
+                    html.Div(id="ptt-last", children=last_view(s.radio_log[0] if s.radio_log else None)),
+                ]),
+            ]),
+        ]),
+        html.Section(className="card", children=[
+            html.Div(className="card-title-row", children=[
+                html.H2("Radio log"),
+                html.Button("Clear", id="ptt-clear", className="btn secondary small"),
+            ]),
+            html.Div(id="ptt-log", children=radio_log_view(s.radio_log)),
+        ]),
+        dcc.Store(id="ptt-down"), # set by app.js when Space / the button is pressed
+        dcc.Store(id="ptt-up"), # and released
+    ])
+
+
+# Views
+def _commands(e: dict) -> str:
+    return "; ".join(e.get("executed") or []) or "-"
+
+
+def last_view(e: dict | None):
+    if not e:
+        return placeholder("Nothing transmitted yet.")
+    status = e.get("status")
+    return html.Div([
+        html.Div(className="ex-line", children=[html.Span("ATC", className="who atc"),
+                                                html.Span(e["transcript"] or "(no transcript)", className="said")]),
+        html.Div(e["target"], className=e["target_cls"]),
+        html.Div(className="ex-line", children=[
+            html.Span("PILOT", className="who pilot"),
+            html.Span(e.get("readback") or e.get("error") or "(no answer)",
+                      className="said readback-text" if e.get("readback") else "said error-text"),
+        ]),
+        html.Div(className="ex-meta", children=[
+            html.Span(status or "no answer", className="status-chip",
+                      style={"color": STATUS_COLORS.get(status, "#8b98a8")}),
+            html.Span(f"Sent to BlueSky: {_commands(e)}"),
+            html.Span(e["timing"]),
+        ]),
+    ])
+
+
+def radio_log_view(log: list[dict]):
+    if not log:
+        return placeholder("The exchanges will appear here (newest first).")
+    rows = []
+    for e in log:
+        status = e.get("status")
+        rows.append(html.Div(className="log-entry", children=[
+            html.Span(e["time"], className="log-time"),
+            html.Div(className="log-body", children=[
+                html.Div([html.Span("ATC ", className="who atc"), e["transcript"] or "(no transcript)"]),
+                html.Div([html.Span("PILOT ", className="who pilot"),
+                          e.get("readback") or html.Span(e.get("error") or "(no answer)", className="error-text"),
+                          html.Span(f"  [{status}]" if status else "", style={"color": STATUS_COLORS.get(status)}),
+                          html.Span(f"  → {e['callsign']}: {_commands(e)}" if e.get("callsign") else "",
+                                    className="muted")]),
+            ]),
+        ]))
+    return rows
+
+
+# Callbacks
+register_voice_callbacks("ptt", status_id="ptt-status")
+
+
+@callback(Output("ptt-status", "children"), Output("ptt-button", "className"),
+          Input("ptt-down", "data"), prevent_initial_call=True)
+def ptt_down(data):
+    """Space / button pressed: start recording (unless busy)."""
+    reason = get_session().ptt_start((data or {}).get("seq", 0))
+    if reason == "":
+        raise PreventUpdate  # its release already arrived: nothing to record
+    if reason:
+        return reason, "ptt-button refused"
+    return "● Transmitting… release Space to send.", "ptt-button on"
+
+
+@callback(Output("ptt-status", "children", allow_duplicate=True),
+          Output("ptt-last", "children"), Output("ptt-log", "children"),
+          Input("ptt-up", "data"),
+          State("ptt-model", "value"), State("ptt-opts", "value"),
+          running=[(Output("ptt-button", "className"), "ptt-button busy", "ptt-button")],
+          prevent_initial_call=True)
+def ptt_up(data, model_key, opts):
+    """Space / button released: stop recording, then transcript -> pilot -> readback + command."""
+    s = get_session()
+    opts = opts or []
+    recording = s.ptt_stop((data or {}).get("seq", 0))
+    if recording is None:
+        raise PreventUpdate # this press did not start a recording (it was refused)
+    wav, dur = recording
+
+    entry = {"time": datetime.now().strftime("%H:%M:%S"), "transcript": "", "callsign": None,
+             "target": "Addressed: -", "target_cls": "target muted", "status": None, "readback": "",
+             "executed": [], "error": None, "timing": ""}
+    t = _transcribe(s, wav, dur, model_key, entry)
+    if t is not None:
+        _ask_pilot(s, t, entry, opts)
+    s.add_exchange(entry)
+    status = READY if t is not None else f"Not transmitted: {entry['error']}"
+    return status, last_view(entry), radio_log_view(s.radio_log)
+
+
+def _transcribe(s, wav: bytes, dur: float, model_key: str, entry: dict):
+    """Step 1: the transcript (None if there is none - the reason goes into entry['error'])."""
+    t = s.transcribe_recording(wav, dur, model_key)
+    entry["timing"] = f"{dur:.1f} s audio · STT {t.latency_ms} ms"
+    if t.error or not t.text:
+        entry["error"] = t.error or "Empty transcript"
+        s.log(f"[PTT] {entry['error']}")
+        return None
+    entry["transcript"] = t.text
+    s.log(f"[PTT] ATC: {t.text}  (STT {t.latency_ms} ms)")
+    return t
+
+
+def _ask_pilot(s, t, entry: dict, opts):
+    """Step 2: addressee -> LLM pilot -> command; the readback is played in the background."""
+    with s.lock:
+        r = s.app.handle(t.text, speak=False, execute="exec" in opts, transcript=t)
+    entry["target"], entry["target_cls"], _, method = target_view(r)
+    entry["callsign"], entry["executed"] = r.get("callsign"), r["executed"]
+    if r.get("callsign"):
+        s.log(f"[PTT] Addressed: {r['callsign']} ({method})")
+    resp = r.get("response")
+    if not resp:
+        entry["error"] = r.get("error")
+        s.log(f"[PTT] No answer: {r.get('error')}")
+        return
+    entry.update(status=resp["status"], readback=resp["readback"], error=resp.get("error"))
+    entry["timing"] += f" · pilot {resp['latency_ms']} ms"
+    s.log(f"[PTT] Pilot: {resp['readback']}  [{resp['status']}]"
+          + (f"  BlueSky: {'; '.join(r['executed'])}" if r["executed"] else ""))
+    tts_text = (r.get("output") or {}).get("tts_text")
+    if "tts" in opts and tts_text:
+        s.speak_in_background(tts_text)
+
+
+@callback(Output("ptt-log", "children", allow_duplicate=True), Output("ptt-last", "children", allow_duplicate=True),
+          Input("ptt-clear", "n_clicks"), prevent_initial_call=True)
+def clear_log(_):
+    get_session().radio_log.clear()
+    return radio_log_view([]), last_view(None)
