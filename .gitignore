@@ -11,6 +11,7 @@ logs/
 stt_input/
 tts_output/
 piper_models/
+documentation/
 
 # editor settings
 .vscode/
