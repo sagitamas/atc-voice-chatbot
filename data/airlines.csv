@@ -1,0 +1,5240 @@
+icao,telephony,name,active
+AAA,ANSETT,Ansett Australia,Y
+AAB,ABG,Abelag Aviation,N
+AAC,ARMYAIR,Army Air Corps,N
+AAD,SUNRISE,Aero Aviation Centre Ltd.,N
+AAF,AIGLE AZUR,Aigle Azur,Y
+AAG,ATLANTIC,Air Atlantique,N
+AAH,ALOHA,Aloha Airlines,Y
+AAI,BOREALIS,Air Aurora,N
+AAJ,AIR ALMA,Air Alma,N
+AAK,ALASKA ISLAND,Alaska Island Air,N
+AAL,AMERICAN,American Airlines,Y
+AAM,AM CORP,Aviation Management Corporation,N
+AAN,AMSTEL,Amsterdam Airlines,Y
+AAO,ATLANTIS AIR,Atlantis Airlines (USA),N
+AAP,AEROVISTA GROUP,Aerovista Airlines,N
+AAQ,COPTERLINE,Copterline,Y
+AAR,ASIANA,Asiana Airlines,Y
+AAS,AL-AAS,Askari Aviation,Y
+AAU,AUSTASIA,Australia Asia Airlines,N
+AAV,ASTRO-PHIL,Astro Air International,N
+AAW,AFRIQIYAH,Afriqiyah Airways,Y
+AAX,AFREX,Afric'air Express,N
+AAY,ALLEGIANT,Allegiant Air,Y
+AAZ,ANGUS,Angus Aviation,N
+ABA,ARTEM-AVIA,Artem-Avia,N
+ABB,AFRICAN BUSINESS-,African Business and Transportations,N
+ABD,ATLANTA,Air Atlanta Icelandic,Y
+ABE,ABAN,Aban Air,n
+ABF,SKYWINGS,Aerial Oy,N
+ABG,ABAKAN-AVIA,Abakan-Avia,N
+ABJ,Abaet,Abaet,N
+ABK,ALBERTA CITYLINK,Alberta Citylink,N
+ABL,Air Busan,Air Busan,Y
+ABM,ALBATROS ESPANA,Aero Albatros,N
+ABO,AEROEXPRESO,APSA Colombia,N
+ABP,BAIR,Aba Air,N
+ABQ,PAKBLUE,Airblue,Y
+ABR,CONTRACT,Air Contractors,N
+ABS,ATHABASKA,Transwest Air,Y
+ABT,AIR BROUSSE,Air Brousse,N
+ABU,AEROBUENO,Aerovias Bueno,N
+ABV,ANTRAK,Antrak Air,N
+ABW,AIRBRIDGE CARGO,AirBridge Cargo,N
+ABX,ABEX,Airborne Express,N
+ABY,ARABIA,Air Arabia,Y
+ABZ,ATA-BRAZIL,ATA Brasil,N
+ACA,AIR CANADA,Air Canada,Y
+ACD,ACADEMY,Academy Airlines,N
+ACE,Fastcargo,Race Cargo Airlines,N
+ACF,FORCAN,Centro de Formacion Aeronautica de Canarias,N
+ACG,AIR PARTNER,Air Partner,N
+ACI,AIRCALIN,Air Caledonie International,Y
+ACK,ACK AIR,Nantucket Airlines,N
+ACL,ITALI,Itali Airlines,N
+ACM,WEST CAL,Air Caledonia,N
+ACN,AEROCENTRO,Central American Airlines,N
+ACO,AERO COMONDU,Aero Comondu,N
+ACP,ASTRAL CARGO,Astral Aviation,Y
+ACQ,AERO CONTINENTE,Nuevo Continente,N
+ACR,Escuela de Formacion de Pioltos Privados de Avion,Aerocenter,N
+ACU,AFRISPIRIT,Air Cargo Transportation System,N
+ACW,AIR CADET,Royal Air Force,N
+ACX,PARAIR,Air Charters,N
+ACY,ATLAS CARGOLINES,Atlas Cargo Lines,N
+ADA,AUSCAL,Airservices Australia,N
+ADB,ANTONOV BUREAU,Antonov Airlines,N
+ADC,ATLAN-DOMINICAN,Air Atlantic Dominicana,N
+ADE,ADA AIR,Ada Air,Y
+ADG,AEREA TRAINING,Aerea Flying Training Organization,N
+ADH,HERON,Air One,Y
+ADI,AUDELI,Audeli Air,N
+ADJ,ABICAR,Abicar,N
+ADK,ADCO,ADC Airlines,N
+ADL,COTSWOLD,Aero Dynamics,N
+ADM,DOMINAIR,Aerolineas Dominicanas,N
+ADN,AERODIENST,Aerodienst GmbH,N
+ADO,AIR DO,Hokkaido International Airlines,Y
+ADP,AERODIPLOMATIC,Aerodiplomatic,N
+ADQ,AIR DATA,Avion Taxi,N
+ADR,ADRIA,Adria Airways,Y
+ADS,SONORAV,Aviones de Sonora,N
+ADT,AIR DORVAL,Air Dorval,N
+ADU,AIRDEAL,Airdeal Oy,N
+ADV,ADVANCE,Advance Air Charters,N
+ADW,AIR ANDAMAN,Air Andaman,N
+ADX,ANDAX,Anderson Aviation,N
+ADY,AERODYNE,Aerodyne,N
+AEA,EUROPA,Air Europa,Y
+AEB,AEROBEN,Aero Benin,Y
+AEC,Aerovias Del Cesar,Aerocesar,N
+AEE,AEGEAN,Aegean Airlines,Y
+AEG,FUMIGACIONES SAM,Aerofumigaciones Sam,N
+AEH,Avex,Aviaexpress,N
+AEI,INTERAM,Aeroexpreso Interamericano,N
+AEJ,KHAKI EXPRESS,Air Express,N
+AEK,AEROCON,Aerocon,N
+AEL,AIR EUROPE,Air Europe,Y
+AEM,AEROMADRID,Aero Madrid,N
+AEO,AERO OCCIDENTE,Aeroservicios Ejecutivos Del Occidente,N
+AEP,AEROTEC,Aerotec,N
+AEQ,LUNA,Air Express,N
+AER,ACE AIR,Alaska Central Express,Y
+AES,ACES,ACES Colombia,Y
+AET,AEROTHAI,Aeronautical Radio of Thailand,N
+AEU,FLYSTAR,Astraeus,Y
+AEV,AEROVENTAS,Aeroventas,N
+AEW,AEROSVIT,Aerosvit Airlines,Y
+AEX,AVCO,Airway Express,N
+AEY,AIR ITALY,Air Italy,Y
+AEZ,AERIAL TRANZ,Aerial Transit Company,N
+AFA,BLUE ALFA,Alfa Air,N
+AFB,AMERICAN FALCON,American Falcon,N
+AFC,AFRICAN WEST,African West Air,N
+AFD,AIRFED,Panorama Flight Service,N
+AFE,AIRFAST,Airfast Indonesia,N
+AFG,ARIANA,Ariana Afghan Airlines,Y
+AFH,FECTO,Air Fecteau,N
+AFI,AFRICAWORLD,Africaone,N
+AFJ,JAMBO,Alliance,N
+AFK,AFRICA LINKS,Africa Air Links,N
+AFL,AEROFLOT,Aeroflot Russian Airlines,Y
+AFO,AERO EMPRESA,Aero Empresa Mexicana,N
+AFP,PORTUGUESE AIR FORCE,Portuguese Air Force,N
+AFQ,ALBA,Alba Servizi Aerotrasporti,N
+AFR,AIRFRANS,Air France,Y
+AFV,AFRIQUE VACANCE,Air Afrique Vacancies,N
+AFW,AFRAIR,Afrique Regional Airways,N
+AFY,AFRICA CHARTERED,Africa Chartered Services,N
+AFZ,AFREIGHT,Africa Freight Services,N
+AGC,AGRICO,Arab Agricultural Aviation Company,N
+AGE,AEROANGEL,Servicios Aereos de Los Angeles,N
+AGF,ATLANTIC GULF,Atlantic Gulf Airlines,N
+AGG,ALGOMA,Algoma Airways,N
+AGH,ALTAGNA,Altagna,N
+AGM,AIR GUAM,Air Guam,N
+AGN,GOLF NOVEMBER,Air Gabon,N
+AGO,ANGOLA CHARTER,Angola Air Charter,N
+AGP,AIR TARA,AERFI Group,N
+AGQ,GALASERVICE,Aerogala,N
+AGR,AGRICULTURE,United States Department Of Agriculture,N
+AGT,AMADEUS,Amadeus Global Travel Distribution,N
+AGU,SARMA,Angara Airlines,N
+AGV,AIR GLACIERS,Air Glaciers,Y
+AGW,AERO GAMBIA,Aero Gambia,N
+AGX,GENEX,Aviogenex,Y
+AGY,FLIGHT GROUP,Aero Flight Service,N
+AGZ,AGROLET,Agrolet-Mci,N
+AHA,AIR ALPHA,Air Alpha Greenland,N
+AHC,AZALAVIACARGO,Azal Avia Cargo,N
+AHD,AIRHANDLING,Czech Air Handling,N
+AHE,Muller & Co.,Airport Helicopter Basel,N
+AHF,ASPEN,Aspen Helicopters,N
+AHG,AEROCHAGO,Aerochago Airlines,N
+AHH,AIRHOLD,Airplanes Holdings,N
+AHI,AEROCHISA,Servicios Aereos de Chihuahua Aerochisa,N
+AHK,AIR HONG KONG,Air Hong Kong,N
+AHM,AIR HURON,Garrison Aviation,N
+AHO,Air Hamburg,Air Hamburg (AHO),Y
+AHP,AEROCHIAPAS,Aerochiapas,N
+AHR,ADRIATIC,Air Adriatic,N
+AHS,AIRSAR,Air Viggi San Raffaele,N
+AHT,HELIAPRA,HTA Helicopteros,N
+AHU,ABC HUNGARY,ABC Air Hungary,N
+AHW,AEROMIST,Aeromist-Kharkiv,N
+AHY,AZAL,Azerbaijan Airlines,Y
+AIA,AVIES,Avies,Y
+AIB,AIRBUS INDUSTRIE,Airbus Industrie,N
+AIC,AIRINDIA,Air India Limited,Y
+AIE,AIR INUIT,Air Inuit,N
+AIH,ALPINE CHILE,Alpine Air Chile,N
+AII,INTEGRA,Air Integra,N
+AIJ,ABC AEROLINEAS,ABC Aerolineas,N
+AIK,AFRICAN AIRLINES,African Airlines International Limited,N
+AIL,AIR ILLINOIS,Air Illinois,N
+AIM,PIJO,Trabajos Aereos Murcianos,N
+AIN,FLY CARGO,African International Airways,N
+AIO,AIR CHIEF,United States Air Force,Y
+AIP,ALPINE AIR,Alpine Air Express,N
+AIQ,THAI ASIA,Thai AirAsia,Y
+AIR,AIRLIFT,Airlift International,Y
+AIS,SURESTE,Air Sureste,N
+AIU,ALIA,Alicante Internacional Airlines,N
+AIV,AIRVIAS,Airvias S/A Linhas Aereas,N
+AIW,TARTAN,Atlantic Island Airways,N
+AIX,CRUISER,Aircruising Australia,N
+AIY,AIRCREW,Aircrew Check and Training Australia,N
+AIZ,ARKIA,Arkia Israel Airlines,Y
+AJA,AYJAY SERVICES,A J Services,N
+AJB,AERO JBR,Aero JBR,N
+AJC,BAR HARBOR,Bar Harbor Airlines,N
+AJE,JET EXPRESS,Aero Jet Express,N
+AJF,AVIACONSULT,Avia Consult Flugbetriebs,N
+AJI,AMERISTAR,Ameristar Jet Charter,N
+AJJ,ATLANTIC JET,A2 Jet Leasing,N
+AJK,BAMBI,Allied Air,N
+AJM,JAMAICA,Air Jamaica,Y
+AJO,AEROEXO,Aeroejecutivo,N
+AJP,AEROJETS,Aero Jets Corporativos,N
+AJS,AEROEJECUTIVOS,Aeroejecutivos Colombia,N
+AJT,AMERIJET,Amerijet International,N
+AJU,AIRJETSUL,Air Jetsul,N
+AJV,AYJAY CARGO,ANA & JP Express,N
+AJW,ALPHAJET,Alpha Jet International,N
+AJX,AIR JAPAN,Air Japan,Y
+AJY,AYJET,Ajet,N
+AKB,KARAB,Aktjubavia,N
+AKC,ARCA,Arca Aerovias Colombianas Ltda.,N
+AKF,ANIKAY,Anikay Air Company,N
+AKG,GRIFTER,84 Squadron Royal Air Force @ RAF Akrotiri,N
+AKH,AKHAL,Akhal,N
+AKK,AKLAK,Aklak Air,N
+AKM,MAKAIR,Mak Air,N
+AKN,ALKAN AIR,Alkan Air,N
+AKR,Arctic Norway,Arctic Air,N
+AKT,AVIAKARAT,Karat,N
+AKW,ANGKORWAYS,Angkor Airways,N
+AKX,ALFA WING,Air Nippon Network Co. Ltd.,N
+AKY,YAK-SERVICE,Yak-Service,N
+AKZ,ABSOLUTE,AK Navigator LLC,N
+ALB,ALBATROS,Aero Albatros,N
+ALC,Inc.,Southern Jersey Airways,N
+ALD,ALBION,Albion Aviation,N
+ALE,AEROALAS,Aeroalas Colombia,N
+ALF,ACEFORCE,Allied Command Europe (Mobile Force),N
+ALG,AIRLOG,Air Logistics,N
+ALJ,ALPIN HELI,Heli Ambulance Team,N
+ALK,SRILANKAN,SriLankan Airlines,Y
+ALL,VALLARTA,Aerovallarta,N
+ALM,ANTILLEAN,Air ALM,N
+ALN,CHICAGO LINCOLN,Air Lincoln,N
+ALO,ALLEGHENY,Allegheny Commuter Airlines,Y
+ALP,ALPINER,Alpliner AG,N
+ALQ,ALTAIR,Altair Aviation (1986),N
+ALR,AEROLAIRE,Lineas Aereas Alaire S.L.,N
+ALU,LUXORJET,Air Luxor STP,N
+ALV,ALVEN,Alas de Venezuela,N
+ALW,S.A.,Alas Nacionales,N
+ALX,ALLCONGO,Hewa Bora Airways,N
+ALY,ALYESKA,Alyeska Air Service,N
+AMA,ADIK,ATMA,N
+AMB,CIVIL AIR AMBULANCE,Deutsche Rettungsflugwacht,N
+AMC,AIR MALTA,Air Malta,Y
+AMD,AEROLINEAS MEDELLIN,Aerolineas Medellin,N
+AME,AIRMIL,Spanish Air Force,N
+AMF,AMFLIGHT,Ameriflight,N
+AMG,AIR MINAS,Air Minas Linhas A,N
+AMH,MANN,Alan Mann Helicopters Ltd.,N
+AMI,AIR MALDIVES,Air Maldives,N
+AMJ,AVIATION AMOS,Aviation Amos,N
+AMK,AMER AIR,Amerer Air,N
+AML,MALAWI,Air Malawi,Y
+AMM,AEROM,Aeroputul International Marculesti,N
+AMN,MONTENEGRO,Air Montenegro,N
+AMO,AIR MONTREAL,Air Montreal (Air Holdings Inc.),N
+AMP,ATSA,Aero Transporte S.A. (ATSA),N
+AMQ,LIFELINE,Aeromedicare Ltd.,N
+AMR,AIR AM,Air Specialties Corporation,N
+AMS,AIR MUSKOKA,Air Muskoka,N
+AMT,AMTRAN,ATA Airlines,Y
+AMU,AIR MACAO,Air Macau,Y
+AMW,AIR MIDWEST,Air Midwest,N
+AMX,AEROMEXICO,AeroMéxico,Y
+AMY,AIR AMBAR,Air Ambar,N
+AMZ,AMIYA AIR,Amiya Airline,N
+ANA,ALL NIPPON,All Nippon Airways,Y
+ANB,AIR NAV,Air Navigation And Trading Co. Ltd.,N
+ANC,ANGLO,Anglo Cargo,N
+AND,AIR INDIANA,National Jet Service,N
+ANE,AIR NOSTRUM,Air Nostrum,Y
+ANG,NUIGINI,Air Niugini,Y
+ANH,ALAJNIHAH,Alajnihah for Air Transport,N
+ANI,NIGALANTIC,Air Atlantic (Nig) Limited,N
+ANK,ANK AIR,Air Nippon,Y
+ANL,AIR NACOIA,Nacoia Lda,N
+ANM,Maintenance & Service GmbH,Antares Airtransport,N
+ANO,TOPEND,Airnorth,Y
+ANQ,ANTIOQUIA,Aerol,N
+ANS,AEROANDES,Andes Lineas Aereas,N
+ANT,AIR NORTH,Air North Charter - Canada,Y
+ANU,Andalus,Andalus Lineas Aereas,Y
+ANV,AIR NEVADA,Air Nevada,N
+ANW,S.A. de C.V.,Aviacion Del Noroeste,N
+ANX,SECRETARIA DEMARINA,Secretaria de Marina,N
+ANZ,NEW ZEALAND,Air New Zealand,Y
+AOA,S.A. de C.V.,Alcon Servicios Aereos,N
+AOC,AERO AVCOM,AVCOM,N
+AOD,AERO CZECH,Aero Vodochody,N
+AOF,ATAIR,Atair Pty Ltd.,N
+AOG,AVIP,Aero VIP,N
+AOI,Inc.,Astoria,N
+AOL,ANGKOR AIR,Angkor Airlines,N
+AOM,French Lines,AOM French Airlines,N
+AON,AERO ENTERPRISE,Aero Entreprise,N
+AOO,Opened Joint Stock Company,As,N
+AOP,AEROPILOTO,Aeropiloto,N
+AOR,INTER-AFRO,Afro International Ent. Limited,N
+AOS,S.A. de C.V.,Servicios Aerecs Del Sol,N
+AOT,ASIA OVERNIGHT,Asia Overnight Express,N
+AOU,AIR TRACTOR,Air Tractor,N
+AOV,AEROVISION,Aero Vision,N
+AOW,AIR ANDAMAN,Air Andaman (2Y),N
+AOX,AEROVALLE,Aerotaxi Del Valle,N
+APA,CAN-AM,Air Park Aviation Ltd.,N
+APC,Inc.,Airpac Airlines,N
+APE,AIR PARCEL,Parcel Express,N
+APF,AMAPOLA,Amapola Flyg AB,N
+APG,AIR PEOPLE,Air People International,N
+APH,Inc.,Alpha Aviation,N
+API,Lda.,ASA Pesada,N
+APJ,S.A.,Air Print,N
+APL,Inc.,Appalachian Flying Service,N
+APM,Inc.,Airpac,N
+APO,AEROPRO,Aeropro,N
+APP,S.A. (Apair),Aerolineas Pacifico Atlantico,N
+APQ,ASPEN BASE,Aspen Aviation,N
+APT,S.A.,LAP Colombia - Lineas Aereas Petroleras,N
+APU,S.A.,Aeropuma,N
+APV,AIR PLAN,Air Plan International,N
+APW,BIG A,Arrow Air,Y
+APX,PARCEL EXPRESS,Apex Air Cargo,N
+APY,APA INTERNACIONAL,APA Internacional,N
+AQA,S.A.,Aeroatlas,N
+AQL,AQUILA,Aquila Air Ltd.,N
+AQN,BUSHAIR,Air Queensland,N
+AQO,ALCOA SHUTTLE,Aluminum Company Of America,N
+AQT,S.A. de C.V.,Aviones de Renta de Quintana Roo,N
+AQU,QUARIUS,AirQuarius Aviation,N
+AQZ,QUANZA,Aerodyne Charter Company,N
+ARA,ARIK AIR,Arik Air,N
+ARB,AVIAIR,Avia Air N.V.,N
+ARD,AEROCONDOR,Aerocondor,Y
+ARE,Aerovias de Integracion Regional,Aires,Y
+ARF,Aero Fox,Aero Flight,Y
+ARG,ARGENTINA,Aerolineas Argentinas,Y
+ARH,ARROWHEAD,Arrowhead Airways,N
+ARI,AEROVICS,Aero Vics,N
+ARJ,S.A.,Aerojet de Costa Rica,N
+ARK,LINK SERVICE,Aero Link Air Services S.L.,N
+ARL,AIRLEC,Airlec - Air Aquitaine Transport,N
+ARM,AMEX,Aeromarket Express,N
+ARO,ARROW,Arrow Aviation Ltd.,N
+ARQ,Inc.,Armstrong Air,N
+ARR,AIR ARMENIA,Air Armenia,N
+ARS,METSERVICE,Aeromet Servicios,N
+ART,AEROTAL,Aerotal Aerolineas Territoriales de Colombia Ltda,N
+ARV,ARAVCO,Aravco Ltd.,N
+ARW,ARIABIRD,Aria,N
+ARX,Inc.,Air Xpress,N
+ARY,GOSEY,Argosy Airways,N
+ARZ,AIR RESORTS,Air Resorts,N
+ASA,Inc.,Alaska Airlines,Y
+ASB,AIR SPRAY,Air-Spray 1967 Ltd.,N
+ASC,AIR STAR,Air Star Corporation,N
+ASD,AIR SINAI,Air Sinai,Y
+ASE,MOROZOV,Airstars,N
+ASF,Inc.,Air Schefferville,N
+ASG,AFRICAN STAR,African Star Airways (PTY) Ltd.,N
+ASH,AIR SHUTTLE,Mesa Airlines,Y
+ASI,Inc.,Aerosun International,N
+ASJ,SATELLITE,Air Satellite,N
+ASK,AIR SASK,La Ronge Aviation Services,N
+ASL,AIR SERBIA,Air Serbia,Y
+ASM,AWESOME,Awesome Flight Services (PTY) Ltd.,N
+ASO,AERO NITRA,Aero Slovakia,N
+ASP,AIRSPRINT,Airsprint,N
+ASQ,ACEY,Atlantic Southeast Airlines,Y
+ASR,Inc.,All Star Airlines,N
+ASS,S.A. de C.V.,Air Class,N
+AST,AEROESTE,Aerlineas Del Oeste,N
+ASU,S.A.,Compania Boliviana de Transporte Aereo Privado Aerosur,N
+ASV,ASTRAVIA,Astravia-Bissau Air Transports Ltd.,N
+ASW,AIRSOUTHWEST,Air Southwest Ltd.,N
+ASX,AIRSPEC,Air Special,N
+ASY,AUSSIE,Royal Australian Air Force,N
+ASZ,AIR ASTRAKHAN,Astrakhan Airlines,Y
+ATB,STARLITE,Atlantair Ltd.,N
+ATC,TANZANIA,Air Tanzania,Y
+ATD,AEROTOURS,Aerotours Dominicana,N
+ATE,Ltd.,Atlantis Transportation Services,N
+ATF,AEROTECNICAS,Compania Aerotecnicas Fotograficas,N
+ATG,BACHYT,Aerotrans Airline,N
+ATH,AIR TRAVEL,Air Travel Corp.,N
+ATJ,SNOOPY,Air Traffic GmbH,N
+ATK,AEROTACA,AeroTACA,N
+ATL,CENTRALMEX,Aerocentral,N
+ATM,AIRTAS,Airlines Of Tasmania,Y
+ATN,AIR TRANSPORT,Air Transport International,N
+ATP,ASTRAL,ASTRAL Colombia - Aerotransportes Especiales Ltda.,N
+ATQ,MULTI,Air Transport Schiphol,N
+ATR,ATLAS-AIR,Atlas Airlines,N
+ATT,AERTURAS,Aer Turas,N
+ATU,ATLANT HUNGARY,Atlant Aerobatics Ltd.,N
+ATV,AVANTI AIR,Avanti Air,N
+ATW,AERO TRADES,Aero Trades (Western) Ltd.,N
+ATX,AIRTAX,Warwickshire Aerocentre Ltd.,N
+AUA,AUSTRIAN,Austrian Airlines,Y
+AUB,AUGSBURG-AIR,Augsburg Airways,Y
+AUC,AUSCARGO,Transaustralian Air Express,N
+AUD,Inc.,Audi Air,N
+AUF,AUGUSTA,Augusta Air Luftfahrtunternehmen,N
+AUH,SULTAN,Abu Dhabi Amiri Flight,Y
+AUI,UKRAINE INTERNATIONAL,Ukraine International Airlines,Y
+AUJ,AUSTROJET,Business Flight Salzburg,N
+AUK,AUOS,AUOS,N
+AUL,DVINA,Aeroflot-Nord,Y
+AUM,ATLAMUR,Air Atlantic Uruguay,N
+AUN,AVIONES UNIDOS,Aviones Unidos,N
+AUO,S.A.,Empresa (Aero Uruguay),N
+AUR,AYLINE,Aurigny Air Services,Y
+AUT,AUSTRAL,Austral Lineas Aereas,Y
+AUU,Inc.,Aurora Aviation,N
+AUY,S.A.,Aerolineas Uruguayas,N
+AUZ,AUSTRALIAN,Australian Airlines,N
+AVA,S.A.,Avianca - Aerovias Nacionales de Colombia,Y
+AVB,BEAUPAIR,Aviation Beaufort,N
+AVD,S.L.,Alamo Aviacion,N
+AVE,Avensa,Avensa,N
+AVF,CARIBOO,Aviair Aviation Ltd.,N
+AVG,DJIBOUTI FALCON,Air Falcon,N
+AVH,KENT HELI,AV8 Helicopters,N
+AVJ,ATOMIC,Avia Traffic Company,N
+AVK,AVIATE-COPTER,AV8 Helicopters,N
+AVM,S.A.,Aviacion Ejecutiva Mexicana,N
+AVN,AIR VAN,Air Vanuatu,Y
+AVO,AVIATION WORK,Aviation at Work,N
+AVP,AVCORP,Avcorp Registrations,N
+AVQ,Inc.,Aviation Services,N
+AVR,Inc.,Active Aero Charter,N
+AVS,AVIALSA,Avialsa T-35,N
+AVT,ASIAVIA,Asia Avia Airlines,N
+AVU,AVIASUD,Avia Sud A,N
+AVV,AIRVANTAGE,Airvantage Incorporated,N
+AVW,AVIATOR,Aviator Airways,N
+AVX,PASLAUGA,Aviapaslauga,N
+AVY,S.A.,Aerovaradero,N
+AVZ,AIR VALENCIA,Air Valencia,N
+AWB,Inc.,Airways International,N
+AWC,ZAP,Titan Airways,N
+AWE,CACTUS,America West Airlines,Y
+AWI,AIR WISCONSIN,Air Wisconsin,Y
+AWJ,SAHEL AIRLINES,Sahel Airlines,N
+AWK,AIRWORK,Airwork,N
+AWL,AUSSIEWORLD,Australian Wetleasing,N
+AWM,Asian Star,Asian Wings Airways,Y
+AWN,AIR NIAMEY,Air Niamey,N
+AWO,AWOOD AIR,Awood Air Ltd.,N
+AWQ,WAGON AIR,Indonesia AirAsia,Y
+AWR,ARCTIC WINGS,Arctic Wings And Rotors Ltd.,N
+AWS,ARAB WINGS,Arab Wings,N
+AWT,AIR WEST,Air West,N
+AWU,SYLT-AIR,Aeroline GmbH,Y
+AWV,Inc.,Airwave Transport,N
+AWW,RED DRAGON,Air Wales,Y
+AWY,S.L.,Aeroway,N
+AXB,EXPRESS INDIA,Air India Express,Y
+AXC,Airspup,Indochina Airlines,Y
+AXD,AIR SUDEX,Air Express,N
+AXF,FREIGHTEXPRESS,Asian Express Airlines,N
+AXH,AEROMEXHAGA,Aeromexhaga,N
+AXI,Inc.,Aeron International Airlines,N
+AXK,EXPRESS JET,African Express Airways,N
+AXL,EXEL COMMUTER,Air Exel,Y
+AXM,ASIAN EXPRESS,AirAsia,Y
+AXN,ALEXANDROS,Alexandair,N
+AXP,AEROMAX SPAIN,Aeromax,N
+AXQ,ACTION AIR,Action Airlines (Action Air Charter),N
+AXR,S.A.,Axel Rent,N
+AXS,ALTUS,Altus Airlines,N
+AXV,AXAVIA,Aviaxess,N
+AXX,IMPEX,Avioimpex A.D.p.o.,N
+AXY,AXIS,Axis Airways,N
+AYB,BELGIAN ARMY,Belgian Army,N
+AYD,AIRLINES ALADIA,Aladia Airlines,N
+AYM,S.L.,Airman,N
+AYN,S.A.,Atlantic Airlines,N
+AYR,CYGNET,Flight Training Europe,N
+AYT,AYEET,Ayeet Aviation & Tourism,N
+AYZ,ATLANT-SOYUZ,Atlant-Soyuz Airlines,Y
+AZA,ALITALIA,Alitalia,Y
+AZB,TUMARA,Azamat,N
+AZE,ARCUS AIR,Arcus-Air Logistic,N
+AZF,AIR ZERMATT,Air Zermatt AG,N
+AZG,SAKSERVICE,Sakaviaservice,N
+AZI,AZZURRA,Azzurra Air,N
+AZK,AZALHELICOPTER,Azalhelikopter,N
+AZL,SKY AFRICA,Africa One,N
+AZM,AEROCOZUMEL,Aerocozumel,N
+AZP,ARIZONA PACIFIC,Arizona Pacific Airways,N
+AZQ,SILK LINE,Silk Way Airlines,N
+AZR,ZENAIR,Zenith Air,N
+AZS,ZITOTRANS,Aviacon Zitotrans Air Company,N
+AZT,S.A.,Azimut,N
+AZV,AZOV AVIA,Azov Avia Airlines,N
+AZW,AIR ZIMBABWE,Air Zimbabwe,Y
+AZX,AZIMA,Air Max Africa,N
+AZY,Inc.,Arizona Airways,N
+AZZ,AZZA TRANSPORT,Azza Transport,N
+BAA,BALKAN AGRO,Balkan Agro Aviation,N
+BAB,AWAL,Bahrain Air BSC (Closed),N
+BAE,FELIX,BAE Systems,N
+BAF,BELGIAN AIRFORCE,Belgian Air Force,N
+BAG,SPEEDWAY,dba,Y
+BAH,BAHRAIN,The Amiri Flight,N
+BAJ,BAKER AVIATION,Baker Aviation,N
+BAK,BLACKHAWK,Blackhawk Airways,N
+BAL,BRITANNIA,Britannia Airways,N
+BAM,BUSINESS AIR,Business Air Services,N
+BAN,PENGUIN,British Antarctic Survey,N
+BAP,BIG APPLE,Trans International Express Aviation,N
+BAR,BRADLEY,Bradly Air (Charter) Services,N
+BAS,AEROSERV,Aero Services,N
+BAT,BALLISTIC,Premiair,N
+BAU,AIR BISSAU,Bissau Airlines,N
+BAV,BAY AIR,Bay Aviation Ltd,N
+BAW,SPEEDBIRD,British Airways,Y
+BAY,BAYON,Bayon Airlines,N
+BBA,BANAIR,Bannert Air,N
+BBB,BLACKBIRD,SwedJet Airways,N
+BBC,BANGLADESH,Biman Bangladesh Airlines,Y
+BBD,BLUE CARGO,Bluebird Cargo,N
+BBE,BABEL AIR,Ababeel Aviation,N
+BBL,BLUE,IBM Euroflight Operations,N
+BBO,BABOO,Flybaboo,Y
+BBR,SANTA BARBARA,Santa Barbara Airlines,Y
+BBS,BEIBARS,Beibars CJSC,N
+BBT,AGYDAL,Air Bashkortostan,N
+BBV,BRAVO EUROPE,Bravo Airlines,N
+BBZ,COBRA,Blue Bird Aviation,N
+BCB,WAVEBIRD,Carib Express,N
+BCF,BACH,BACH Flugbetriebsges,N
+BCH,BEACHBALL,Phillips Air,N
+BCI,BLUE ISLAND,Blue Islands,N
+BCK,BANKCHECK,Priority Aviation Company,N
+BCN,BLUE OCEAN,Ocean Air,Y
+BCR,BACKER,British Charter,N
+BCS,EUROTRANS,European Air Transport,N
+BCT,BOBCAT,BCT Aviation,N
+BCV,BUSINESS AVIATION,Business Aviation Center,N
+BCY,CITY-IRELAND,CityJet,Y
+BDA,BLUE DART,Blue Dart Aviation,N
+BDF,BISSAU DISCOVERY,Bissau Discovery Flying Club,N
+BDG,BULLDOG,Mississippi State University,N
+BDM,BANDAMA,Air Bandama,N
+BDN,GAUNTLET,DERA Boscombe Down,N
+BDR,BADR AIR,Badr Airlines,N
+BDS,SOUTH ASIAN,South Asian Airlines,N
+BEA,BEST AIR,Best Aviation Ltd,N
+BED,BELOGORYE,Belgorod Aviation Enterprise,N
+BEE,JERSEY,Flybe,Y
+BEF,BALEAR EXPRESS,Balear Express,N
+BEH,BLUECOPTER,Bel Air Helicopters,N
+BEK,BERKUT,Berkut Air,N
+BER,AIR BERLIN,Air Berlin,Y
+BES,BIRD EXPRESS,Aero Services Executive,N
+BET,BETA CARGO,BETA - Brazilian Express Transportes Aereos,N
+BEZ,SEA BREEZE,Kingfisher Air Services,N
+BFC,BASLER,Basler Flight Service,N
+BFF,AIR BAFFIN,Air Baffin,N
+BFG,BEARFLIGHT,Bear Flight,N
+BFL,BUFFALO,Buffalo Airways,N
+BFO,BOMBARDIER,Bombardier,N
+BFR,BURKLINES,Burkina Airlines,N
+BFS,BUSINESS FLIGHT,Business Flight Sweden,N
+BFW,SUMMAN,Bahrain Defence Force,N
+BGA,BELOUGA,Airbus Transport International,N
+BGD,AIR BANGLA,Air Bangladesh,Y
+BGF,BULGARIAN,Aviodetachment-28,N
+BGG,AERO BG,Aero BG,N
+BGH,BALKAN HOLIDAYS,BH Air,N
+BGI,BRITISH GULF,British Gulf International,N
+BGK,GULF INTER,British Gulf International-Fez,N
+BGL,BENIN GOLF,Benin Golf Air,N
+BGM,BUGAVIA,Bugulma Air Enterprise,N
+BGR,BUDGET AIR,Budget Air Bangladesh,N
+BGT,BERGEN AIR,Bergen Air Transport,N
+BHA,BUDDHA AIR,Buddha Air,N
+BHC,BAHIA,Aerotaxis De La Bahia,N
+BHI,SHARIF,Balkh Airlines,N
+BHL,BRISTOW,Bristow Helicopters,N
+BHN,BRISTOW HELICOPTERS,Bristow Helicopters Nigeria,N
+BHO,BHOJA,Bhoja Airlines,N
+BHP,BELAIR,Belair Airlines,Y
+BHR,BIGHORN AIR,Bighorn Airways,N
+BHS,BAHAMAS,Bahamasair,Y
+BHT,BRIGHTAIR,Bright Air,N
+BHV,AVIASPEC,Specavia Air Company,N
+BHY,BOSPHORUS,Bosphorus European Airways,N
+BID,BINAIR,Binair,N
+BIE,MEDITERRANEE,Air Mediterranee,Y
+BIG,BIG ISLE,Big Island Air,N
+BIH,BRINTEL,British International Helicopters,Y
+BIL,BILAIR,Billund Air Center,N
+BIN,BISON-AIR,Boise Interagency Fire Center,N
+BIR,BIRD AIR,Bird Leasing,N
+BIS,IRBIS,Irbis Air,N
+BIV,AVIASERVICE,Aviaservice,N
+BIZ,BIZZ,Bizjet Ltd,N
+BJA,BAJA AIR,Baja Air,N
+BJC,BALTIC JET,Baltic Jet Aircompany,N
+BJK,BLACKJACK,Atlantic Airlines,N
+BJS,SOLUTION,Business Jet Solutions,N
+BJT,BAY JET,ACM Aviation,N
+BKA,BANKAIR,Bankair,N
+BKF,BAKERFLIGHT,BF-Lento OY,Y
+BKJ,BARKEN JET,Barken International,N
+BKL,BARCOL,Aircompany Barcol,N
+BKP,BANGKOK AIR,Bangkok Airways,Y
+BKR,BOX KAR,Civil Air Patrol South Carolina Wing,N
+BKV,BUKOVYNA,Bukovyna,N
+BLA,ALL CHARTER,All Charter Limited,N
+BLB,BLUEBIRD SUDAN,Blue Bird Aviation,N
+BLC,BELLESAVIA,Bellesavia,N
+BLE,BLUE BERRY,Blue Line,N
+BLF,BLUEFIN,Blue1,Y
+BLG,BELGAVIA,Belgavia,N
+BLH,BLUE HORIZON,Blue Horizon Travel Club,N
+BLI,BLUELINE,Thyssen Krupp AG,N
+BLJ,BLUEWAY,Blue Jet,N
+BLK,BLUE FLAME,Westcoast Energy,N
+BLL,BALTIC AIRLINES,Baltic Airlines,Y
+BLM,BLUE ARMENIA,Blue Airways,N
+BLN,BIAR,Bali International Air Service,N
+BLR,BLUE RIDGE,Atlantic Coast Airlines,N
+BLS,BEARSKIN,Bearskin Lake Air Service,Y
+BLT,BALTAIR,Baltic Aviation,N
+BLU,BLUENOSE,IMP Aviation Services,N
+BLV,BELLVIEW AIRLINES,Bellview Airlines,Y
+BLW,BLUESTAR,Wermlandsflyg AB,N
+BLX,BLUESCAN,TUIfly Nordic,Y
+BLY,BLARNEY,Starair,N
+BLZ,AEROLOZ,Aero Barloz,N
+BMA,MIDLAND,bmi,Y
+BMD,BRITISH MEDICAL,British Medical Charter,N
+BME,BRIGGS,Briggs Marine Environmental Services,N
+BMH,MASAYU,Bristow Masayu Helicopters,N
+BMI,BABY,bmibaby,Y
+BMJ,BEMIDJI,Bemidji Airlines,Y
+BMK,MURAT,GST Aero Aircompany,N
+BML,BISMILLAH,Bismillah Airlines,N
+BMM,ATLAS BLUE,Atlas Blue,Y
+BMN,BOWMAN,Bowman Aviation,N
+BMV,OLIGA,Alatau Airlines,N
+BMW,BMW-FLIGHT,BMW,N
+BMX,BANXICO,Banco de Mexico,N
+BNB,AEROBANOBRAS,Aero Banobras,N
+BNC,BARNACLE AIR,Sundance Air,N
+BND,BOND,Bond Offshore Helicopters,N
+BNE,BENINA AIR,Benina Air,N
+BNF,Braniff,Braniff International Airways,N
+BNG,VECTIS,BN Group Limited,N
+BNI,ALBERNI,Alberni Airways,N
+BNL,NILE TRADING,Blue Nile Ethiopia Trading,N
+BNR,BONAIR,Bonair Aviation,N
+BNS,BANCSTAR,Bancstar - Valley National Corporation,N
+BNT,BENTIU AIR,Bentiu Air Transport,N
+BNV,BENANE,Benane Aviation Corporation,N
+BNW,BRITISH NORTH,British North West Airlines,N
+BNX,AIR BARINAS,LAI - Linea Aerea IAACA,N
+BNZ,AERO BONANZA,Aerolineas Bonanza,N
+BOA,KUMANOVO,Boniair,N
+BOC,AEROBONA,Aerobona,N
+BOD,UGABOND,Bond Air Services,N
+BOE,BOEING,Boeing,N
+BOF,BORDAIR,Bordaire,N
+BOI,ABAIR,Aboitiz Air,N
+BOL,BOL,Transportes Aereos Bolivianos,N
+BON,AIR BOSNA,Air Bosna,Y
+BOO,BOOKAJET,Bookajet Limited,N
+BOS,MISTRAL,OpenSkies,N
+BOT,BOTSWANA,Air Botswana,Y
+BOU,BOURAQ,Bouraq Indonesia Airlines,N
+BOV,BOLIVIANA,Boliviana de Aviacion (OB),Y
+BOX,BOX,Tiphook PLC,N
+BPA,BLUE PANOROMA,Blue Panorama Airlines,Y
+BPK,VENERA,Berkhut ZK,N
+BPO,PIROL,Bundepolizei-Fliegertruppe,N
+BPS,BASE,Budapest Aircraft Services/Manx2,Y
+BPT,BONUS,Bonus Aviation,N
+BRA,Braathens,Braathens,N
+BRB,BRA-TRANSPAEREOS,BRA-Transportes Aereos,N
+BRD,BROCK AIR,Brock Air Services,N
+BRE,AVIABREEZE,Breeze Ltd,N
+BRF,AIR BRAVO,Air Bravo,N
+BRG,BERING AIR,Bering Air,Y
+BRK,BRIANSK-AVIA,Briansk State Air Enterprise,N
+BRL,BRASD'OR,Air Brasd'or,N
+BRM,BOOMERANG,Air 500,N
+BRN,BRANSON,Branson Airlines,N
+BRO,COASTRIDER,BASE Regional Airlines,N
+BRP,AEROBRA,Airport Bratsk,N
+BRQ,BURAQAIR,El-Buraq Air Transport,Y
+BRR,MOUNTAIN AIR,Mountain Air Service,N
+BRS,BRAZILIAN AIR FORCE,Brazilian Air Force,Y
+BRT,BRITISH,British Regional Airlines,N
+BRU,BELARUS AVIA,Belavia Belarusian Airlines,Y
+BRV,BRAVO,Bravo Air Congo,N
+BRW,BRIGHT SERVICES,Bright Aviation Services,N
+BRX,BUFF EXPRESS,Buffalo Express Airlines,N
+BRY,BURAIR,Burundayavia,N
+BRZ,BERYOZA,Samara Airlines,N
+BSA,Stallion,Black Stallion Airways,Y
+BSB,ARBAS,Air Wings,N
+BSC,BIG SHOT,Bistair - Fez,N
+BSD,AIRLINES STAR,Blue Star Airlines,N
+BSI,BRASAIR,Brasair Transportes Aereos,N
+BSJ,BLUE SWANN,Blue Swann Aviation,N
+BSK,BISCAYNE,Miami Air International,N
+BSN,BASTION,Connectair Charters,N
+BSR,BISSAU AIRLINES,Guine Bissaur Airlines,N
+BSS,BISSAU AIRSYSTEM,Bissau Aero Transporte,N
+BST,TUNCA,Best Air,N
+BSW,SKY BLUE,Blue Sky Airways,N
+BSX,5B,Bassaka airlines,Y
+BSY,BIG SKY,Big Sky Airlines,N
+BTA,JET LINK,ExpressJet,Y
+BTC,BASHKIRIAN,BAL Bashkirian Airlines,N
+BTH,BALTIJAS HELICOPTERS,Baltijas Helicopters,N
+BTI,AIRBALTIC,Air Baltic,Y
+BTK,BALTYKA,Baltyka,N
+BTL,BALTIA FLIGHT,Baltia Air Lines,N
+BTP,NET RAIL,Veritair Ltd,N
+BTR,BOTIR-AVIA,Botir-Avia,N
+BTS,AEROLINEAS ALBATROS,Aerotaxis Albatros,N
+BTT,BEETEE-SLAVUTA,BT-Slavuta,N
+BTU,ROLLS,Rolls-Royce plc,N
+BTV,BATAVIA,Metro Batavia,Y
+BUB,BOURBON,Air Bourbon,Y
+BUC,BULGARIAN CHARTER,Bulgarian Air Charter,N
+BUE,BLUELIGHT,Orebro Aviation,N
+BUL,BLUE AIRLINES,Blue Airlines,N
+BUN,BURAL,Buryat Airlines Aircompany,N
+BUZ,BUZZ,Buzz Stansted,N
+BVA,BUFFALO AIR,Buffalo Airways,N
+BVC,BULGARIAN WINGS,Bulgarian Aeronautical Centre,N
+BVN,SHOW-ME,Baron Aviation Services,N
+BVR,BAVARIAN,ACM Air Charter,N
+BVT,BERJAYA,Berjaya Air,Y
+BVU,Sierra Leone,Bellview Airlines,N
+BVV,SPARK,Spark+ Joint-Stock Company,N
+BWA,CARIBBEAN AIRLINES,Caribbean Airlines,Y
+BWG,BLUE WINGS,Blue Wings,Y
+BWI,BLUE TAIL,Blue Wing Airlines,N
+BWL,BRITWORLD,BWA (2002) Ltd,N
+BWY,BROADWAY,Fleet Requirements Air Direction Unit,N
+BXA,BEXAIR,Bahrain Executive Air Services,N
+BXH,PALLISER,Bar XH Air,N
+BXI,XENIA,Brussels International Airlines,N
+BXR,BOXER,Redding Aero Enterprises,N
+BYA,BERRY,Berry Aviation,N
+BYC,BEIYA,Northern Airlines Sanya,N
+BYE,BAYU,Bayu Indonesia Air,N
+BYL,BYLINA,Bylina Joint-Stock Company,N
+BYT,BYTE,Patriot Aviation Limited,N
+BZA,BERLIN BEAR,Bizair Fluggesellschaft,N
+BZD,BLIZZARD,Canadian Global Air Ambulance,N
+BZE,BRAZIL AIR,BRAZIL AIR,Y
+BZF,BIZFLEET,Jet Aviation Business Jets,N
+BZH,BRITAIR,Brit Air,Y
+BZS,BINIZA,Aero Biniza,N
+BZZ,BUZZARD,Butane Buzzard Aviation Corporation,N
+CAA,Chandler,Atlantic Southeast Airlines,N
+CAB,CHESAPEAKE AIR,Chesapeake Air Service,N
+CAC,CONQUEST AIR,Conquest Airlines,N
+CAD,CHILLIWACKAIR,Chilliwack Aviation,N
+CAE,HUMMINGBIRD,Colibri Aviation,N
+CAG,CHINA NATIONAL,China National Aviation Corporation,N
+CAH,CHARLAN,Charlan Air Charter,N
+CAI,CORENDON,Corendon Airlines,Y
+CAJ,CAR LINE,Air Caraibes Atlantique,N
+CAL,DYNASTY,China Airlines,Y
+CAM,AIR CAMAI,Camai Air,N
+CAN,CREST,Crest Aviation,Y
+CAO,AIRCHINA FREIGHT,Air China Cargo,N
+CAQ,AIR CHESTER,Cityair (Chester) Limited,N
+CAR,QUEBEC ROMEO,Inter RCA,N
+CAS,CHRISTMAN,Christman Air System,N
+CAT,Mandarin,Civil Air Transport,N
+CAV,CALM AIR,Calm Air,N
+CAW,COMMERCIAL,Comair,Y
+CAX,CENTRAL EXPRESS,Central Air Express,N
+CAY,CAYMAN,Cayman Airways,Y
+CAZ,EUROCAT,Cat Aviation,N
+CBA,CALIBRA,Civil Aviation Inspectorate of the Czech Republic,N
+CBB,CHEBAIR,Cheboksary Airenterprise JSC,N
+CBC,CARIBAIR,Caribair,N
+CBD,CATBIRD,Lockheed Martin Aeronautics,N
+CBE,AEROCARIBE,Aerovias Caribe,N
+CBF,CHINA NORTHERN,China Northern Airlines,N
+CBG,SPRAY,GX Airlines,Y
+CBI,CABI,CABI,N
+CBL,CUMBERLAND,Cumberland Airways (Nicholson Air Service),N
+CBM,BLUE MAX,Cherokee Express,N
+CBN,CALIBRATION,Swedish Civil Aviation Administration,N
+CBO,TAXI CABO,Aerotaxi del Cabo,N
+CBR,CABAIR,Cabair College of Air Training,N
+CBS,AIR COLUMBUS,Air Columbus,N
+CBT,CATALINA AIR,Catalina Flying Boats,N
+CBV,CABOAEREO,Aero Cabo,N
+CBY,TYPHOON,Coningsby Flying Training Unit,N
+CCA,AIR CHINA,Air China,Y
+CCF,TOMCAT,CCF Manager Airline,N
+CCH,CHILCHOTA,Chilchota Taxi Aereo,N
+CCI,CAPPY,Capital Cargo International Airlines,N
+CCK,CABLE CHECK,Flight Trac,N
+CCM,CORSICA,Corse-Mediterranee,Y
+CCP,CHAMPION AIR,Champion Air,N
+CCQ,CAP CITY,Capital City Air Carriers,N
+CCV,HELICORPORATIVO,Centro De Helicopteros Corporativos,N
+CCW,COPTRADE AIR,Coptrade Air Transport,N
+CCY,CHERRY,Cherry Air,N
+CDA,CARDAL,Aerocardal,N
+CDE,COMEX,Comed Group,N
+CDG,SHANDONG,Shandong Airlines,Y
+CDI,CARDS,Cards Air Services,N
+CDL,CAROLINA,Sunbird Airlines,N
+CDM,CARGA AEREA,Carga Aerea Dominicana,N
+CDN,CANADIAN,Canadian Airlines,Y
+CDP,CONDOR-PERU,Aero Condor Peru,Y
+CDR,CANADIAN REGIONAL,Canadian Regional Airlines,N
+CDS,SPECDAS,Spectrem Air,N
+CDT,AEROREUS,Real Aero Club de Reus-Costa Dorado,N
+CDV,SKOL,Airline Skol,N
+CDY,CADDY,Heliaviation Limited,N
+CEA,CORP-X,RegionsAir,N
+CEB,CEBU AIR,Cebu Pacific,Y
+CEC,CELTAIR,Celtic Airways,N
+CED,CEDTA,CEDTA (Compania Ecuatoriana De Transportes Aereos),N
+CEE,CENTRA AEREOS,Servicios Aereos Centrales,N
+CEF,CZECH AIR FORCE,Czech Air Force,N
+CEG,CEGA,Cega Aviation,N
+CEL,CEIBA LINE,CEIBA Intercontinental,Y
+CEM,CENTRAL MONGOLIA,Central Mongolia Airways,N
+CEP,CHIPOLA,Chipola Aviation,N
+CER,CETRACA,Cetraca Aviation Service,N
+CES,CHINA EASTERN,China Eastern Airlines,Y
+CET,CENTRAFRICAIN,Centrafrican Airlines,N
+CEV,CENTEV,Cente D'Essais En Vol,N
+CEX,CAPITOL EXPRESS,Capitol Air Express,N
+CFA,FEILONG,China Flying Dragon Aviation,N
+CFC,CANFORCE,Canadian Forces,N
+CFD,AERONAUT,Cranfield University,N
+CFE,FLYER,BA CityFlyer,Y
+CFF,AEROFAN,Aerofan,N
+CFG,CONDOR,Condor Flugdienst,Y
+CFH,CARE FLIGHT,Care Flight,N
+CFI,CHINA JET,Flight Inspection Center of the General Administration of Civil Aviation in China,N
+CFJ,FUJIAN,Fujian Airlines,N
+CFL,SWEDISH,Swedish Airlines,N
+CFM,ACEF,ACEF,N
+CFN,CHURCH FENTON,Church Fenton Flying Training Unit,N
+CFS,EMPIRE AIR,Empire Airlines,N
+CFT,CASPER FREIGHT,Jet Freighters,N
+CFU,MINAIR,United Kingdom Civil Aviation Authority,N
+CFV,CALAFIA,Aero Calafia,N
+CFZ,ZHONGFEI,Zhongfei General Aviation,N
+CGA,CONGRESSIONAL,Congressional Air,N
+CGB,CARGO BELIZE,Air Cargo Belize,N
+CGC,CAL-GULF,Cal Gulf Aviation,N
+CGE,COLLEGE,Nelson Aviation College,N
+CGG,CHARGE,Walmart Aviation,N
+CGH,GUIZHOU,Guizhou Airlines,N
+CGI,CGI-RUSAIR,Rusair JSAC,N
+CGK,CLICK AIR,Click Airways,Y
+CGL,SEAGLE,Seagle Air,N
+CGM,HOTEL CHARLIE,Cargoman,N
+CGN,CHANGAN,Changan Airlines,N
+CGO,WILD ONION,Chicago Air,N
+CGR,COMPRIP,Compagnia Generale Ripreseaeree,N
+CGS,GEO CENTRE,Centre of Applied Geodynamica,N
+CGU,CHINGUETTI,Chinguetti Airlines,N
+CGV,CLUBE ALGARVE,Aero Clube Do Algarve,N
+CGW,CHANGCHENG,Air Great Wall,N
+CGX,COASTGUARD AUXAIR,United States Coast Guard Auxiliary,N
+CHA,CHARTER CENTRAL,Central Flying Service,N
+CHB,WEST CHINA,West Air China,Y
+CHC,CHINA HELICOPTER,China Ocean Helicopter Corporation,N
+CHD,CHKALOVSK-AVIA,223 Flight Unit State Airline,N
+CHE,CHECK AIR,Top Flight Air Service,N
+CHF,CHITA,Chitaavia,N
+CHG,SKY CHALLENGER,AC Challenge Aero,N
+CHH,HAINAN,Hainan Airlines,Y
+CHI,COUGAR,Cougar Helicopters,N
+CHJ,AIR CHAIKA,Aircompany Chaika,N
+CHK,CHALKS,Chalk's Ocean Airways,N
+CHL,COHLMIA,Cohlmia Aviation,N
+CHN,CHANNEL,Channel Island Aviation,N
+CHO,CHROME AIR,Chrome Air Services,N
+CHP,AVIACSA,Consorcio Aviaxsa,Y
+CHQ,CHAUTAUQUA,Chautauqua Airlines,Y
+CHR,ZAIRE CHARTER,Air Charter Services,N
+CHS,CHALLENGE AVIATION,Challenge Aviation,N
+CHU,CHURCHAIR,Church Aircraft,N
+CHV,CHARTAIR,Air Charter Professionals,N
+CHW,CHARTER WIEN,Charter Air,Y
+CHZ,CHERL,Cherline,N
+CIA,CALIMERA,Civil Aviation Authority,N
+CIB,CONDOR BERLIN,Condor,N
+CIC,AIR TRADER,ICC Canada,N
+CID,ACID,Asia Continental Airlines,N
+CIE,CZECHIA,Czech Government Flying Service,N
+CIG,SIRIUS AERO,Sirius-Aero,N
+CII,CITYFLY,Cityfly,N
+CIK,COUNTRY AIR,Country International Airlines,N
+CIL,CECIL,Cecil Aviation,N
+CIM,CIMBER,Cimber Air,Y
+CIO,CIOCCO,Il Ciocco International Travel Service,N
+CIR,AIR ARCTIC,Arctic Circle Air Service,N
+CIU,CIELOS,Cielos Airlines,N
+CIV,CIVAIR,Civil Aviation Authority of New Zealand,N
+CIW,CIVFLIGHT,Civair Airways,N
+CIX,CONNEXION,City Connexion Airlines,Y
+CJA,CANJET,CanJet,N
+CJC,COLGAN,Colgan Air,Y
+CJE,BIRD JET,Aeroservices Corporate,N
+CJG,ZHEJIANG,Zhejiang Airlines,N
+CJI,SEA JET,Corporate Jets,N
+CJR,CAVERTON AIR,Caverton Helicopters,N
+CJS,COMMONWEALTH,Commonwealth Jet Service,N
+CJT,CARGOJET,Cargojet Airways,N
+CKA,COOK-AIR,Cook Inlet Aviation,N
+CKE,CHECKMATE,Corporate Aviation Services,N
+CKK,CARGO KING,China Cargo Airlines,N
+CKL,CIRCLE CITY,Aviation Charter Services,N
+CKM,COSMOS,BKS Air (Rivaflecha),N
+CKR,CROWN AIR,Crown Air Systems,N
+CKS,CONNIE,Kalitta Air,N
+CLA,COMLUX,Comlux Aviation,N
+CLB,CALIBRATOR,Flight Precision Limited,N
+CLD,CLOWES,Clowes Estates Limited,N
+CLE,COLEMILL,Colemill Enterprises,N
+CLF,CLIFTON,Bristol Flying Centre,N
+CLG,CHALLAIR,Chalair Aviation,N
+CLH,HANSALINE,Lufthansa CityLine,Y
+CLI,CALIMA,Calima Aviacion,Y
+CLJ,CELLOJET,Cello Aviation,Y
+CLK,CLARKAIR,Clark Aviation,N
+CLL,AEROCASTILLO,Aerovias Castillo,N
+CLM,CARGO LINK,Cargo Link (Caribbean),N
+CLN,SEELINE,Barnes Olsen Aeroleasing,N
+CLP,CLUB PORTUGAL,Aero Club De Portugal,N
+CLR,CLINTON AIRWAYS,Trans America,N
+CLS,AIRISTO,Challenge Air Transport,N
+CLT,CARIBBEAN,Caribbean Air Transport,N
+CLU,CAROLUS,Triple Alpha,N
+CLV,AEROTRAINING,Lom Praha Flying School,N
+CLW,CENTRALWINGS,Centralwings,Y
+CLX,CARGOLUX,Cargolux,N
+CLY,CLAY-LACY,Clay Lacy Aviation,N
+CLZ,CLOUDLINE,Cloud 9 Air Charters,N
+CMA,EUROCENTRAL,Central European Airlines,N
+CME,COMET,Prince Edward Air,N
+CMF,COMPASSION,Air Care Alliance,N
+CMG,SUNSPY,Comet Airlines,N
+CMH,COMMODORE,Commair Aviation,N
+CMI,AIR MIKE,Continental Micronesia,Y
+CMJ,MUDANJIANG,Mudanjiang General Aviation,N
+CMK,CHERAVIA,Chernomor-Avia,N
+CML,COMMANDAIR,Commander Air Charter,N
+CMM,CAMALI,Compagnie Aerienne du Mali,N
+CMN,CIMMARON AIRE,Eckles Aircraft,N
+CMP,COPA,Copa Airlines,Y
+CMR,CAMEO,CAM Air Management,N
+CMS,ACCESS,Commercial Aviation,N
+CMT,CASEMENT,Casement Aviation,N
+CMU,LANNA AIR,Northern Aviation Service,N
+CMX,EL CAMINANTE,El Caminante Taxi Aereo,N
+CMY,CAPE SMYTHE AIR,Cape Smythe Air,N
+CMZ,CEE-EM STAIRS,CM Stair,N
+CNB,CITYHUN,Cityline Hungary,N
+CNC,CENCOR,Corporacion Aereo Cencor,N
+CND,CONDOMINICANA,Aero Continente Dominicana,N
+CNE,CONNECTOR,Air Toronto,N
+CNG,SID-AIR,Coastal Airways,N
+CNH,CHENANGO,Aquila Air,N
+CNI,SERAER,Empresa Nacional De Servicios Aereos,N
+CNJ,NINGHANG,Nanjing Airlines,N
+CNK,CHINOOK,Sunwest Home Aviation,N
+CNL,WYO-AIR,Centennial Airlines,N
+CNN,Canadian,Canadian World,N
+CNO,SCANOR,SAS Braathens,Y
+CNR,CONAERO,Condor Aero Services,N
+CNS,CENTENNIAL,Centennial Flight Centre,N
+CNT,KNET,CNET,N
+CNU,AIR CONSUL,Air Consul,N
+CNW,CHINA NORTHWEST,China Northwest Airlines,N
+CNX,CANEX,Allcanada Express,N
+CNY,CENTRAL LEONE,Central Airways,N
+COA,CONTINENTAL,Continental Airlines,Y
+COD,CONCORDAVIA,Concordavia,N
+COF,CONFORT,Confort Air,N
+COH,COLT,Coltishall Flying Training Unit,N
+COL,COLAIR,Columbia Airlines,N
+COM,COMAIR,Comair,Y
+CON,CONOCO,Continental Oil,N
+COO,CORPORATE,Corporate Airlink,N
+COP,COPPER STATE,Copper State Air Service,N
+COT,COTTESMORE,Cottesmore Flying Training Unit,N
+COV,HELICENTRE,Helicentre Coventry,N
+COW,COWI,Cowi,N
+COY,COYNE AIR,Coyne Aviation,N
+COZ,COSMIC AIR,Cosmic Air,N
+CPA,CATHAY,Cathay Pacific,Y
+CPB,PENTA,Corpac Canada,N
+CPD,CAPITAL DELTA,Capital Airlines,N
+CPF,TECHSERVICE,ATS Private Company,N
+CPG,CORPORANG,Corporacion Aeroangeles,N
+CPH,CHAMPAGNE,Champagne Airlines,N
+CPI,AIRCAI,CAI,N
+CPJ,CORPJET,Baltimore Air Transport,N
+CPL,CHAPARRAL,Chaparral Airlines,N
+CPN,CASPIAN,Caspian Airlines,Y
+CPO,MOKAN,Corporate Aircraft Company,N
+CPR,CORPAIR,Corporate Air,N
+CPS,COMPASS,Compass International Airways,N
+CPT,AIR SPUR,Corporate Air,N
+CPV,AIRCORPORATE,Air Corporate,N
+CPW,CHIPPEWA-AIR,Chippewa Air Commuter,N
+CPX,CAPAIR,Capital Air Service,N
+CPZ,Compass Rose,Compass Airlines,Y
+CQH,AIR SPRING,Spring Airlines,Y
+CQN,CHONG QING,Chongqing Airlines,Y
+CRA,CORAL,Coronado Aerolineas,N
+CRC,CONAIR-CANADA,Conair Aviation,N
+CRD,AIR CORRIDOR,Air Corridor,N
+CRE,CREE AIR,Cree Airways,N
+CRF,AIR CENTRAL,Air Central,N
+CRG,WHITE PELICAN,Cargoitalia,N
+CRH,HELI-MEX,CRI Helicopters Mexico,N
+CRJ,AIR CRUZAL,Air Cruzal,N
+CRK,BAUHINIA,Hong Kong Airlines,Y
+CRL,CORSAIR,Corsairfly,Y
+CRM,COMMANDERMEX,Commander Mexicana,N
+CRN,AEROCARIBBEAN,Empresa Aerocaribbean,N
+CRO,CROWN AIRWAYS,Crown Airways,Y
+CRP,AEROTRANSCORP,Aerotransportes Corporativos,N
+CRQ,CREE,Air Creebec,N
+CRR,CARRANZA,Carranza,N
+CRS,COMERCIAL AEREA,Comercial Aerea,N
+CRT,CARIBINTAIR,Caribintair,N
+CRV,CARGOIV,Cargo Ivoire,N
+CRW,REGAL,Crownair,N
+CRX,CROSSAIR,Cross Aviation,N
+CRY,CARRIERS,Primavia Limited,N
+CSA,CSA-LINES,Czech Airlines,Y
+CSC,SI CHUAN,Sichuan Airlines,Y
+CSD,DELIVERY,Courier Services,N
+CSE,OXFORD,CSE Aviation,N
+CSF,CALEDONIAN,Clasair,N
+CSH,SHANGHAI AIR,Shanghai Airlines,Y
+CSI,SKYPORT,Central Skyport,N
+CSJ,CASTLE,Castle Aviation,N
+CSK,CASCADE,Flightcraft,N
+CSL,CALIFORNIA SHUTTLE,California Air Shuttle,N
+CSM,LORRY,Ratkhan Air,N
+CSN,CHINA SOUTHERN,China Southern Airlines,Y
+CSO,CASAIR,Casino Airline,N
+CSP,CASPER AIR,Casper Air Service,N
+CSQ,CHASQUI,IBC Airways,N
+CST,COAST CENTER,Coast Air,N
+CSU,CHARI SERVICE,Chari Aviation Services,N
+CSV,COASTAL TRAVEL,Coastal Travels,N
+CSW,CHARTER SYSTEMS,Worldwide Air Charter Systems,N
+CSY,SHUANGYANG,Shuangyang General Aviation,N
+CSZ,SHENZHEN AIR,Shenzhen Airlines,Y
+CTA,CHAR-TRAN,Aero Charter and Transport,N
+CTE,TENGLONG,Air Tenglong,N
+CTG,CANADIAN COAST GUARD,Canadian Coast Guard,N
+CTH,TONGHANG,China General Aviation Corporation,N
+CTK,COSTOCK,East Midlands Helicopters,N
+CTL,CENTRAL COMMUTER,Central Airlines,N
+CTM,COTAM,Commandement Du Transport Aerien Militaire Francais,N
+CTN,CROATIA,Croatia Airlines,Y
+CTP,CORTAS,Tashkent Aircraft Production Corporation,N
+CTQ,CITYLINK,CTK Network Aviation,N
+CTR,CENTAURO,Aerlineas Centauro,N
+CTS,CENTER-SOUTH,Center-South,N
+CTT,CATT,Custom Air Transport,N
+CTV,ARE AVIACION,Escuela De Pilotos Are Aviacion,N
+CTW,THIRD CARGO,Cargo Three,N
+CTY,CENTURY,Cryderman Air Service,N
+CTZ,CATA,CATA L,N
+CUA,LIANHANG,China United Airlines,Y
+CUB,CUBANA,Cubana de Aviación,Y
+CUD,Cudlua,Air Cudlua,Y
+CUI,CAN-AIR,Cancun Air,N
+CUK,CHUKKA,Polo Aviation,N
+CUO,CUAHONTE,Aerocuahonte,N
+CUT,COURT AIR,Court Helicopters,N
+CVA,CHATHAM,Air Chathams,Y
+CVC,AVIACENTRE,Centre-Avia,N
+CVE,KABEX,Cabo Verde Express,N
+CVF,CLOVERLEAF,Dassault Falcon Jet Corporation,N
+CVG,CARILL,Carill Aviation,N
+CVL,COVAL,Coval Air,N
+CVO,CENTERVOL,Center Vol,N
+CVR,CHEVRON,Chevron U.S.A,N
+CVT,CVETA,Peran,N
+CVU,CANYON VIEW,Grand Canyon Airlines,N
+CVV,COMERAVIA,Comeravia,N
+CWA,CANADIAN WESTERN,Canadian Western Airlines,N
+CWC,CHALLENGE CARGO,Centurion Air Cargo,N
+CWD,AMBASSADOR,Caernarfon Airworld,N
+CWE,CELTIC,Celtic West,N
+CWH,WARPLANE HERITAGE,Canadian Warplane Heritage Museum,N
+CWK,CONTICOM,Comores Airlines,Y
+CWL,CRANWELL,Cranwell Flying Training Unit,N
+CWM,AIR MARSHALLS,Air Marshall Islands,Y
+CWN,CAMBRIAN,Cardiff Wales Flying Club,N
+CWP,COASTWATCH,Australian Customs Service,N
+CWT,TEXAS AIRWAYS,Texas Airways,N
+CWU,WUHAN AIR,Wuhan Airlines,N
+CWW,CANAIR,Canair,N
+CWX,CROW EXPRESS,Crow Executive Air,N
+CWY,CAUSEWAY,Woodgate Executive Air Charter,N
+CWZ,CAPWINGS,Capitol Wings Airline,N
+CXA,XIAMEN AIR,Xiamen Airlines,Y
+CXH,XINHUA,China Xinhua Airlines,N
+CXI,SHANXI,Shanxi Airlines,N
+CXJ,XINJIANG,Xinjiang Airlines,N
+CXN,CHINA SOUTHWEST,China Southwest Airlines,N
+CXO,CONROE AIR,Conroe Aviation Services,N
+CXP,RUBY MOUNTAIN,Xtra Airways,N
+CXS,CLIPPER CONNECTION,Boston-Maine Airways,N
+CYA,CHEYENNE AIR,Cheyenne Airways,N
+CYC,CYPRAIR,Cyprair Tours,N
+CYD,CYCLONE,Access Air,Y
+CYE,AEROCHEYENNE,Aerocheyenne,N
+CYF,COMPANY FLIGHT,Company Flight,N
+CYG,VICAIR,Yana Airlines,N
+CYH,YUNNAN,Yunnan Airlines,Y
+CYL,CITYLINER,Air One Cityliner,N
+CYM,Compair,Compass Airlines (Australia),N
+CYN,ZHONGYUAN,Zhongyuan Aviation,N
+CYO,COYOTE,Air Transport,N
+CYP,CYPRUS,Cyprus Airways,Y
+CYS,SKYBIRD,Cypress Airlines,N
+CYT,CRYSTAL-AIR,Crystal Shamrock,N
+CYZ,CHINA POST,China Postal Airlines,N
+DAA,DECUR,Decatur Aviation,N
+DAC,DACO,McDonnell Douglas,N
+DAD,DORADO AIR,Dorado Air,N
+DAE,YELLOW,DHL Aero Expreso,N
+DAF,DANISH AIRFORCE,Danish Air Force,N
+DAG,DAGAL,Dagestan Airlines,N
+DAH,AIR ALGERIE,Air Algerie,Y
+DAL,DELTA,Delta Air Lines,Y
+DAM,FLIGHT RESCUE,Kyrgyzstan Department of Aviation,N
+DAO,DALO AIRLINES,Daallo Airlines,Y
+DAP,DAP,Aerovias DAP,N
+DAR,DANISH ARMY,Danish Army,N
+DAS,AIRDAM,Damascene Airways,N
+DAT,BEE-LINE,Brussels Airlines,Y
+DAU,DAUAIR,Dauair,N
+DAV,DANA AIR,Dornier Aviation Nigeria,N
+DAY,DAYA,Daya Aviation,N
+DBA,DOUBLE-A,Air Alpha,N
+DBD,AIR NIAGARA,Air Niagara Express,N
+DBJ,DUCHESS,Duchess of Britany (Jersey) Limited,N
+DBK,SEAGULL,Dubrovnik Air,Y
+DBR,DUTCHBIRD,Dutchbird,N
+DCA,DREAM CATCHER,Dreamcatcher Airways,N
+DCC,CARICARGO,Caribbean Air Cargo,N
+DCD,DUCARD,Air 26,Y
+DCE,DUTCH CARIBBEAN,Dutch Caribbean Express,N
+DCL,DON CARLOS,Transportes Aereos Don Carlos,N
+DCM,DOT COM,FLTPLAN,N
+DCN,DIPLOMATIC CLEARANCE,Federal Armed Forces,N
+DCS,TWIN STAR,Daimler Chrysler Aviation,N
+DCV,DISCOVER,Discover Air,N
+DCX,DAIMLER,Daimler-Chrysler,N
+DDA,DUSTY,D & D Aviation,N
+DEA,JET SERVICE,Delta Aerotaxi,Y
+DEE,TACAIR,Dixie Airways,N
+DEF,TIRPA,Aviation Defense Service,N
+DEG,DEGGER,Air Service Groningen,N
+DEL,RED TAIL,Carib Aviation,N
+DER,DEER JET,Deer Jet,N
+DES,CHILCOTIN,Chilcotin Caribou Aviation,N
+DET,SAMAL,DETA Air,N
+DEV,RED DEVILS,Red Devils Parachute Display Team,N
+DFA,AERO COACH,Aero Coach Aviation,N
+DFS,DWYAIR,Dwyer Aircraft Services,N
+DGO,DGO JET,DGO Jet,N
+DGT,DIGITAL,Digital Equipment Corporation,N
+DGX,DASNA,Dasnair,N
+DHC,DEHAVILLAND,De Havilland,N
+DHE,HELIDAP,DAP Helicopteros,N
+DHI,ADAM SKY,Adam Air,Y
+DHK,WORLD EXPRESS,DHL Air,N
+DHL,DAHL,Astar Air Cargo,N
+DHM,ARCHER,Archer Aviation,N
+DHV,WORLDSTAR,DHL Aviation,N
+DHX,DILMUN,DHL International,N
+DIA,BLUE SKY,Direct Air,N
+DIC,AEROMEDICA,Aeromedica,N
+DIN,AERODIN,Aerodin,N
+DIP,DIPFREIGHT,Diplomatic Freight Services,N
+DIR,DIRGANTARA,Dirgantara Air Service,N
+DIS,DI AIR,Di Air,N
+DIX,DIX FLIGHT,Dix Aviation,N
+DJA,ANTINEA,Antinea Airlines,N
+DJB,DJIBOUTI AIR,Djibouti Airlines,Y
+DJE,DURANGO JET,Durango Jet,N
+DJS,DAYJET,DayJet,N
+DJT,DENVER JET,Denver Jet,N
+DJU,AIR DJIB,Air Djibouti,N
+DKE,DUKE,Jubilee Airways,N
+DKH,JUNEYAO AIRLINES,Juneyao Airlines,Y
+DKN,DECCAN,Deccan Aviation,N
+DKT,DAKOTA,Sioux Falls Aviation,N
+DKY,DAKOY,Servicios Aereos Elite,N
+DLA,DOLOMOTI,Air Dolomiti,Y
+DLH,LUFTHANSA,Lufthansa,Y
+DLI,DELTA EXPRESS,Delta Express International,N
+DLK,DEKKANLANKA,Deccan Aviation (Lanka),N
+DLR,DALA AIR,Dala Air Services,N
+DLS,AEROMODELO,Aero Modelo,N
+DLU,DEL SUR,Aerolineas Del Sur,N
+DMC,DINAMICAMONT,Aerodinamica de Monterrey,N
+DMI,AERODINAMICO,Aeroservicios Dinamicos,N
+DMO,DOMODEDOVO,Domodedovo Airlines,Y
+DNA,AERODESPACHOS,Aerodespachos De El Salvador,N
+DNC,FLYINGOLIVE,Aeroynamics Malaga,N
+DND,DINDER,Eldinder Aviation,N
+DNI,AERO DENIM,Servicios Aereos Denim,N
+DNJ,DYNAJET,Aerodynamics Incorporated,N
+DNK,DIRECT JET,D&K Aviation,N
+DNL,DUTCH ANTILLES,Dutch Antilles Express,Y
+DNM,DENIM,Denim Air,Y
+DNR,DYNAMAIR,Dynamair Aviation,N
+DNU,DANU,Danu Oro Transportas,N
+DNV,DONAVIA,Aeroflot-Don,Y
+DNY,DANISH NAVY,Danish Navy,N
+DOA,DOMINICANA,Dominicana de Aviaci,Y
+DOB,DOBROLET,Dobrolet,Y
+DOC,HELIDOC,Norsk Luftambulanse,N
+DOI,INTERIOR,U.S. Department of the Interior,N
+DOJ,JUSTICE,Justice Prisoner and Alien Transportation System,N
+DOM,DOS MUNDOS,Dos Mundos,N
+DON,DONAIR,Donair Flying Club,N
+DOP,DANCOPTER,Dancopter,N
+DOR,DORNIER,Dornier,N
+DOT,DOT TEL,Telnic Limited,N
+DPL,DOME,Dome Petroleum,N
+DRB,DIDIER,Didier Rousset Buy,N
+DRC,TRITON AIR,Triton Airlines,N
+DRD,ALADA AIR,Air Madrid,Y
+DRE,MICHIGAN,Drummond Island Air,N
+DRK,ROYAL BHUTAN,Druk Air,Y
+DRM,DARTMOOR,Airways Flight Training,N
+DRN,DISCOS REYNOSA,Central De Discos De Reynosa,N
+DRO,AERONORESTE,Aeronaves Del Noreste,N
+DRT,DARTA,Darta,N
+DRU,MIRNY,Alrosa Mirny Air Enterprise,Y
+DRY,DERAYA,Deraya Air Taxi,N
+DSA,DANBURY AIRWAYS,Danbury Airways,N
+DSC,ADDIS CARGO,Addis Air Cargo Services,N
+DSH,DASH CHARTER,Dash Air Charter,N
+DSK,SKYBANNER,Aero Algarve,N
+DSL,DIESEL,Meridian Aviation,N
+DSM,LAN AR,LAN Argentina,Y
+DSN,DESNA,DESNA,N
+DSO,DASSAULT,Dassault Falcon Service,N
+DSQ,DASAB AIR,Dasab Airlines,N
+DSR,DAIRAIR,DAS Air Cargo,N
+DST,DESERT,Aex Air,N
+DSU,DELTA STATE,Delta State University,N
+DSY,DSY,Dennis Sky,Y
+DTA,DTA,TAAG Angola Airlines,Y
+DTH,TASSILI AIR,Tassili Airlines,N
+DTN,DATA AIR,Data International,N
+DTR,DANISH,DAT Danish Air Transport,Y
+DTV,DUTCH VALLEY,Centre Airlines,N
+DTY,DESTINY,Destiny Air Services,N
+DUB,DUBAI,Dubai Airwing,N
+DUK,LION KING,Ducair,N
+DUN,DUNAIR,Dun'Air,N
+DUO,FLY DUO,Duo Airways,N
+DVA,DISCOVERY AIRWAYS,Discovery Airways,N
+DVB,DONSEBAI,Don Avia,N
+DVI,AERO DAVINCI,Aero Davinci International,N
+DWA,DENSE,Dense Airways,Y
+DWN,DAWN AIR,Dawn Air,N
+DWR,DELAWARE,Delaware Skyways,N
+DWT,DARWIN,Darwin Airline,Y
+DWW,DON JUAN,Jet Courier Service,N
+DXH,EAST STAR,East Star Airlines,N
+DXP,DALLAS EXPRESS,Dallas Express Airlines,N
+DXT,Dexter,Dexter (DXT),N
+DYE,DYNAMIC,Dynamic Air,N
+DYN,AERO DYNAMIC,Aero Dynamics,N
+EAB,SWISS EAGLE,Swiss Eagle,N
+EAC,EXECAIR,Executive Air Charter,N
+EAD,AERO-ESCOLA,EAA Escola De Aviacao Aerocondor,N
+EAE,AECA,Aeroservicios Ecuatorianos,N
+EAF,EUROCHARTER,European Aviation Air Charter,N
+EAH,EASTERN,Baltimore Airways,N
+EAI,ELAIR,Elite Air,N
+EAK,EAKAZ,Euro-Asia Air,N
+EAL,STAR WING,European Air Express,Y
+EAM,EMBASSY AIR,Embassy Airlines,N
+EAN,NIGERIA EXPRESS,Skypower Express Airways,N
+EAP,AERO-PYRENEES,Aero-Pyrenees,N
+EAR,EJECUTIVO-AEREO,Transporte Ejecutivo Aereo,N
+EAS,AEROSPACE,Executive Aerospace,N
+EAT,TRANS EUROPE,Air Transport,N
+EAV,EAVA,Eastern Atlantic Virtual Airlines,Y
+EAX,EASTEX,Eastern Air Executive,N
+EAY,REVAL,Aero Airlines,N
+EAZ,EASAIR,Eastern Air,N
+EBA,BOND AVIATION,Bond Aviation,N
+EBC,CALIXJET,Aero Ejecutivo De Baja California,N
+EBE,MINEBEA,Minebea Technologies,N
+EBF,SKYRUNNER,MSR Flug-Charter,N
+EBG,EUROSENSE,Eurosense,N
+ECA,EUROCYPRIA,Eurocypria Airlines,Y
+ECB,COASTAL CLIPPER,European Coastal Airlines,N
+ECC,Cigogne,Crossair Europe,N
+ECD,ECOTOUR,Ecotour,N
+ECE,AIRCITY,Air City,N
+ECF,EUROCOPTER,Eurocopter,N
+ECG,EJECTUIVOS RCG,Aero Ejecutivos RCG,N
+ECI,EASTERN CAROLINA,Eastern Carolina Aviation,N
+ECJ,EASTCOAST JET,East Coast Jets,N
+ECL,AERO CASTELLANA,Aeronautica Castellana,N
+ECM,AERO COMERCIALES,Aerolineas Comerciales,N
+ECN,EURO CONTINENTAL,Euro Continental AIE,N
+ECQ,SKYBRIDGE,Eco Air,N
+ECS,ECHO,Executive Aircraft Charter and Charter Services,N
+ECT,EASTWAY,East Coast Airways,N
+ECU,ECUAVIA,Ecuavia,Y
+ECV,EQUATOGUINEA,Ecuatoguineana De Aviacion (EGA),N
+ECX,AIR ECOMEX,Ecomex Air Cargo,N
+ECY,ECHELON,Euroceltic Airways,N
+EDA,ANDES,Aerolineas Nacionales Del Ecuador,N
+EDC,SALTIRE,Edinburgh Air Charter,N
+EDD,LINEAS DURANGO,Lineas Aereas Ejectuivas De Durango,N
+EDJ,EDWARDS,Edwards Jet Center of Montana,N
+EDL,POLICE EDELWEISS,Polizeihubschrauberstaffel Bayern,N
+EDO,ELIDOLOMITI,Elidolomiti,N
+EDR,ELDORADRO,Lineas Aereas Eldorado,N
+EDW,EDELWEISS,Edelweiss Air,Y
+EEA,ECUATORIANA,Empresa Ecuatoriana De Aviacion,Y
+EET,AESTE,Air Este,N
+EEU,EUROFLY,Eurofly Service,Y
+EEZ,E-FLY,Eurofly,N
+EFA,Far Eastern,Far Eastern Air Transport,Y
+EFC,FLIGHT TAXI,Air Mana,N
+EFD,EVER FLIGHT,EFD Eisele Flugdienst,N
+EFG,ELIFRIULIA,Elifriulia,N
+EFS,EFAOS,EFAOS- Agencia De Viagens e Turismo,N
+EFT,EMBASSY FREIGHT,Embassy Freight Company,N
+EFY,EASYFLY,EasyFly,Y
+EGF,EAGLE FLIGHT,American Eagle Airlines,Y
+EGH,BBN,BBN-Airways,Y
+EGJ,EAGLE JET,Eagle Jet Charter,N
+EGL,PRESTIGE,Capital Trading Aviation,N
+EGN,FRENCH EAGLE,Eagle Aviation France,N
+EGO,GAUTENG,Gauteng Air Cargo,N
+EGR,EAGLE SIERRA,Eagle Air,N
+EGS,EAGLES,Eagles Airlines,Y
+EGU,AFRICAN EAGLE,Eagle Aviation,N
+EGV,GLEISNER,Enrique Gleisner Vivanco,N
+EGX,THAI EAGLE,Eagle Air Company,N
+EHA,AIRE HAMPTON,East Hampton Aire,N
+EHD,PLATINUM AIR,E H Darby Aviation,N
+EHN,EAST HORIZON,East Horizon,Y
+EHR,ROTOR,Valfell-Verkflug,N
+EIA,EVERGREEN,Evergreen International Airlines,Y
+EIC,EXCARGO,Express International Cargo,N
+EIJ,EFATA,Efata Papua Airlines,N
+EIN,SHAMROCK,Aer Lingus,Y
+EIR,EIRJET,Eirjet,N
+EIS,COOL,EIS Aircraft,N
+EIX,AIR EXPORTS,Ei Air Exports,N
+EJA,EXECJET,NetJets,Y
+EJC,GRUPOEJECUTIVA,Grupo De Aviacion Ejecutiva,N
+EJD,ELITE DUBAI,Elite Jets,N
+EJM,JET SPEED,Executive Jet Management,N
+EJO,MIDJET,Execujet Middle East,N
+EJP,EJECCORPORATIVOS,Aeroservicios Ejecutivos Corporativos,N
+EJS,EEJAY SERVICE,Eurojet Servis,N
+EJT,ECLIPSE JET,Eclipse Aviation,N
+EJV,EJECUTIVA,Compania Ejecutiva,N
+EKA,EQUAFLIGHT,Equaflight Service,N
+EKC,BLUE GOOSE,East Kansas City Aviation,N
+ELB,ELILOBARDIA,Elieuro,N
+ELG,ALPI EAGLES,Alpi Eagles,N
+ELH,LARIO,Elilario Italia,N
+ELJ,ELITE JET,Delta Air Elite,N
+ELL,ESTONIAN,Estonian Air,Y
+ELM,CRELAM,Crelam,N
+ELO,EUROLOT,Eurolot,Y
+ELS,EL SAL,El Sal Air,N
+ELT,ELLIOT,Elliott Aviation,N
+ELV,AEREOS SELVA,Transportes Aereos Nacionales De Selva Tans,N
+ELW,YELLOW WINGS,Yellow Wings Air Services,N
+ELX,ELAN,Elan Express,N
+ELY,ELAL,El Al Israel Airlines,Y
+EMB,EMBRAER,Empresa Brasileira De Aeronautica,N
+EMD,EAGLEMED,Eaglemed (Ballard Aviation),N
+EME,EMAIR,Eastern Metro Express,N
+EMI,BLUE SHUTTLE,Premium Air Shuttle,N
+EMN,AGENCY,Examiner Training Agency,N
+EMP,EMPIRE,Empire Air Service,N
+EMR,ZENMOUR,Zenmour Airlines,N
+EMS,SERVIEMPRESARIAL,Aero Servicios Empresariales,N
+EMT,EMETEBE,Emetebe,N
+EMX,EUROMANX,Euromanx Airways,N
+ENA,ENA,Direccion General de Aviacion Civil y Telecomunicasciones,N
+ENC,ENDECOTS,Endecots,N
+END,ARRENDADORA,Arrendoora y Transportadora Aerea,N
+ENI,ENIMEX,Enimex,N
+ENJ,ENERJET AIR,Enerjet,Y
+ENK,ENKOR,Enkor JSC,N
+ENS,ENTERGY SHUTTLE,Entergy Services,N
+ENT,DATENT,DAT Enterprise Limited,N
+ENV,ENDEAVOUR,Victoria Aviation,N
+ENW,AERONOR,Aeronaves Del Noroeste,N
+ENY,Envoy,Envoy Air,Y
+ENZ,ENZO,Jota Aviation,Y
+EOA,LOMBARDA,Elilombarda,N
+EOL,EOLE,Airailes,N
+EOM,AERO ERMES,Aero Ermes,N
+EOS,ELIOSSOLA,Eliossola,N
+EPA,DONGHAI AIR,Shenzhen Donghai Airlines,N
+EPB,EAST PAC,Eastern Pacific Aviation,N
+EPC,ESPACE,Espace Aviation Services,N
+EPE,AEROEMPRESARIAL,Aero Empresarial,N
+EPL,EMPRESARIALES,Aero Transportes Empresariales,N
+EPS,EPPS AIR,Epps Air Service,N
+EQC,ECUA-CARGO,Ecuatorial Cargo,N
+EQL,EQUATORIAL,Air S,N
+EQZ,ZAMBIA CARGO,Equatair Air Services (Zambia),N
+ERC,ESSO,Esso Resources Canada,N
+ERE,AIR ERIE,Erie Airways,N
+ERF,ERFOTO,Erfoto,N
+ERG,AVIANERGO,Avianergo,N
+ERH,ERAH,Era Helicopters,N
+ERI,ASERGIO,Aero Servicios Regiomontanos,N
+ERJ,JET ITALIA,Eurojet Italia,N
+ERK,AEROSEC,Aerosec,N
+ERM,EOMAAN,Aeromaan,N
+ERO,ECHO ROMEO,Sun D'Or,Y
+ERR,ERAH,Era Alaska,Y
+ERT,ERITREAN,Eritrean Airlines,Y
+ERV,YEREVAN-AVIA,Yerevan-Avia,N
+ERX,EARTH AIR,Earth Airlines Services,N
+ESB,AEROSABA,Aerosaba,N
+ESC,SOLAMERICA,El Sol De America,N
+ESE,ENSENADA ESPECIAL,Ensenada Vuelos Especiales,N
+ESI,ELISERVIZI,ESI Eliservizi Italiani,N
+ESJ,EASTERN SKYJETS,Eastern Sky Jets,N
+ESK,RELAX,SkyEurope,Y
+ESL,RADUGA,Russian Sky Airlines,N
+ESN,EURO SUN,Euro Sun,N
+ESR,Eastar,Eastar Jet,Y
+ESS,NEW DAWN,Eos Airlines,N
+EST,CARGAINTER,Carga Express Internacional,N
+ESU,ALESUR,Aerolineas Ejecutivas Del Sureste,N
+ESX,CATFISH,Euroskylink,N
+ESZ,ESPERANZA,Aeronautica Le Esperanza,N
+ETA,ESTRELLAS,Estrellas Del Aire,N
+ETC,TRANATTICO,ATTICO,N
+ETD,ETIHAD,Etihad Airways,Y
+ETE,AEROSIETE,Aero Siete,N
+ETH,ETHIOPIAN,Ethiopian Airlines,Y
+ETL,ENTEL,Patterson Aviation Company,N
+ETM,ETRAM,Etram Air Wing,N
+ETN,CHMINIR,Chim-Nir Aviation,N
+ETP,TESTER,Empire Test Pilots' School,N
+ETS,EXTRANS,Flygtransporter I Nykoping,N
+ETV,EURO EXEC,European Executive,N
+EUG,EUROGUINEA,Euroguineana de Aviacion,N
+EUJ,UNION JET,EUjet,N
+EUK,SNOWBIRD,Air Atlanta Europe,N
+EUP,EUROSTAR,Euroair,N
+EUT,FIESTA,European 2000 Airlines,N
+EUU,EUROAMERICAN,Euroamerican Air,N
+EUV,EuropeSky,EuropeSky,Y
+EUY,EUROAIRWAYS,EU Airways,N
+EVA,EVA,EVA Air,Y
+EVC,Comfort Express,Comfort Express Virtual Charters Albany,Y
+EVE,SUNBEAM,Air Evex,N
+EVM,SCIENCE,Natural Environment Research Council,N
+EVN,EURAVIATION,Euraviation,N
+EVR,DIANA,Aeronautical Academy of Europe,N
+EWA,EASTWEST,East-West Airlines,N
+EWG,EUROWINGS,Eurowings,Y
+EWS,WORLD ENTERPRISE,Enterprise World Airways,N
+EWW,EMERY,Emery Worldwide Airlines,N
+EXA,CANADIAN EXECAIRE,Execair Aviation,N
+EXB,BRAZILIAN ARMY,Brazilian Army Aviation,N
+EXC,ECHO EXPRESS,European Executive Express,N
+EXE,EXEC,Executive Flight,N
+EXF,EXIMFLIGHT,Eximflight,N
+EXG,EXCHANGE,Air Exchange,N
+EXH,BATMAN,G5 Executive,N
+EXK,EXECUTIVE EAGLE,Executive Airlines,N
+EXM,EXAM,United Kingdom Civil Aviation Authority,N
+EXN,EXIN,Exin,N
+EXP,EXPRESS AIR,Business Express Delivery,N
+EXR,EXPERTOS ENCARGA,Expertos En Carga,N
+EXS,CHANNEX,Jet2.com,Y
+EXT,EXECUTIVE,Night Express,N
+EXU,SACAIR,Executive Airlines,N
+EXV,EXPOAVIA,Expo Aviation,N
+EXW,ECHOLINE,Executive Airlines Services,N
+EXX,EXPRESS INTERNATIONAL,International Air Corporation,N
+EXY,EXPRESSWAYS,South African Express,N
+EXZ,TWIGA,East African Safari Air Express,N
+EYE,SOCKEYE,F.S. Air Service,N
+EZA,EZNIS,Eznis Airways,Y
+EZB,EICHENBURGER,Flugschule Eichenberger,N
+EZE,EASTFLIGHT,Eastern Airways,Y
+EZY,EASY,easyJet,Y
+FAC,FAROECOPTER,Atlantic Helicopters,N
+FAD,AIR FRONTIER,Rog-Air,N
+FAE,WILDGOOSE,Freshaer,N
+FAF,FRENCH AIR FORCE,Force Aerienne Francaise,N
+FAG,FUAER,Argentine Air Force,N
+FAH,BLUE STRIP,Farnair Hungary,N
+FAJ,FIJIAIR,Air Fiji,N
+FAK,FACTS,Financial Airxpress,N
+FAL,FRIENDSHIP,Friendship Air Alaska,N
+FAM,FAASA,Fumigacion Aerea Andaluza,N
+FAN,FANBIRD,AF-Air International,N
+FAO,PANTHER,Falcon Air Express,N
+FAR,FALCAIR,Falcon Air,N
+FAS,FREEDOM AIRWAYS,Freedom Airways,N
+FAT,FARNER,Farnair Switzerland,N
+FAU,FALCON AIRLINE,Falcon Airline,N
+FAV,FAIRAVIA,Fair Aviation,N
+FAW,FALWELL,Falwell Aviation,N
+FAX,FAIRFAX,Midwest Air Freighters,N
+FAY,FAYBAN AIR,Fayban Air Services,N
+FAZ,FLINT AIR,Flint Aviation Services,N
+FBA,FAB AIR,Fab Air,N
+FBF,FINE AIR,Fine Airlines,N
+FBL,FBL,Fly Brasil,Y
+FCA,JETSET,First Choice Airways,Y
+FCB,COBALT,COBALT,Y
+FCC,FIRST CAMBODIA,First Cambodia Airlines,N
+FCE,FLYCOLUMBIA,Flycolumbia,N
+FCI,FAST CHECK,Air Carriers,N
+FCK,NAV CHECKER,Flight Calibration Service,N
+FCL,FLORIDA COASTAL,Florida Coastal Airlines,N
+FCM,FINNCOMM,Flybe Finland Oy,Y
+FCN,FALCON,Falcon Air,N
+FCO,AEROFRISCO,Aerofrisco,N
+FCP,FLIGHTCORP,Flight Corporation,N
+FCR,FLYING CARPET,Flying Carpet Company,N
+FCS,MEXFACTS,Facts Air,N
+FCT,DEALER,Fly CI Limited,N
+FCV,NAVAIR,Flight Centre Victoria,N
+FDA,AIR SANKORE,African Airlines,N
+FDL,FARMINGDALE STATE,Farmingdale State University,N
+FDN,FLYING DOLPHIN,Flying Dolphin Airlines,N
+FDO,FRENCH CUSTOM,France Douanes,N
+FDR,FEDAIR,Federal Air,N
+FDS,FLYDOC,African Medical and Research Foundation,N
+FDX,FEDEX,Federal Express,N
+FEC,FALCON EXPRESS,Denver Express,N
+FED,FEDERALES,Lineas Aereas Federales,N
+FEE,FLY EURO,Fly Europa Limited,N
+FEI,ARCTIC EAGLE,Eagle Air Iceland,N
+FEO,FERINCO,Aeroferinco,N
+FER,FERIA,Feria Aviacion,N
+FES,AERO ALFE,Aero Taxis Y Servicios Alfe,N
+FEX,FLIGHTEXEC,Flightexec,N
+FFA,AVIALESOOKHRANA,Avialesookhrana,N
+FFB,FOXTROT FOXTROT,Africair Service,N
+FFC,FAIROAKS,Fairoaks Flight Centre,N
+FFD,FIRST FLIGHT,Stuttgarter Flugdienst,N
+FFF,INTER FREEDOM,Freedom Air Services,N
+FFG,WITCHCRAFT,Flugdienst Fehlhaber,N
+FFH,PEACE AIR,Shalom Air Services,N
+FFI,INFINIT,Infinit Air,N
+FFM,FIREFLY,Firefly,Y
+FFP,FLYING FISH,Fischer Air Polska,N
+FFR,FISCHER,Fischer Air,N
+FFS,FORESTRY,Florida Department of Agriculture,N
+FFT,FRONTIER FLIGHT,Frontier Airlines,Y
+FFU,FERRANTI,GEC Marconi Avionics,N
+FFV,SWIFT TANGO,Fly540,Y
+FFY,FUN FLYING,Fun Flying Thai Air Service,N
+FGA,GEORGIA FED,Georgian Aviation Federation,N
+FGC,FORESTALES,Departmento De Agricultura De La Generalitat De Cataluna,N
+FGL,Applewood,Futura Gael,N
+FGN,FRANCE GENDARME,Gendarmie Nationale,N
+FGP,FLYING CENTER,Flying-Research Aerogeophysical Center,N
+FGS,ELITELLINA,Elitellina,N
+FGT,FREIAERO,Aero Freight,N
+FHE,FLYHELLO,Hello,Y
+FHI,FLYHIRELAND,FlyHigh Airlines Ireland (FH),Y
+FHL,FINDON,Fast Helicopters,N
+FHS,HELISCOT,Forth and Clyde Helicopter Services,N
+FHY,FREE BIRD,Free Bird Airlines,N
+FIA,ISLANDAIR,Four Island Air,N
+FIC,AEROSAFIN,Aerosafin,N
+FIF,AIR FINLAND,Air Finland,Y
+FII,FLIGHT CHECKER,Aerodata Flight Inspection,N
+FIL,FLYLINE,Fly Line,N
+FIN,FINNAIR,Finnair,Y
+FIR,FIRSTLINE AIR,First Line Air,N
+FIV,FIVE STAR,Citationshares,N
+FIX,AIRFIX,Airfix Aviation,Y
+FJC,FALCONJET,Falcon Jet Centre,N
+FJE,ENVOY,Silverjet,N
+FJI,PACIFIC,Air Pacific,Y
+FJM,Greenheart,Fly Jamaica Airways,Y
+FJS,FLORIDAJET,Florida Jet Service,N
+FKA,Skippy,Flying kangaroo Airline,Y
+FKI,KIEL AIR,FLM Aviation Mohrdieck,N
+FKL,KELNER,Kelner Airways,N
+FKS,FOCUS,Focus Air,N
+FLA,PALM,Midway Express,N
+FLB,FLB,German Air Force - FLB,Y
+FLC,FLIGHT CHECK,FINFO Flight Inspection Aircraft,N
+FLE,FLAIR,Flair Airlines,N
+FLF,FRIEND AIR,Friendship Airlines,N
+FLG,FLAGSHIP,Pinnacle Airlines,Y
+FLH,MILE HIGH,Sky Bus,N
+FLI,FAROELINE,Atlantic Airways,Y
+FLK,FLYLINK,Flylink Express,N
+FLL,FEDERAL AIRLINES,Federal Airlines,N
+FLM,FLY WORLD,Fly Air,N
+FLN,ILIAS,Flamingo Air-Line,N
+FLO,FLYCOM,Flycom,N
+FLP,AEROCLUB FLAPS,Aeroclub Flaps,N
+FLR,FLEETAIR,Fleetair,N
+FLS,FAIRLINE,Fairlines,N
+FLT,FLIGHTLINE,Flightline,Y
+FLU,YELLOW FLYER,Flugschule Basel,N
+FLW,QUICKFLOW,FLowair Aviation,N
+FLX,FLIGHT EXPRESS,Flight Express,N
+FLY,FLYBIRD,Fly Me Sweden,N
+FLZ,AIR FLORIDA,Air Florida,Y
+FMC,CLAESSENS,Claessens International Limited,N
+FMG,HUSKY,FMG Verkehrsfliegerschule Flughafen Paderborn-Lippstadt,N
+FMR,FLAMINGO AIR,Flamingo Air,N
+FMS,HADI,Hadison Aviation,N
+FMY,FRENCH ARMY,Aviation Legere De L'Armee De Terre,N
+FNA,NORLAND,Norlandair,Y
+FNC,FINALAIR CONGO,Finalair Congo,N
+FNF,FINNFORCE,Finnish Air Force,N
+FNG,FINNGUARD,Frontier Guard,N
+FNK,AURIKA,Feniks Airline,N
+FNL,FINN FLIGHT,Oulun Tilauslento,N
+FNO,RIAZOR,Aeroflota Del Noroeste,N
+FNT,FLIGHT INTERNATIONAL,L-3 Communications Flight Internation Aviation,N
+FNV,TRANSAVIASERVICE,Transaviaservice,N
+FNX,AERO FENIX,Aero Fenix,N
+FNY,FRENCH NAVY,France Marine Nationale,N
+FOB,FORDAIR,Ford Motor Company,N
+FOC,FOCA,Office Federal De'Aviation Civile,N
+FOM,FREE AIR,Freedom Air,N
+FOR,FORMULA,Formula One Management,N
+FPG,TAG AVIATION,TAG Aviation,N
+FPO,FRENCH POST,Europe Airpost,N
+FPS,FLIGHTPASS,Flightpass Limited,N
+FPT,FlyPortugal,FlyPortugal,Y
+FPY,AFRICOMPANY,African Company Airlines,N
+FQR,cheapflying,CheapFlyingInternational,N
+FRA,RUSHTON,FR Aviation,N
+FRC,FRANCHE COMPTE,Icare Franche Compte,N
+FRD,FORD,Ford Motor Company,N
+FRE,FREEDOM,Freedom Air,Y
+FRG,FREIGHT RUNNERS,Freight Runners Express,N
+FRJ,AFRIJET,Afrijet Airlines,N
+FRK,AFRIFAST,Afrika Aviation Handlers,N
+FRL,FREEDOM AIR,Freedom Airlines,Y
+FRM,FEDARM,Federal Armored Service,N
+FRN,FARNED,Farnair Netherlands,N
+FRQ,CHARTER AFRIQUE,Afrique Chart'air,N
+FRR,FRESH AIR,Fresh Air,N
+FRW,FARWEST,Farwest Airlines,N
+FSA,FOSTER-AIR,Foster Aviation,N
+FSB,SEABIRD,FSB Flugservice & Development,N
+FSC,FOUR STAR,Four Star Aviation / Four Star Cargo,N
+FSD,FLUGSERVICE,EFS-Flugservice,N
+FSH,FLASH,Flash Airlines,N
+FSL,FLIGHTSAFETY,Flight Safety Limited,N
+FSR,FLIGHTSTAR,Flightstar Corporation,N
+FST,FAST TRACK,Aereos Limited,N
+FSW,FASO,Faso Airways,N
+FSX,FLAG,Flagship Express Services,N
+FTA,FRONTIER-AIR,Frontier Flying Service,Y
+FTC,AFFAIRES TCHAD,Air Affaires Tchad,N
+FTE,FOTOGRAFIA,Fotografia F3,N
+FTM,FLYTEAM,Flyteam Aviation,N
+FTP,FOOTPRINT,Keystone Aerial Surveys,N
+FTR,FINISTAIR,Finist'air,N
+FTS,FIRST SABRE,First Sabre,N
+FTY,FLY TYROL,ABC Bedarsflug,N
+FUA,FUTURA,Futura International Airways,N
+FUJ,FUJAIRAH,Fujairah Aviation Centre,N
+FUN,FUNTSHI,Funtshi Aviation Service,N
+FVA,AIR VIRGINIA,Cardinal/Air Virginia,N
+FVG,Nico,VG Airlines (IV),N
+FVM,ELEGANT,Flugfelag Vestmannaeyja,Y
+FVS,FALCON AVIATION,Falcon Aviation Services,N
+FWA,FREEWAYAIR,Interstate Airline,N
+FWC,FREEWAY,Freeway Air,N
+FWD,FAIR WIND,Fair Wind Air Charter,N
+FWI,FRENCH WEST,Air Caraïbes,Y
+FWL,FLO WEST,Florida West International Airways,Y
+FWY,FAIRWAYS,Fairways Corporation,N
+FXA,EFFEX,Express Air,N
+FXC,AIR FUTURE,Fortunair Canada,N
+FXF,FOX FLIGHT,VIP Air Charter,N
+FXI,FAXI,Air Iceland,Y
+FXL,FLY EXCELLENT,Fly Excellent,N
+FXR,WILDFOX,Foxair,N
+FXY,FLEXY,Flexair,N
+FYA,FLYANT,Servicios Aereos Integrales / Flyant,N
+FYE,FLYME,Easy Link Aviation Services,N
+FYG,FLYING GROUP,Flying Service,N
+FYH,FLY HIGH,Flyhy Cargo Airlines,Y
+FYJ,Fast Jet,FLYJET,Y
+FYN,FLYNN,Comfort Air,N
+FYS,AMERICAN FLYERS,American Flyers,N
+FZW,Fresh Express,Fly Africa Zimbabwe,Y
+GAA,BIZEX,Business Express,N
+GAB,GENDALL,Gendall Air,N
+GAD,SOUTHCOAST,South Coast Aviation,N
+GAE,GRAND EXPRESS,Grand Aire Express,N
+GAF,GERMAN AIR FORCE,German Air Force,N
+GAG,GLOBAL AIRGROUP,Global Air Operations,N
+GAH,GAMHELICO,Ga-Ma Helicoptere,N
+GAI,GROMOV AIRLINE,Moskovia Airlines,Y
+GAK,AVIAGROUP,Global Aviation and Services Group,N
+GAL,GALAXY,Galaxy Air,N
+GAM,GERMAN ARMY,German Army,N
+GAN,GANAIR,Gander Aviation,N
+GAO,GOLDEN,Golden Air,Y
+GAP,ORIENT PACIFIC,Air Philippines,Y
+GAQ,GOLFAIR,Golfe Air Quebec,N
+GAS,GALENA AIR SERVICE,Galena Air Service,N
+GAT,GULF TRANS,Gulf Air Inc,N
+GAU,AEROGAUCHO,Aerogaucho,N
+GAV,GRANAVI,Granada Aviacion,N
+GAX,GRAND AIRE,Full Express,N
+GBA,GULF BAHRAIN,Gulf Air Bahrain,Y
+GBB,GLOBE,Global Aviation Operations,N
+GBE,GABEX,Gabon Express,N
+GBJ,GLOBAL JET,Aero Business Charter,N
+GBK,GABON AIRLINES,Gabon Airlines,Y
+GBL,GEEBEE AIRWAYS,GB Airways,Y
+GBN,ATLANTIC GABON,Atlantic Airlines,N
+GBR,GREENBRIER AIR,Rader Aviation,N
+GBS,GLOBAL SERVE,Global Air Services Nigeria,N
+GBT,GOLD BELT,Gold Belt Air Transport,N
+GBX,ISLAND TIGER,GB Airlink,N
+GCB,LINACONGO,Lignes Nationales Aeriennes - Linacongo,N
+GCC,GECAS,GECAS,N
+GCF,AEROCARTO,Aeronor,N
+GCK,AEROGEM,Aerogem Cargo,N
+GCN,GULF CENTRAL,Gulf Central Airlines,N
+GCO,GEMINI,Gemini Air Cargo,N
+GCS,GALION,GCS Air Service,N
+GDA,AIR PARTNER,GoldAir,N
+GDB,BELGIAN GENERMERIE,Gendarmerie Belge,N
+GDC,GRAND CHINA,Grand China Air,Y
+GDD,GOLDEN AIRLINES,Golden Airlines,N
+GDE,GADEL,Servicios Aereos Gadel,N
+GDG,GOLDEN GATE,S.P. Aviation,N
+GDH,RISING SUN,Guneydogu Havacilik Isletmesi,N
+GDK,GOLDECK FLUG,Goldeck-Flug,N
+GDR,GADAIR,Gadair European Airlines,Y
+GEA,GEASA,Guinea Ecuatorial Airlines,N
+GEC,LUFTHANSA CARGO,Lufthansa Cargo,Y
+GED,LANGUEDOC,Europe Air Lines,N
+GEE,GEESAIR,Geesair,N
+GEN,GENSA-BRASIL,GENSA,N
+GES,GESTAIR,Gestair,N
+GET,GETRA,GETRA,N
+GFA,GULF AIR,Gulf Air,Y
+GFC,GAIL FORCE,Gail Force Express,N
+GFD,KITE,Gesekkschaft Fur Flugzieldarstellung,N
+GFF,GRIFFIN AIR,Griffin Aviation,N
+GFG,NATIONAL,Georgian National Airlines,Y
+GFI,CARIB STAR,Caribbean Star Airlines,N
+GFN,GRIFFON,The 955 Preservation Group,N
+GFO,AEROVIAS GOLFO,Aerovias del Golfo,N
+GFS,GULFSTAR,Gulfstream Airlines,N
+GFT,GULF FLIGHT,Gulfstream International Airlines,Y
+GGA,JAWJA,First Flying Squadron,N
+GGC,LONG-HAUL,Cargo 360,N
+GGF,GEORGIAN AFRICA,Georgian Cargo Airlines Africa,N
+GGL,GIRA GLOBO,Aeronautica,N
+GGN,GEORGIAN,Air Georgian,N
+GGS,GATSA,GATSA,N
+GGV,GREGG AIR,Houston Jet Services,N
+GGZ,GLOBAL GEORGIAN,Global Georgian Airways,N
+GHA,GHANA,Ghana Airways,N
+GHB,GHANA AIRLINES,Ghana International Airlines,Y
+GHL,HANDLING,Aviance,N
+GHN,AIR GHANA,Air Ghana,N
+GHP,GRASSHOPPER EX,Colvin Aviation,N
+GHS,GATARI,Gatari Hutama Air Services,N
+GHV,GROUND HANDLING,Ground Handling Service de Mexico,N
+GHY,GERMAN SKY,German Sky Airlines,N
+GIA,INDONESIA,Garuda Indonesia,Y
+GIB,GRAVIA,GR-Avia,N
+GIC,CEBEGE,Compagnie de Bauxites de Guinee,N
+GIF,GUINEE AIRLINES,Guinee Airlines,N
+GIG,GACELA AIR,Gacela Air Cargo,N
+GIH,TRANSPORT AFRICAIN,Union des Transports Africains de Guinee,N
+GIJ,GUINEA AIRWAYS,Guinea Airways,N
+GIK,SEBA,Seba Airlines,N
+GIL,AFRICAN TRANSPORT,African International Transport,N
+GIP,FUTURE EXPRESS,Air Guinee Express,Y
+GIQ,GUIPAR,Guinee Paramount Airlines,N
+GIY,PROBIZ,Probiz Guinee,N
+GIZ,AFRILENS,Africa Airlines,N
+GJB,SKY TRUCK,Trans-Air-Link,N
+GJS,GATEWAY,GoJet Airlines,Y
+GJT,BANJET,Gestion Aerea Ajecutiva,N
+GKA,GOLDEN KNIGHTS,US Army Parachute Team,N
+GLA,LAKES AIR,Great Lakes Airlines,Y
+GLB,GLO-AIR,Air Castle Corporation / Global Airways,N
+GLD,GOLDEN STAR,Golden Star Air Cargo,N
+GLE,GOLIAF AIR,Goliaf Air,N
+GLF,GULFSTREAM TEST,Gulfstream Aerospace,N
+GLG,AEROGAL,Aerolineas Galapagos (Aerogal),Y
+GLJ,GLOBAL AUSTRIA,Global Jet Austria,N
+GLL,TWINS,Air Gemini,N
+GLO,GOL TRANSPORTE,Gol Transportes Aéreos,Y
+GLQ,QUILADA,El Quilada International Aviation,N
+GLR,GLACIER,Central Mountain Air,N
+GLS,GALS,Galaircervis,N
+GLT,GASLIGHT,Aero Charter,N
+GLU,LAKES CARGO,Great Lakes Airways (Uganda),N
+GMA,GAMA,Gama Aviation,N
+GMC,GENERAL MOTORS,General Motors,N
+GME,MAYAN EAGLES,Aguilas Mayas Internacional,N
+GMG,GEE-EM HELICOPTERS,GM Helicopters,N
+GMH,HUGHES EXPRESS,Hughes Aircraft Company,N
+GMI,GERMANIA,Germania,Y
+GMJ,GAMISA,Gamisa Aviacion,N
+GML,GEEANDEL,G & L Aviation,N
+GMM,AEROGUAMUCHIL,Aerotaxis Guamuchil,N
+GMR,Golden Myanmar,Golden Myanmar Airlines,Y
+GMS,SERVICIOS GAMA,Aeroservicios Gama,N
+GMT,GRUPOMONTERREY,Grupoaereo Monterrey,N
+GNA,SERVIGANA,Servicios Aereos Gana,N
+GNC,GUINEA CARGO,Guinea Cargo,N
+GND,GRAND VEGAS,Grand Airways,N
+GNF,Gandalf,Gandalf Airlines,N
+GNJ,HERCULES JET,Gain Jet Aviation,N
+GNL,GENERAL,135 Airways,N
+GNN,GEO-LINE,Georgian International Airlines,Y
+GNR,GAMBIA INTERNATIONAL,Gambia International Airlines,N
+GNS,GENESIS,Eastern Executive Air Charter,N
+GNT,GINTA,Amber Air,N
+GNY,GERMAN NAVY,German Navy,N
+GNZ,GONZO,General Aviation,N
+GOA,ALBERTA,Alberta Government,N
+GOB,PILGRIM,Dash Aviation,N
+GOE,Go Flight,Go Fly (United Kingdom),N
+GOF,GOF-AIR,Gof-Air,N
+GOI,SWISS HAWK,Gofir,N
+GOJ,GOJET,EuroJet Aviation,N
+GOL,CARGOLAAR,Cardolaar,N
+GOM,GOMEL,Gomel Airlines,N
+GOR,GORLITSA,Gorlitsa Airlines,N
+GOT,GOTHIC,Walter I Linkoping,N
+GOW,GOAIR,Go Air,Y
+GPA,GOLDEN PAC,Golden Pacific Airlines,N
+GPC,AIR GULFPEARL,Gulf Pearl Air Lines,N
+GPD,GOODSPEED,Tradewind Aviation,N
+GPE,REGIONAL EXPRESS,GP Express Airlines,N
+GPL,GERMAN POLAR,DLR,N
+GPM,GRUPOMED,Grup Air-Med,N
+GPR,GPM AEROSERVICIO,GPM Aeroservicio,N
+GRA,GREAT AMERICAN,Great American Airways,N
+GRD,GRID,National Grid,N
+GRE,GREECE AIRWAYS,Air Scotland,N
+GRG,AIR GEORGIA,Air Georgia,N
+GRL,GREENLAND,Air Greenland,Y
+GRN,GRANDE,Rio Grande Air,N
+GRO,ALLEGRO,Allegro,N
+GRP,GREAT PLAINS,Great Plains Airlines,N
+GRR,AGROAR,Agroar - Trabalhos Aereos,N
+GRS,GOLDEN RULE,Golden Rule Airlines,N
+GRV,NIGHT RIDER,Vernicos Aviation,N
+GRX,GRODNO,Aircompany Grodno,N
+GRY,GRAY RIDER,New York State Police,N
+GRZ,COM FLIGHT,Government of Zambia Communications Flight,N
+GSA,GARDEN STATE,Garden State Airlines,N
+GSJ,GROSSJET,Grossmann Jet Service,N
+GSK,GLOBAL SKY,Global Sky Aircharter,N
+GSL,SURVEY-CANADA,Geographic Air Surveys,N
+GSM,GLOBESPAN,Flyglobespan,Y
+GSP,GREEN SPEED,Airlift Alaska,N
+GSS,JET LIFT,Global Supply Systems,N
+GSV,AGRAV,Agrocentr-Avia,N
+GSY,GUARD AIR,Guard Systems,N
+GTA,CITY AIR,City Airways,Y
+GTC,GOLDEN WINGS,Altin Havayolu Tasimaciligi Turizm Ve Ticaret,N
+GTH,GOTHAM,General Aviation Flying Services,N
+GTI,GIANT,Atlas Air,Y
+GTP,GRUPOTAMPICO,Aerotaxi Grupo Tampico,N
+GTR,STAR GESTAR,Gestar,N
+GTV,GAVIOTA,Empresa de Aviacion Aerogaviota,N
+GTX,BIG-DEE,GTA Air,N
+GUA,AGUASCALIENTES,Aerotaxis de Aguascalientes,N
+GUF,GULF AFRICAN,Gulf African Airlines - Gambia,N
+GUG,AVIATECA,Aviateca,N
+GUI,Moonexpress,Aguilar Connect,N
+GUJ,GUJARATAIR,Gujarat Airways,N
+GUL,GULL-AIR,Gull Air,N
+GUM,GUM AIR,Gum Air,N
+GUN,HOOT,Grant Aviation,N
+GUS,GUJA,Guja,N
+GUY,GREEN BIRD,Air Guyane,Y
+GVG,BLUECRAFT,Flygaktiebolaget Gota Vingar,N
+GVI,IRINA,Air Victoria Georgia,N
+GVN,GAVINA,Gavina,N
+GWA,G-W AIR,Great Western Air,N
+GWI,GERMAN WINGS,Germanwings,Y
+GWL,GREAT WALL,Great Wall Airlines,N
+GWN,GWYN,Gwyn Aviation,N
+GWS,GENAIR,General Airways,N
+GWY,GETAWAY,USA3000 Airlines,Y
+GXA,GRIXONA,Grixona,N
+GXL,STARDUST,Star XL German Airlines,N
+GXY,GALAX,Galaxy Airlines,N
+GYP,GYPSY,Eagle Aviation,N
+GZA,EXCELLENT AIR,Excellent Air,N
+GZD,GRIZODUBOVA AIR,Grizodubova Air Company,N
+GZP,GAZPROMAVIA,Gazpromavia,Y
+HAA,AGROFORESTAL,Helicopteros Agroforestal,N
+HAD,HAITI AVIA,Air D'Ayiti,N
+HAF,HELLENIC AIR FORCE,Hellenic Air Force,N
+HAG,HAGELAND,Hageland Aviation Services,Y
+HAH,AIR COMORES,Air Comores International,N
+HAJ,HAJVAIRY,Hajvairy Airlines,N
+HAK,HELIFALCON,Pegasus Helicopters,N
+HAL,HAWAIIAN,Hawaiian Airlines,Y
+HAN,HANSUNG AIR,Hansung Airlines,N
+HAP,HELIPERSONAL,Helicopteros Aero Personal,N
+HAR,HARBOR,Harbor Airlines,N
+HAS,HONDURAS AIR,Honduras Airlines,N
+HAT,TAXI BIRD,Air Taxi,N
+HAU,SKYHAUL,Skyhaul,N
+HAV,HAVILAH,Havilah Air Services,N
+HAW,THAI HAWK,Bangkok Aviation Center,N
+HAX,SCOOP,Benair,N
+HBA,HARBOR AIR,Trail Lake Flying Service,N
+HBC,HALISA,Haitian Aviation Line,N
+HBH,Hebei Air,Hebei Airlines,Y
+HBI,HELIBIRD,CHC Denmark,N
+HBL,HELIBLUE,Faroecopter,N
+HBR,Hebradran,Hebradran Air Services,Y
+HBT,HABICHT,Polizeihubschrauberstaffel Thuringen,N
+HBU,KHARKIV UNIVERSAL,Universal Avia,N
+HCA,HAVASU,Lake Havasu Air Service,N
+HCB,HELEN,Helenair (Barbados),N
+HCL,HELENCORP,Helenair Corporation,N
+HCN,HALCYON,Halcyon Air/Bissau Airways,N
+HCP,HELI CZECH,Helicopter,N
+HCY,HELIOS,Helios Airways,N
+HDA,Hong Kong Dragon Airlines,Dragonair,Y
+HDC,HELICATALUNA,Helcopteros De Cataluna,N
+HDI,DINAMICOS,Hoteles Dinamicos,N
+HDR,HELIDRIFT,Helikopterdrift,N
+HEA,HELIAVIA,Heliavia-Transporte Aereo,N
+HEB,HELIBERNINA,Heli Bernina,N
+HEC,HELICAMPECHE,Heliservicio Campeche,N
+HED,FLAPJACK,Herritage Aviation Developments,N
+HEI,AEROHEIN,Aerohein,N
+HEJ,HELLAS JET,Hellas Jet,Y
+HEL,HELICOL,Helicol,N
+HEM,HEMS,CHC Helicopters,N
+HEN,HELINAC,Helicopteros Y Vehiculos Nacionales Aereos,N
+HER,HEX AIRLINE,Hex'Air,Y
+HET,HELITAF,TAF Helicopters,N
+HEX,HONIARA CARGO,Honiara Cargo Express,N
+HEY,Hellenic,Hellenic Airways,N
+HFR,HELIFRANCE,Heli France,Y
+HFY,SKY FLYER,Hi Fly,N
+HGA,HOGAN AIR,Hogan Air,N
+HGD,HANGARD,Hangard Aviation,N
+HGH,HIGHER,Atlantic Air Lift,N
+HGK,SALAAMA,Fika Salaama Airlines,N
+HGR,HANG,Hangar 8,N
+HHA,ATLANTIC HONDURAS,Atlantic Airlines de Honduras,N
+HHE,HELI HOLLAND,Heli-Holland,N
+HHH,HELICSA,Helicsa,N
+HHI,HAMBURG JET,Hamburg International,Y
+HHN,ROOSTER,Hahn Air,N
+HHO,HOUSTON HELI,Houston Helicopters,N
+HHP,HELENIA,Helenia Helicopter Service,N
+HHS,HIJET,Hi-Jet Helicopter Services,N
+HIA,HAIDA,Canadian Eagle Aviation,N
+HIB,HELIBRAVO,Helibravo Aviacao,N
+HID,EJECUTIVA HIDALGO,Aviacion Ejecutiva De Hildago,N
+HIF,HIFSA,Heli-Iberica Fotogrametria,N
+HIG,INTER GUYANNE,Heli-Inter Guyane,N
+HIN,HOLDING GROUP,Holding International Group,N
+HIP,STARSA,Starship,N
+HIS,HISPANIOLA,Hispaniola Airways,N
+HIT,HELITALIA,Helitalia,N
+HJA,AIRHAITI,Air Haiti,N
+HJE,GOSA,Servicios Ejecutivos Gosa,N
+HJL,BIZJET,Hamlin Jet,N
+HJT,AL-RAIS CARGO,Al Rais Cargo,N
+HKA,SPEND AIR,Superior Aviation,N
+HKE,HONGKONG SHUTTLE,Hong Kong Express Airways,Y
+HKG,HONGKONG GOVERNMENT,Government Flying Service,N
+HKH,HAWKHUNGARY,Air-Invest,N
+HKI,HAWKEYE,Hawkaire,N
+HKL,HAK AIRLINE,Hak Air,N
+HKN,HANKINS,Jim Hankins Air Service,N
+HKR,AIR HAW,Hawk Air,N
+HKS,HELIBUS,CHC Helikopter Service,N
+HLA,HEAVYLIFT,HC Airlines,N
+HLB,HIGH-LINE,High-Line Airways,N
+HLC,HELICAP,Helicap,N
+HLD,GRANITE,Grampian Flight Centre,N
+HLE,HELIMED,UK HEMS,N
+HLF,HAPAG LLOYD,Hapagfly,Y
+HLG,HELOG,Helog,N
+HLH,HALA AIR,Hala Air,N
+HLI,HELI SAINT-TROPEZ,Heli Securite,N
+HLK,HELI-LINK,Heli-Link,N
+HLM,HELIMIDWEST,Heli Medwest De Mexico,N
+HLO,HALO,Samaritan Air Service,N
+HLP,HELIPISTAS,Helipistas,N
+HLR,HELI BULGARIA,Heli Air Services,N
+HLT,HELITAFE,Helitafe,N
+HLU,HELI UNION,Heli Union Heli Prestations,N
+HLW,HELIWORKS,Heliworks,N
+HLX,YELLOW CAB,TUIfly,Y
+HMA,TAHOMA,Air Tahoma,N
+HMC,HELIAMERICA,Heliamerica De Mexico,N
+HMD,HAMMOND,Charlie Hammonds Flying Service,N
+HMF,LIFEGUARD SWEDEN,Norrlandsflyg,N
+HMM,HAMRA,Hamra Air,N
+HMP,PAPAIR TERMINAL,Papair Terminal,N
+HMR,HAMMER,North American Charters,Y
+HMS,HEMUS AIR,Hemus Air,N
+HMT,HAMILTON,Air Nova,N
+HMV,HOMAC,Homac Aviation,N
+HMX,HAWK MEXICO,Hawk De Mexico,N
+HMY,HARMONY,Harmony Airways,N
+HNA,HELLENIC NAVY,Greek Navy,N
+HNR,HANAIR,Haiti National Airlines (HANA),N
+HNT,HELICOP INTER,Helicopteros Internacionales,N
+HNX,HNX,Hankook Airline,Y
+HOA,HOLA,Hola Airlines,N
+HOL,HOLIDAY,Holiday Airlines,N
+HOM,AERO HOMEX,Aero Homex,N
+HOR,HORIZON,Horizon Air-Taxi,N
+HOZ,HORIZONTES AEREOS,Horizontes Aereos,N
+HPA,PEARL AIRWAYS,Pearl Airways,N
+HPJ,HOPA-JET,Hop-A-Jet,N
+HPL,HELIPORTUGAL,Heliportugal,N
+HPO,ALMIRON,Almiron Aviation,N
+HPR,HELIPRO,Rick Lucas Helicopters,N
+HPS,HORIZON PLUS,Horizon Plus,N
+HRA,ERICA,Heli-Iberica,N
+HRB,HAITI AIRLINE,Haiti International Airline,N
+HRH,TONGA ROYAL,Royal Tongan Airlines,N
+HRI,HELIRIM,Skyraidybos Mokymo Centras,N
+HRM,HERMES,Hermes Airlines,Y
+HRT,CHARTRIGHT,Chartright Air,N
+HRZ,CROATIAN AIRFORCE,Croatian Air Force,N
+HSA,DUMA,East African Safari Air,N
+HSE,HELISURESTE,Compania Helicopteros Del Sureste,N
+HSI,HELISWISS,Heliswiss,N
+HSK,MATRA,Sky Europe Airlines,Y
+HSM,ALOFUKAIR,Horizon Air for Transport and Training,N
+HSO,HELIASTURIAS,Campania Helicopteros De Transporte,N
+HSP,HOSPITAL,International Jet Charter,N
+HSR,HOOSIER,Citylink Airlines,N
+HSS,TAS HELICOPTEROS,Compania Transportes Aereos Del Sur,N
+HST,Hellenic Star,Hellenic Star Airways,N
+HSU,HELIS,Helisul,N
+HSV,HIGHSWEDE,Svenska Direktflyg,N
+HSY,HELISKY,Sky Helicopteros,N
+HTA,SCANBIRD,Helitrans,N
+HTC,HAITI TRANSAIR,Haiti Trans Air,N
+HTE,HELICOPTERSMEXICO,Midwest Helicopters De Mexico,N
+HTG,GROSSMANN,Grossmann Air Service,N
+HTI,HAITI INTERNATIONAL,Haiti International Air,N
+HTL,HEARTLAND,Jet Link Aviation,N
+HTO,HELI TANGO,Tango Bravo,N
+HTP,HELI TRIP,Heli Trip,N
+HTR,HOLSTEN,Holstenair Lubeck,N
+HTS,HELITRANS,Helitrans Air Service,N
+HTT,HOTEL TANGO,Air Tchad,N
+HUB,HUB,Hub Airlines,N
+HUC,LINEAS TEHUACAN,Aerloineas de Techuacan,N
+HUD,HUD,Horizons Unlimited,N
+HUF,HUNGARIAN AIRFORCE,Hungarian Air Force,N
+HUR,HURRICANE CHARTER,Miami Air Charter,N
+HUS,HUESSLER,Huessler Air Service,N
+HUT,AEROHUITZILIN,Aerotransportes Huitzilin,N
+HUV,SILVER EAGLE,Hunair Hungarian Airlines,N
+HUY,AERO HUMAYA,Aero Transportes Del Humaya,N
+HVA,HAVEN-AIR,Newair,N
+HVK,TURKISH AIRFORCE,Turkish Air Force,Y
+HVL,HEAVYLIFT INTERNATIONAL,Heavylift International,N
+HVN,VIET NAM AIRLINES,Vietnam Airlines,Y
+HVY,HEAVY CARGO,Heavylift Cargo Airlines,N
+HWD,FLITEWISE,HPM Investments,N
+HWY,HIWAY,Highland Airways,Y
+HXA,CHINA EXPRESS,China Express Airlines,N
+HYA,HYACK,Hyack Air,N
+HYC,HYDRO CARGO,Hydro Air Flight Operations,N
+HYD,HYDRO,Hydro-Québec,N
+HYH,HELIHUNGARY,Heli Hungary,N
+HYM,Himalayan,Himalayan Airlines,Y
+HYR,HIGHFLYER,Airlink Airways,N
+HZL,HAZELTON,Hazelton Airlines,N
+HZT,HORIZON TOGO,Air Horizon,N
+HZX,ZHONGXIN,Citic General Aviation,N
+IAA,INDO LINES,Indonesian Airlines,Y
+IAC,INDAIR,Indian Airlines,Y
+IAD,FLYWEX,Fly Wex,N
+IAG,EPAG,EPAG Groupe Air France,N
+IAI,ISRAEL AIRCRAFT,Israel Aircraft Industries,N
+IAJ,JARLAND,Islandair Jersey,N
+IAK,AIR CARGO EGYPT,International Air Cargo Corporation,N
+IAM,Italian Airforce,Aeronautica Militare,Y
+IAR,ILIAMNA AIR,Iliamna Air Taxi,N
+IAS,STARFLEET,International Air Service,N
+IAW,IRAQI,Iraqi Airways,Y
+IAX,INTERAIR SERVICES,International Air Services,N
+IAY,IASON,Deadalos Flugtbetriebs,N
+IBC,IBICENCA,Ibicenca Air,N
+IBE,IBERIA,Iberia Airlines,Y
+IBK,NORTRANS,Norwegian Air International (D8),Y
+IBL,CATOVAIR,IBL Aviation,N
+IBR,IBERTOUR,Ibertour Servicios Aereos,N
+IBT,IBERTRANS,Ibertrans Aerea,N
+IBU,INDIGO BLUE,Indigo,Y
+IBX,IBEX,Ibex Airlines,Y
+IBY,CENTRAL STAGE,International Business Aircraft,N
+IBZ,INTERBIZ,International Business Air,N
+ICA,ICARFLY,Icaro,N
+ICB,ICEBIRD,Icebird Airline,N
+ICC,CARTO,Instituto Cartografico de Cataluna,N
+ICD,ICARO,Icaro,N
+ICE,ICEAIR,Icelandair,Y
+ICG,ICELAND COAST,Icelandic Coast Guard,N
+ICJ,ICEJET,Icejet,N
+ICL,CAL,CAL Cargo Air Lines,Y
+ICM,INTER-CAMEROUN,Air Inter Cameroun,N
+ICN,INTER-CANADIAN,Inter-Canadian,N
+ICP,CHOPER,Intercopters,N
+ICR,ICARUS FLIGHTS,Eagle Aero,N
+ICS,INTERSERVI,International Charter Services,N
+ICT,CONTAVIA,Intercontinental de Aviaci,N
+ICX,INTEX,International Charter Xpress,N
+IDA,INTRA,Indonesia Air Transport,N
+IDE,INDEPENDENCE AIR,Independence Air,N
+IDG,INDIGO,IDG Technology Air,N
+IDL,ILDEFONSO,Ildefonso Redriguez,N
+IDP,INDEPENDENT,Independent Air Freighters,N
+IDR,INDICATOR,Indicator Company,N
+IDX,Red Phoenix,Indonesa Air Aisa X,Y
+IEP,ELIPIU,Elipiu',N
+IFA,RED ANGLE,FAI Airservice,N
+IFC,INDIAN AIRFORCE,Indian Air Force,N
+IFF,INTERFREIGHT,Interfreight Forwarding,N
+IFI,HELLAS LIFT,Air Lift,N
+IFL,EIFEL,IFL Group,N
+IFS,RIVIERA,Italy First,N
+IFT,INTERFLIGHT,Interflight,N
+IFX,IFTA,International Flight Training Academy,N
+IGA,IGUANA,Skytaxi,N
+IGN,DIVINE AIR,Interguide Air,N
+IGO,IFLY,IndiGo Airlines,Y
+IGS,ISLA GRANDE,Isle Grande Flying School,N
+IHE,INTERCOPTER,Interjet Helicopters,N
+IIG,Trade and Public Works,International Company for Transport,N
+IIL,INDIA INTER,India International Airways,N
+IJA,I-JET,International Jet Aviation Services,N
+IJE,IVOIRE JET,Ivoire Jet Express,N
+IJM,JET MANAGEMENT,IJM International Jet Management,N
+IJT,INTELIJET,InteliJet Airways,N
+IKA,ITEK-AIR,Itek Air,Y
+IKK,IKIAIR,IKI International Airlines,N
+IKM,GHANA SURVEY,Aero Survey,N
+IKN,IKON,IKON FTO,N
+IKR,IKAROS,Ikaros DK,N
+IKY,GENERAL SKY,Intersky,N
+ILF,ISLAND FLIGHT,Island Air Charters,N
+ILK,ILEK,Aero Airline,N
+ILL,ILYICHAVIA,Ilyich-Avia,N
+ILN,INLINE,Interair South Africa,Y
+ILS,SERVICIOS ILSA,Servicios Aereos Ilsa,N
+ILV,ILAVIA,Il-Avia,N
+IMA,INTER-MOUNTAIN,Inter-Mountain Airways,N
+IME,AIRTIME,Airtime Charters,N
+IMN,TAXI CIMARRON,Aerotaxis Cimarron,N
+IMP,IMPERIAL,Hellenic Imperial Airways,Y
+IMR,IMAER,Imaer,N
+IMT,IMTREC,Imtrec Aviation,N
+IMX,ZIMEX,Zimex Aviation,N
+INA,AERO-NACIONAL,Aero International,N
+INC,INSELAIR,Insel Air International,N
+IND,IONA,Iona National Airways,N
+ING,AEROINGE,Aeroingenieria,N
+INK,SINCOM AVIA,Sincom-Avia,N
+INL,INTAL AVIA,Intal Avia,N
+INO,INTENOR,Aeroservicios Intergrados de Norte,N
+INT,INTAIRCO,Intair,N
+INU,INSTRUCTOR,Flyguppdraget Backamo,N
+INV,INVER,Inversija,N
+INX,INTER-EURO,Inter Express,N
+IOA,IOWA AIR,Iowa Airways,N
+IOM,ISLE AVIA,Island Aviation and Travel,N
+IOS,SCILLONIA,Isles of Scilly Skybus,N
+IPA,IPEC,IPEC Aviation,N
+IPL,IPULL,Airpull Aviation,N
+IPM,SHIPEX,IPM Europe,N
+IPN,NUSANTARA,Industri Pesawat Terbang Nusantara,N
+IPT,INTERPORT,Interport Corporation,N
+IPV,IPV,Parmiss Airlines (IPV),Y
+IQQ,CARIBJET,Caribbean Airways,N
+IRA,IRANAIR,Iran Air,Y
+IRD,ARVAND,Arvand Airlines,N
+IRE,PARIZAIR,Pariz Air,N
+IRF,TA-AIR,TA-Air Airline,N
+IRG,NAFT,Naft Air Lines,N
+IRH,ATLAS AVIA,Atlas Aviation Group,N
+IRI,NAVID,Navid,N
+IRJ,BONYAD AIR,Bonyad Airlines,N
+IRK,KISHAIR,Kish Air,Y
+IRL,IRISH,Irish Air Corps,N
+IRM,MAHAN AIR,Mahan Air,Y
+IRO,IRON AIR,CSA Air,N
+IRP,PAYAMAIR,Payam Air,N
+IRQ,QESHM AIR,Qeshm Air,N
+IRR,TARAIR,Tara Air Line,N
+IRT,IRTYSH AIRLINES,Irtysh Airlines,N
+IRU,CHABAHAR,Chabahar Airlines,N
+IRV,SAFAT AIR,Safat Airlines,N
+IRW,ARAM,Aram Airline,N
+IRX,ARIA,Aria Tour,N
+IRY,ERAM AIR,Eram Air,N
+IRZ,SAHA,Saha Airlines Services,N
+ISD,ISDAVIA,ISD Avia,N
+ISG,CLUBAIR,Club Air,N
+ISI,ISLANDMEX,Island Air,N
+ISK,INTERSKY,Intersky,Y
+ISL,ISLANDIA,Landsflug,N
+ISM,STORK,Auo Airclub AIST-M,N
+ISN,TRI-BIRD,Interisland Airlines,N
+ISR,ISRAIR,Israir,Y
+ISS,MERAIR,Meridiana,Y
+IST,ISTANBUL,Istanbul Airlines,N
+ISW,PINTADERA,Islas Airways,Y
+ITA,CAFEX,Inter-Air,N
+ITE,AEROTAXI,Aerotaxi,N
+ITF,AIR AVITA,Avita-Servicos Aereos,N
+ITH,INTRANS NIGERIA,International Trans-Air,N
+ITK,INTERLINK,Interlink Airlines,Y
+ITN,TITANLUX,Industrias Titan,N
+ITO,AERO CITRO,Aero Citro,N
+ITR,OUT BACK,Frontier Commuter,N
+ITS,INTER-STATE,Inter-State Aviation,N
+ITU,INTERLOS,Intervuelos,N
+ITW,INTER WINGS,Inter Air,N
+ITX,IMPROTEX,Imair Airlines,Y
+IUS,ICARUS,Icarus,N
+IVA,INNOTECH,Innotech Aviation,N
+IVE,COMPANY EXEC,Air Executive,N
+IVJ,INVADER JACK,Flight International,N
+IVR,RERUN,Burundaiavia,N
+IVS,IVOIRE AERO,Ivoire Aero Services,N
+IVT,INTERAVIA,Interaviatrans,N
+IVW,IVOIRAIRWAYS,Ivoire Airways,N
+IWA,APACHE,Apache Air,Y
+IWY,ISLANDWAYS,Interisland Airways Limited,N
+IXR,X-BIRD,Ixair,N
+IXX,ISLAND EXPRESS,Dolphin Express Airlines,N
+IYE,YEMENI,Yemenia,Y
+IZA,IZHAVIA,Izhavia,N
+IZG,ZAGROS,Zagros Airlines,N
+IZM,IZMIR,Izair,N
+JAA,ASIA,Japan Asia Airways,Y
+JAB,AIR BAGAN,Air Bagan,Y
+JAC,COMMUTER,Japan Air Commuter,N
+JAD,AEROJAL,Aerojal,N
+JAE,JADE CARGO,Jade Cargo International,N
+JAF,BEAUTY,Jetairfly,Y
+JAG,JETALLIANCE,Jetalliance,N
+JAI,JET AIRWAYS,Jet Airways,Y
+JAK,YANZAR,Jana-Arka,N
+JAL,JAPANAIR,Japan Airlines,Y
+JAM,SUNTRACK,Sunline Express,N
+JAR,AIRLINK,Airlink,N
+JAS,Air System,Japan Air System,Y
+JAT,JAT,Jat Airways,N
+JAV,JORDAN AVIATION,Jordan Aviation,N
+JAW,JAW,Jamahiriya Airways,N
+JAX,JANAIR,Janair,N
+JAZ,JALWAYS,JALways,Y
+JBA,HELIJET,Helijet,Y
+JBR,JOBAIR,Job Air,N
+JBU,JETBLUE,JetBlue Airways,Y
+JCB,JAYSEEBEE,J C Bamford (Excavators),N
+JCC,JETCRAFT,Jetcraft Aviation,N
+JCF,JET CENTER,Jet Center Flight Training,N
+JCH,TRADING CARGO,Trading Air Cargo,N
+JCK,JACKSON,Jackson Air Services,N
+JCM,SECUREAIR,Secure Air Charter,N
+JCR,ROTTERDAM JETCENTER,Rotterdam Jet Center,N
+JCS,JETCLUB,Jetclub,N
+JCT,JET CHARTER,Jet Charter,N
+JCX,JET CONNECT,Jet Connection,N
+JDA,JAY DEE,JDAviation,N
+JDC,JOHN DEERE,Deere and Company,N
+JDG,LADYBLUE,Joanas Avialinijos,N
+JDI,JEDI,Jet Service,N
+JDP,RED PELICAN,JDP Lux,N
+JEA,JETA,Jet Air,N
+JED,JET EAST,Jet East International,N
+JEE,AMBJEK AIR,Ambjek Air Services,N
+JEF,JETFLITE,Jetflite,Y
+JEI,JET EXECUTIVE,Jet Executive International Charter,N
+JEJ,MEXJETS,Jets Ejecutivos,N
+JEK,JET OPS,Jet Link,N
+JEL,JETEL,Tal Air Charters,N
+JEM,GEMSTONE,Emerald Airways,N
+JEP,JET PERSONALES,Jets Personales,N
+JES,JAY-ESS AVIATION,JS Aviation,N
+JET,GHIBLI,Wind Jet,Y
+JEX,JANEX,JAL Express,Y
+JFC,JET-FLEET,LTV Jet Fleet Corporation,N
+JFK,KEENAIR,Keenair Charter -,N
+JFL,LINEFLYER,Jetfly Airlines,N
+JFS,JAEMCO,Juanda Flying School,N
+JFU,ARGAN,Jet4You,Y
+JFY,YEOMAN,Foster Yeoman,N
+JGD,JET GEE-AND-DEE,Jet G&D Aviation,N
+JGN,JAGSON,Jagson Airlines,Y
+JGO,JETSGO,JetsGo,N
+JHN,AIR JOHNSON,Johnson Air,N
+JIA,BLUE STREAK,PSA Airlines,N
+JIB,JIBAIRLINE,Jibair,N
+JIC,JIC-JET,Jetgo International,N
+JIM,SARK,Sark International Airways,N
+JJA,JEJU AIR,Jeju Air,Y
+JJM,GEODATA,Regional Geodata Air,N
+JJP,ORANGE LINER,Jetstar Japan,Y
+JKK,SPANAIR,Spanair,Y
+JKY,JOCKEY,Helicopter & Aviation Services,N
+JLA,SALLINE,MIA Airlines,N
+JLJ,J AIR,J-Air,N
+JLN,JET LINE,Eurojet Limited,N
+JLX,KEN JET,Jetlink Express,N
+JMB,JAMBOAFRICA,Jambo Africa Airlines,N
+JMC,JAYEMMSEE,JMC Airlines,N
+JMG,JET MAGIC,JetMagic,N
+JMJ,JOHNSTON,Johnston Airways,N
+JMM,JOICOMAR,Joint Military Commission,N
+JMR,ALEXANDAIR,Alexandair,N
+JMT,JOMARTAXI,Jomartaxi Aereo,N
+JMX,JAMAICA EXPRESS,Air Jamaica Express,N
+JNA,Jin Air,Jin Air,Y
+JNH,JONAH,M & N Aviation,N
+JNR,JET NORTE,Jet Norte,N
+JNV,JETNOVA,Jetnova de Aviacion Ejecutiva,N
+JNY,JENAIR,Jenney Beechcraft,N
+JOB,JOBENI,Aerojobeni,N
+JOL,EDIL,Atyrau Air Ways,N
+JON,JOHNSONSAIR,Johnsons Air,N
+JOR,BLUE TRANSPORT,Blue Air,Y
+JOY,JOY AIR,Joy Air,Y
+JPA,J-PAT,OSACOM,N
+JPN,JETPLAN,Jeppesen UK,N
+JPO,JETPRO,Jetpro,N
+JPQ,JETT PAQUETERIA,Jett Paqueteria,N
+JPR,JASPER,Aerosmith Aviation,N
+JPU,JUPITERAIR,Jupiter Airlines,Y
+JRI,JETRIDER,Jetrider International,N
+JRN,JET RENT,Jet Rent,N
+JSA,JETSTAR ASIA,Jetstar Asia Airways,Y
+JSE,SERVIJETS,Jets Y Servicios Ejecutivos,N
+JSH,STREAM-AIR,Jetstream Air,N
+JSI,SISTEMA,Jet Air Group,N
+JSJ,JS CHARTER,JS Air,N
+JSM,JET STREAM,Jet Stream,N
+JSP,PALMER,Palmer Aviation,N
+JST,JETSTAR,Jetstar Airways,Y
+JSW,JIGSAW,Jigsaw Project,N
+JTA,JAI OCEAN,Japan Transocean Air,Y
+JTC,JETRANS,Jet Trans Aviation,N
+JTE,JETEX,National Jet Express,N
+JTG,JETTIME,Jettime,N
+JTL,FIREFLY,Jetall Holdings,N
+JTM,SKYMAN,Exxavia Limited,N
+JTN,JETTRAIN,Jettrain Corporation,N
+JTO,JETHAPPY,Jettor Airlines,Y
+JTR,JESTER,Executive Aviation Services,N
+JTS,AVIONESJETS,Arrendamiento de Aviones Jets,N
+JTT,MOSCOW JET,Jet-2000,N
+JTU,ZHETYSU,Zhetysu,N
+JTX,JET ASPEN,Jet Aspen Air Lines,N
+JTY,JATAYU,Jatayu Airlines,N
+JUA,JUAREZ,Aero Juarez,N
+JUB,JUBBA,Jubba Airways,N
+JUC,JUBA CARGO,Juba Cargo Services & Aviation Company,N
+JUR,JUNKERS,Ju-Air,N
+JUS,JET USA,USA Jet Airlines,N
+JVK,ISLANDIC,Jorvik,N
+JWW,Jetwind,JetWind,N
+JWY,JETWAYS,Jetways of Iowa,N
+JXT,VANNIN,Jetstream Executive Travel,N
+JXX,JETBIRD,Jetx Airlines,N
+JZA,JAZZ,Air Canada Jazz,Y
+JZR,JAZEERA,Jazeera Airways,Y
+KAA,AASCO,Asia Aero Survey and Consulting Engineers,N
+KAC,KUWAITI,Kuwait Airways,Y
+KAD,AIR KIROVOGRAD,Air Kirovograd,N
+KAE,KARTIKA,Kartika Airlines,N
+KAH,DEKAIR,Kent Aviation,N
+KAI,KAISER,Kaiser Air,N
+KAJ,KARTHAGO,Karthago Airlines,N
+KAL,KOREANAIR,Korean Air,Y
+KAM,ICO-AIR,Air Mach,N
+KAO,KAZAVAIA,Kazan Aviation Production Association,N
+KAP,CAIR,Cape Air,Y
+KAS,KINGSTON AIR,Kingston Air Services,N
+KAT,KATO-AIR,Kato Airline,N
+KAV,AIRKUFRA,Air Kufra,N
+KAW,KAZWEST,Kaz Air West,N
+KBA,BOREK AIR,Kenn Borek Air,N
+KBR,KORAL BLUE,KoralBlue Airlines,Y
+KBV,SWECOAST,Kustbevakningen,N
+KBZ,Air KBZ,Air KBZ,Y
+KCA,TRANS-KIEV,Trans-Kiev,N
+KCE,KACEY,Irving Oil Transport,N
+KCU,Kocoglu,Skyline Ulasim Ticaret A.S.,Y
+KDA,KENDELL,Kendell Airlines,Y
+KDC,KAY DEE,K D Air Corporation,N
+KDR,DARLINES,Royal Daisy Airlines,N
+KDZ,KUDZU,Flightworks,N
+KEE,KEYSTONE,Keystone Air Services,N
+KEK,ARKHABAY,Arkhabay,N
+KEN,KENMORE,Kenmore Air,Y
+KES,KALLAT EL SKER,Kallat El Saker Air Company,N
+KEY,KEY AIR,Key Airlines,N
+KFA,FLIGHTCRAFT,Kelowna Flightcraft Air Charter,N
+KFC,KREMENCHUK,Kremenchuk Flight College,N
+KFK,KRIFKA AIR,Aero Charter Krifka,N
+KFR,KINGFISHER,Kingfisher Airlines,Y
+KFS,KALITTA,Kalitta Charters,N
+KFT,AIR KRAFT MIR,Air Kraft Mir,N
+KGA,KYRGYZ,Kyrgyzstan Airlines,N
+KGB,KEMIN,Kyrgz General Aviation,N
+KGC,GOLDCREST,Peach Air,N
+KGD,CONCORDE AIR,Air Concorde,N
+KGL,KOGALYM,Kogalymavia Air Company,Y
+KGO,KORONGO,Korongo Airlines,Y
+KGT,KNIGHT-LINER,Knights Airlines,N
+KGZ,BERMET,Kyrgyz Airlines,N
+KHA,AIR KITTYHAWK,Kitty Hawk Aircargo,N
+KHB,DALAVIA,Dalavia,Y
+KHC,CARGO HAWK,Kitty Hawk Airways,N
+KHE,KANFEY HAEMEK,Kanfey Ha'emek Aviation,N
+KHM,CAMBODIA AIRLINES,Cambodia Airlines,N
+KHO,AIRCOMPANY KHORS,Khors Aircompany,N
+KHP,PHOTROS AIR,Khoezestan Photros Air Lines,N
+KHR,KHAZAR,Khazar,N
+KHX,RIZZ,Knighthawk Express,N
+KHY,KHYBER,Khyber Afghan Airlines,N
+KIA,KIWI AIR,Kiwi International Air Lines,N
+KIE,TWEETY,Afit,N
+KIL,AIR KUBAN,Kuban Airlines,Y
+KIN,KINLOSS,Kinloss Flying Training Unit,Y
+KIP,KINNARPS,Kinnarps,N
+KIS,CONTACTAIR,Contact Air,Y
+KIW,KIWI,Royal New Zealand Air Force,N
+KJC,KRASNOJARSKY AIR,Krasnojarsky Airlines,Y
+KKA,KAKAIR,Kazavia,N
+KKB,KHAKI BLUE,Air South,N
+KKK,ATLASJET,Atlasjet,Y
+KKS,KOKSHE,Salem,N
+KLA,KAUNAS,Air Lithuania,N
+KLB,TRANS MALI,Air Mali International,N
+KLC,CITY,KLM Cityhopper,Y
+KLD,AIR KLAIPEDA,Air Klaipeda,N
+KLG,KARLOG,Karlog Air Charter,N
+KLH,KLM HELI,KLM Helicopter,N
+KLM,KLM,KLM Royal Dutch Airlines,Y
+KLO,KLONDIKE,Flight-Ops International,N
+KLR,KAY-LER,Columbus Air Transport,N
+KLX,KELIX,Kelix Air,N
+KLZ,AEROKALUZ,Aerokaluz,N
+KMA,KOMI AVIA,Komiaviatrans State Air Enterprise,N
+KMB,KEMBLEJET,Delta Engineering Aviation,N
+KMC,KAHAMA,Kahama Mining Corporation,N
+KMF,KAMGAR,Kam Air,Y
+KMG,KOSMAS CARGO,Kosmas Air,N
+KMI,KAY-MILE AIR,K-Mile Air,N
+KMP,KAMPUCHEA,Kampuchea Airlines,N
+KMR,KOMSTAR,Western Pacific Airlines,N
+KMV,KOMIINTER,Komiinteravia,N
+KNA,KNIGHTAIR,Knight Air,N
+KND,Kan Air,Kan Air,Y
+KNE,NAS EXPRESS,Nas Air,Y
+KNG,KING,King Aviation,N
+KNI,KALININGRAD AIR,KD Avia,Y
+KNM,KNAAPO,Komsomolsk-on-Amur Air Enterprise,N
+KNS,KINSHASA AIRWAYS,Kinshasa Airways,N
+KNX,KNIGHT FLIGHT,Knighthawk Air Express,N
+KOA,KOANDA,Koanda Avacion,N
+KOB,AUTOFLEX,Koob-Corp - 96 KFT,N
+KOE,KOKEE,Northland Aviation,N
+KOK,KOKO,Horizon Air Service,N
+KOL,SLOW FROG,SOCHI AIR,Y
+KOM,COMJET,Kom Activity,N
+KOP,COPTERS,Servicios Aereos Copters,N
+KOR,AIR KORYO,Air Koryo,Y
+KOS,KOSOVA,Kosova Airlines,N
+KOV,ORLAN,Orlan-2000,N
+KOY,ALEKS,Araiavia,N
+KPA,KUNPENG,Kunpeng Airlines,N
+KPH,KAMA,Kazan Helicopters,N
+KQA,KENYA,Kenya Airways,Y
+KRA,REGATA,Transcontinental Airlines,N
+KRB,KARIBU AIR,Karibu Airways Company,N
+KRC,KIWI RESCUE,New Zealand Air Defence Force,N
+KRE,AEROSUCRE,AeroSucre,N
+KRF,KITTYHAWK,United Kingdom Royal VIP Flights,N
+KRG,AVIAMONTAG,Krimaviamontag,N
+KRH,SPARROWHAWK,United Kingdom Royal VIP Flight,N
+KRI,Krylo,Krylo Airlines,N
+KRM,TRANS UNIVERSAL,Crimea Universal Avia,N
+KRN,ANTOL,Kaz Agros Avia,N
+KRO,KROONK,Kroonk Air Agency,N
+KRP,CARPATAIR,Carpatair,Y
+KRT,KOKTA,Air Kokshetau,N
+KRV,KHORIV-AVIA,Khoriv-Avia,N
+KSA,SKY CAMEL,K S Avia,N
+KSI,KISSARI,Air Kissari,N
+KSM,KOSMOS,Kosmos,Y
+KSP,SAEP,Servicios Aereos Expecializados En Transportes Petroleros,N
+KSS,KANSAS,Raytheon Travel Air,N
+KST,KING STAR,PTL Luftfahrtunternehemen,N
+KSU,K-STATE,Kansas State University,N
+KSY,KSY,KSY,Y
+KTA,VYATKA-AVIA,Kirov Air Enterprise,N
+KTB,TRANSBALTIKA,Transaviabaltika,N
+KTC,DINARA,Kyrgyz Trans Avia,N
+KTK,KATEKAVIA,Katekavia,N
+KTL,KNOTTSBERRY,P & P Floss Pick Manufacturers,N
+KTN,AERONAVIGACIYA,Aeronavigaciya,N
+KTR,COPTER TRANS,HT Helikoptertransport,N
+KTS,KOTAIR,Transair-Gyraintiee,N
+KTV,KATAVIA,Kata Transportation,N
+KUS,KUSWAG,National Airlines,N
+KVK,PONTA,Olimp Air,N
+KVR,KAVAIR,Alliance Avia,N
+KVS,KEVIS,Kevis,N
+KWA,VOZAIR,Vozdushnaya Academy,N
+KWN,KWENA,Kwena Air,N
+KWY,KeyAir,Key Air,N
+KYB,SKY AIROPS,Skybridge Airops,N
+KYC,DOLPHIN,Av Atlantic,N
+KYM,CRIMEA AIR,Krym,N
+KYR,SKY AERONAUTICAL,Sky Aeronautical Services,N
+KYV,AIRKIBRIS,Kibris T,N
+KZE,KAZEUR,Euro-Asia Air International,N
+KZK,Kazakh,Air Kazakhstan,Y
+KZM,CARZAM,Phoebus Apolloa Zambia,N
+KZR,ASTANALINE,Air Astana,Y
+KZS,SPAKAZ,Kazaviaspas,N
+KZU,KUZU CARGO,Kuzu Airlines Cargo,Y
+KZW,KHALIFA AIR,Khalifa Airways,N
+LAA,LIBAIR,Libyan Arab Airlines,Y
+LAB,LAB,L.A.B. Flying Service,N
+LAC,LOCKHEED,Lockeed Aircraft Corporation,N
+LAD,LADCO-AIR,Lebanon Airport Development Corporation,N
+LAF,LATVIAN AIRFORCE,Latvian Air Force,N
+LAG,AEROLAGOS,Aerovias De Lagos,N
+LAH,STAR SHIP,L A Helicopter,N
+LAJ,BEE MED,British Mediterranean Airways,Y
+LAL,LAB AIR,Labrador Airways,N
+LAM,MOZAMBIQUE,Linhas A,Y
+LAN,LAN,LAN Airlines,Y
+LAO,LAO,Lao Airlines,Y
+LAP,PARAGUAYA,TAM Mercosur,Y
+LAQ,LAT,Lebanese Air Transport,N
+LAR,LAWRENCE,Lawrence Aviation,N
+LAT,LEBANESE AIR,Lebanese Air Transport (Charter),N
+LAU,SURAMERICANO,L,N
+LAY,LAYANG,Layang-Layang Aerospace,N
+LBC,ALBANIAN,Albanian Airlines,Y
+LBH,LAKER BAHAMAS,Laker Airways (Bahamas),N
+LBI,ALBISA,Albisa,N
+LBL,Bluebird,Line Blue,Y
+LBQ,LABQUEST,Quest Diagnostics,N
+LBR,MOTION,Elbe Air Transport,N
+LBT,NOUVELAIR,Nouvel Air Tunisie,Y
+LBW,ALBANWAYS,Albatros Airways,N
+LBY,ALBAN-BELLE,Belle Air,N
+LCA,LECONTE,Leconte Airlines,N
+LCB,BUSRE,LC Busre,N
+LCC,LANCAIR,The Lancair Company,N
+LCD,LINEAS AZTECA,Lineas Aereas Azteca,N
+LCG,CONGOLAISE,Lignes Aeriennes Congolaises,N
+LCH,LYNCH AIR,Lynch Flying Service,N
+LCM,LINEAS COMERCIALES,Lineas Aereas Comerciales,N
+LCN,CANEDO,Lineas Aereas Canedo LAC,N
+LCO,LAN CARGO,LAN Cargo,N
+LCR,LIBAC,Libyan Arab Air Cargo,N
+LCS,LEUCHARS,RAF Leuchars,N
+LCT,STELLAIR,Compania De Actividades Y Servicios De Aviacion,N
+LCY,LONDON CITY,London City Airport Jet Centre,N
+LDA,LAUDA AIR,Lauda Air,Y
+LDE,LADE,LADE - Lineas Aereas Del Estado,N
+LDG,DURANGO,Aerolineas Aereas Ejecutivas De Durango,N
+LDI,LAUDA ITALY,Lauda Air Italy,N
+LDN,ALDONAS AIR,Al-Donas Airlines,N
+LDR,AEROLIDER,Aero Lider,N
+LEA,LEADAIR,Unijet,N
+LEC,LECA,Linex,N
+LED,SWEEPER,Blom Geomatics,N
+LEE,JAVELIN,Leeming Flying Training Unit,N
+LEG,LEGACY,The Army Aviation Heritage Foundation,N
+LEJ,LEIPZIG FAIR,FSH Luftfahrtunternehmen,N
+LEL,LEONAVIA,Leonsa De Aviacion,N
+LEN,LENTINI,Lentini Aviation,N
+LEP,LAUGHLIN EXPRESS,Laughlin Express,N
+LER,LASER,Linea Aerea de Servicio Ejecutivo Regional,N
+LET,MEXEJECUTIV,Aerolineas Ejecutivas,N
+LEU,LIONSAIR,Lions-Air,N
+LEX,LEX,L'Express,N
+LFC,LIFE FLIGHT CANADA,Aero Control Air,N
+LFE,LUX EXPRESS,Luxflight Executive,N
+LFI,AEROMED,National Airways Corporation,N
+LFL,LIFE FLIGHT,Executive Air,N
+LFO,LUFO,Deutsches Zentrum fur Luft-und Raumfahrt EV,N
+LFP,ALFA-SPACE,Alfa Aerospace,N
+LFR,LANFREIGHT,Atlantic Airfreight Aviation,N
+LFT,LIFTCO,Aerolift Company,N
+LGD,LEGENDARY,Legend Airlines,N
+LGL,LUXAIR,Luxair,Y
+LGN,AEROLAGUNA,Aerolaguna,N
+LGT,LONGTAIL,Longtail Aviation,N
+LGU,LAGUNA,Servicios Aereos Ejecutivos De La Laguna,N
+LGW,WALTER,Luftfahrtgesellschaft Walter,Y
+LHC,MUSTANG,London Helicopter Centres,N
+LHN,LONGHORN,Express One International,Y
+LHR,AL AHRAM,Al Ahram Aviation,N
+LHS,ENTERPRISE LUHANSK,Luhansk,N
+LHT,LUFTHANSA TECHNIK,Lufthansa Technik,N
+LIA,LIAT,Leeward Islands Air Transport,Y
+LIB,LIBELLE,Ploizeihubschrauberstaffel Hamburg,N
+LID,ALIDA,Alidaunia,N
+LIE,AL-DAWOOD AIR,Al-Dawood Air,N
+LIF,LIFECARE,Rocky Mountain Holdings,N
+LIJ,LINEAS JOSE,Lineas Aereas San Jose,N
+LIL,LITHUANIA AIR,FlyLal,Y
+LIR,LISLINE,Minsk Aircraft Overhaul Plant,N
+LIS,LARISA,Eastern Express,N
+LIV,LIVONIA,Air Livonia,N
+LIX,LIX,LionXpress,Y
+LJA,AIR JAMAHIRIYA,Air Jamahiriya Company,N
+LJJ,russian sky,Luchsh Airlines,Y
+LJY,ELJAY,L J Aviation,N
+LKA,NAKLOA,Lao Capricorn Air,N
+LKD,LATCHAD,Lignes Aeriennes Du Tchad,N
+LKE,LUCKY AIR,Lucky Air,N
+LKL,LAKELAND,Lakeland Aviation,N
+LKN,Lankair,Lankair,N
+LKP,LAKE POWELL,American Aviation,N
+LKR,LAKER,Laker Airways,N
+LKS,AIRLIN,Airlink Solutions,N
+LKW,TOPINTER,Top Sky International,N
+LKY,LUCKY,Air Solutions,N
+LLA,LEO LOPOZ,Servico Leo Lopex,N
+LLB,LLOYDAEREO,Lloyd Aereo Boliviano,N
+LLL,LAVIE,Lao Air Company,N
+LLM,YAMAL,Yamal Airlines,Y
+LLO,APOLLO,Operation Enduring Freedom,N
+LLR,ALLIED,Alliance Air,N
+LLS,SERVIESTRELLA,Servicios Aereos Estrella,N
+LMA,AEROLIMA,Aerolima,N
+LMC,LINEAS DECARGA,Linea Aerea Mexicana de Carga,N
+LME,LIMAIR EXPRESS,Lignes Mauritaniennes Air Express,N
+LMG,SOUTH AFRICAN,South African Air Force,N
+LMJ,MASTERJET,Masterjet,N
+LMK,LANDMARK,Grantex Aviation,N
+LML,ALAMIA AIR,Alamia Air,N
+LMN,LINEAS MONARCA,Lineas Aereas Monarca,N
+LMO,SKY LIMO,Sky Limo Corporation,N
+LMP,AIR FLIGHT,Air Plus Argentina,N
+LMR,LAMAIR,Lamra,N
+LMS,LOMAS,Lomas Helicopters,N
+LMT,ALMATY,Almaty Aviation,N
+LMU,ALMASRIA,AlMasria Universal Airlines,Y
+LMX,LINEAS MEXICANAS,Aerolineas Mexicanas J S,N
+LMY,AGLEB,Air Almaty,N
+LMZ,ALUNK,Air Almaty ZK,N
+LNA,ELNAIR,Lnair Air Services,N
+LNC,LANCANA,LAN Dominica,N
+LNE,LAN ECUADOR,Aerolane,Y
+LNG,LIGHTNING,Lockheed Martin Aeronautics Company,N
+LNI,LION INTER,Lion Mentari Airlines,Y
+LNK,LINK,Airlink,N
+LNP,SAPSA,Linea Aerea SAPSA,N
+LNT,LINEAINT,Aerolineas Internacionales,N
+LNX,LONEX,London Executive Aviation,N
+LOC,LOCAIR,Locair,Y
+LOD,LOGIC,Malmoe Air Taxi,N
+LOF,WATERSKI,Trans States Airlines,Y
+LOG,LOGAN,Logan Air,N
+LOK,ALOK AIR,Alok Air,N
+LOO,slowbird,LSM Airlines,Y
+LOP,LINTON ON OUSE,Linton-on-Ouse Flying Training Unit,N
+LOR,LEO CHARTER,Leo-Air,N
+LOS,LOSSIE,Lossiemouth Flying Training Unit,N
+LOT,POLLOT,LOT Polish Airlines,Y
+LOU,AIR SAINTLOUIS,Air Saint Louis,N
+LOV,LOVEAIR,London Flight Centre (Stansted),N
+LPA,LINEASPAL,Pal Aerolineas,N
+LPC,NETSTAR,Alpine Aviation,N
+LPD,LEOPARD,UK Royal/HRH Duke of York,N
+LPE,LANPERU,LAN Peru,Y
+LPL,LEASE-A-PLANE,Lease-a-Plane International,N
+LPN,LAOAG AIR,Laoag International Airlines,N
+LPR,LAPA,L,Y
+LPV,ALPAV,Air Alps Aviation,N
+LRA,LITTLE RED,Little Red Air Service,N
+LRB,LADY RACINE,L R Airlines,N
+LRC,LACSA,LACSA,Y
+LRD,LAREDO AIR,Laredo Air,N
+LRO,ALROSA,Alrosa-Avia,N
+LRR,LORRAINE,Lorraine Aviation,N
+LRW,AL RIDA,Al Rida Airways,N
+LSA,INTERNACIONAL,LANSA,N
+LSC,CEDROS,Los Cedros Aviacion,N
+LSK,AURELA,Aurela,N
+LSP,AIR TONY,Spectrum Aviation Incorporated,N
+LSR,ALSAIR,Alsair,N
+LSS,LONE STAR,Lone Star Airlines,N
+LSU,LAUS AIR,Laus,N
+LSY,LINDSAY AIR,Lindsay Aviation,N
+LTA,LANTRA,Trans Atlantis,N
+LTC,LATCHARTER,LatCharter,Y
+LTD,LIGHTSPEED,Southern Airways Express,Y
+LTE,FUN JET,LTE International Airways,Y
+LTF,Garfield,Lufttaxi Fluggesellschaft,N
+LTI,LATINO,Aerotaxis Latinoamericanos,N
+LTL,LITTORAL,Benin Littoral Airways,N
+LTO,BILLA TRANSPORT,LTU Austria,Y
+LTR,LUFT TRANSPORT,Lufttransport,Y
+LTS,SPECAIR,Flight Inspections and Systems,N
+LTU,LITUANICA,Air Lituanica,Y
+LTW,TWENTAIR,Luchtvaartmaatschappij Twente,N
+LUC,STEF,Alninati Aeronautics,N
+LUK,LUKOIL,LUKoil-Avia,N
+LUT,LUGO,Luft Carago,N
+LUV,LUX RESCUE,Luxembourg Air Rescue,N
+LUZ,LISBON JET,Luzair,N
+LVB,SILVERBIRD,IRS Airlines,N
+LVD,AIR SANTE,Luftfahrt-Vermietungs-Dienst,N
+LVG,LIVINGSTON,Livingston,N
+LVN,ALIVEN,Aliven,N
+LVR,AVIAVILSA,Aviavilsa,N
+LVT,TAXIVALENCIANA,La Valenciana Taxi Aereo,N
+LWD,LEISURE WORLD,Leisure Air,N
+LXA,RED LION,Luxaviation,N
+LXF,LYNX FLIGHT,Lynx Air International,N
+LXG,LUXOR GOLF,Air Luxor GB,N
+LXJ,FLEXJET,Bombardier Business Jet Solutions,N
+LXP,LANEX,LAN Express,Y
+LXR,AIRLUXOR,Air Luxor,Y
+LYC,LYNDEN,Lynden Air Cargo,N
+LYD,LYDDAIR,Lydd Air,N
+LYF,LITHUANIAN AIRFORCE,Lithuanian Air Force,N
+LYM,KEY LIME,Key Lime Air,N
+LYN,ALTYN AVIA,Kyrgyzstan,N
+LYT,APATAS,Apatas Air,N
+LYW,LIBYAN AIRWAYS,Libyan Airlines,N
+LYX,LYNX AIR,Lynx Aviation,N
+LZA,AEROLANZA,Lanza Air,N
+LZB,FLYING BULGARIA,Bulgaria Air,Y
+LZP,DOC AIR,Air Ban,N
+LZR,LAZUR BEE-GEE,Air Lazur,N
+LZT,BARAKA,Lanzarote Aerocargo,N
+MAA,MAS CARGA,MasAir,Y
+MAB,MILLARDAIR,Millardair,N
+MAC,MALTA CHARTER,Malta Air Charter,Y
+MAD,MAPLE AIR,Maple Air Services,N
+MAE,MALI AIREXPRESS,Mali Air,N
+MAF,MISSI,Mission Aviation Fellowship,N
+MAH,MALEV,Malév,Y
+MAI,MAX AVIA,Max Avia,N
+MAJ,MAGIC AIR,Majestic Airlines,N
+MAK,MAKAVIO,MAT Macedonian Airlines,Y
+MAL,MORNINGSTAR,Morningstar Air Express,Y
+MAM,AEROMAN,Aerodromo De La Mancha,N
+MAN,MANNION,Mannion Air Charter,N
+MAQ,MAC AVIATION,Mac Aviation,N
+MAR,MARCH,March Helicopters,N
+MAS,MALAYSIAN,Malaysia Airlines,Y
+MAT,MAINE-AV,Maine Aviation,N
+MAU,AIRMAURITIUS,Air Mauritius,Y
+MAV,Maldivo,Maldivo Airlines,Y
+MAW,MUSTIQUE,Mustique Airways,N
+MAX,MAX AVIATION,Max-Aviation,N
+MAZ,MINES,Mines Air Services Zambia,N
+MBA,AVAG AIR,Avag Air,N
+MBB,AIR MANAS,Air Manas,N
+MBC,MABECO,Airjet Exploracao Aerea De Carga,N
+MBE,MARTIN,Martin-Baker,N
+MBI,MOUNTAIN BIRD,Mountain Bird,N
+MBL,FIRST CITY,First City Air,N
+MBN,ZAMBIANA,Zambian Airways,N
+MBO,MOBIL,Mobil Oil,N
+MBR,BRAZILIAN NAVY,Brazilian Navy Aviation,N
+MBS,MBACHI AIR,Mbach Air,N
+MBV,AEREM,Aeriantur-M,N
+MCA,CALSON,MCA Airlines,Y
+MCB,WESTMID,Air Mercia,N
+MCC,DISCOVERY,MCC Aviation,N
+MCD,AIR MED,Air Medical,N
+MCE,MARSHALL,Marshall Aerospace,N
+MCF,MAC FOTO,MAC Fotografica,N
+MCG,MEDICOPTER,SOS Helikoptern Gotland,N
+MCH,MACLINE,McAlpine Helicopters,N
+MCL,MEDIC,Medical Aviation Services,N
+MCM,HELI AIR,Heli-Air-Monaco,N
+MCN,MAC DAN,Mac Dan Aviation Corporation,N
+MCO,MARCOS,Aerolineas Marcos,N
+MCP,MARCOPOLO,Marcopolo Airways,N
+MCS,MACAIR,Macedonian Airlines,N
+MCT,TRANS CORTES,Transportacion Aerea Del Mar De Cortes,N
+MCV,MTC AVIACION,MTC Aviacion,N
+MCX,MAURICARGO,Cargo Express,N
+MCY,MERCY,Ambulance Air Africa,N
+MDA,Mandarin,Mandarin Airlines,Y
+MDB,MONDEAIR CARGO,Monde Air Charters,N
+MDC,NIGHT SHIP,Atlantic Aero and Mid-Atlantic Freight,N
+MDE,MAURI-TRANS,Mauritanienne De Transport Aerien,N
+MDF,MED-FREIGHT,Mediterranean Air Freight,N
+MDG,AIR MADAGASCAR,Air Madagascar,Y
+MDH,MADINA AIR,Madina Air,N
+MDJ,JETRAN AIR,Jetran Air,N
+MDL,MANDALA,Mandala Airlines,Y
+MDM,MEDAVIA,Medavia Company,N
+MDO,Domenican,Domenican Airlines,Y
+MDP,MEDALS,Medallion Air,Y
+MDR,AEROPLANOS,Compania Mexicana De Aeroplanos,N
+MDS,MID-SOUTH,McNeely Charter Services,N
+MDT,MIDNIGHT,Sundt Air,N
+MDV,MOLDAVIAN,Moldavian Airlines,Y
+MDW,MIDWAY,Midway Airlines,Y
+MDX,MEDAIR,Aerosud Charter,N
+MEA,CEDAR JET,Middle East Airlines,Y
+MEC,MERCAIR,Mercury Aircourier Service,N
+MED,MEDICAL,Ontario Ministry of Health,N
+MEE,ELIMEDITERRANEA,Elimediterranea,N
+MEF,EMPENNAGE,Air Meridan,N
+MEI,AVALON,Merlin Airways,N
+MEJ,MEDJET,Medjet International,N
+MEK,MED-TRANS,Med-Trans of Florida,N
+MEL,MEGA AIR,Mega Linhas Aereas,N
+MEM,MERIDIAN CHERRY,Meridian Limited,N
+MER,METHOW,Methow Aviation,N
+MES,MESABA,Mesaba Airlines,Y
+MET,METMAN,Meteorological Research Flight,N
+MEX,EAGLE EXPRESS,Metro Express,N
+MEY,MELODY,Justair Scandinavia,N
+MFA,SEAHORSE,Martyn Fiddler Associates,N
+MFC,EAST WIND,Moncton Flying Club,N
+MFL,MCFLY,Aero McFly,N
+MFR,MIDLINE FREIGHT,Midline Air Freight,N
+MFS,MILLER TIME,Miller Flying Services,N
+MFT,YORKAIR,Multiflight,N
+MFZ,MOFAZ AIR,Mofaz Air,N
+MGA,MAG AVACION,MG Aviacion,N
+MGB,MOCKINGBIRD,Coulson Flying Service,N
+MGE,MAGELLAN,Asia Pacific Airlines,N
+MGG,ELMAGAL,Elmagal Aviation Services,N
+MGI,MARGHI,Marghi Air,N
+MGK,MEGLA,Mega,N
+MGL,MONGOL AIR,MIAT Mongolian Airlines,Y
+MGM,AERO EMM-GEE-EMM,Transporte Aero MGM,N
+MGO,MANGO,Punto Fa,N
+MGR,MAGNA AIR,Magna Air,N
+MGS,AEROMAGAR,Aeromagar,N
+MGX,MONTAIR,Montenegro Airlines,Y
+MHA,MOUNTAIN HIGH,Mountain High Aviation,N
+MHC,AERO JOMACHA,Aero Jomacha,N
+MHL,HASSIMAIR,Meridian Airlines,N
+MHN,MANHATTAN,Manhattan Air,N
+MHS,AIR MEMPHIS,Air Memphis,N
+MHU,MEPHIS UGANDA,Air Memphis,N
+MIA,MAURIA,Mauria,N
+MIE,AEROPREMIER,Aero Premier De Mexico,N
+MIF,MIRAS,Miras,N
+MIG,MIG AVIA,Russian Aircraft Corporation-MiG,N
+MIM,MIMINO,Mimino,N
+MIR,MIRAMICHI,Miramichi Air Service,N
+MIS,MIDSTATE,Midstate Airlines,N
+MIT,MATCO,Flight Line,N
+MIZ,MILAZ,Desarrollo Milaz,N
+MJB,MAGIC BLUE,Magic Blue Airlines,N
+MJG,MJG,Michael Airlines,Y
+MJL,MOLDJET,Jet Line International,N
+MJM,ELCO ETI,Eti 2000,N
+MJN,MAJAN,Royal Air Force of Oman,N
+MJP,Air Majoro,Air Majoro,Y
+MJR,MAJOR,Midamerica Jet,N
+MJT,MEJETS,Mex-Jet,N
+MJX,GEO-LINE,Euroline,Y
+MKA,KRUGER-AIR,MK Airline,N
+MKG,Air Mekong,Air Mekong,Y
+MKH,AIR MARRAKECH,Air Marrakech Service,N
+MKK,AEROKEY,Malaya Aviatsia Dona,N
+MKL,MCCALL,McCall Aviation,N
+MKN,MEKONG AIRLINES,Mekong Airlines,N
+MKO,GOSHAWK,Markoss Aviation,N
+MKS,MIKISEW,Pimichikamac Air,N
+MKY,MONKY,Monky Aerotaxis,N
+MLA,MILE-AIR,40-Mile Air,Y
+MLB,MANAF,Manaf International Airways,N
+MLC,MALILA,Malila Airlift,N
+MLD,AIR MOLDOVA,Air Moldova,Y
+MLE,MOLDAERO,Moldaeroservice,N
+MLF,AMAL,Amal Airlines,N
+MLH,MAHALO,Mahalo Air,N
+MLI,AIR MALI,Air Mali,N
+MLK,NIGERJET,Millennium Air,N
+MLN,AIR MADELEINE,Air Madeleine,N
+MLO,MILENIO,Servicios Aereos Milenio,N
+MLS,MALL-AIRWAYS,Mall Airways,N
+MLU,MALI LOSINJ,Zracno Pristaniste Mali Losinj,N
+MLX,MALAWI EXPRESS,Malawi Express,N
+MMC,AERMARCHE,Aermarche,N
+MMD,MERMAID,Air Alsie,N
+MMM,assignment postponed,Myanmar Airways International,Y
+MMP,AMP-INC,AMP Incorporated,N
+MMR,MUSRATA AIR,Musrata Air Transport,N
+MMS,MUSAAD AIR,SAAD (A320) Limited,N
+MMX,PERUMAX,Airmax,N
+MMZ,EUROATLANTIC,EuroAtlantic Airways,N
+MNA,MERPATI,Merpati Nusantara Airlines,Y
+MNB,BLACK SEA,MNG Airlines,Y
+MNC,MUNCIE,MIT Airlines,N
+MNE,AEROAMANECER,Aerolineas Amanecer,N
+MNG,AERO MONGOLIA,Aero Mongolia,N
+MNH,MONARCH AIR,Monarch Airlines,N
+MNI,AEROMIL,Aeromilenio,N
+MNJ,MENAJET,Menajet,N
+MNL,MINILINER,Miniliner,N
+MNO,TULCA,Mango,Y
+MNP,MANILA SKY,Spirit of Manila Airlines,Y
+MNR,TEEMOL,Mann Air,N
+MNS,MINISTIC,Ministic Air,N
+MNT,MONTSERRAT,Montserrat Airways,N
+MNV,NAVALE,Mauritanienne Aerienne Et Navale,N
+MNX,MANX,Manx Airlines,N
+MNY,MOONEY FLIGHT,Mooney Aircraft Corporation,N
+MNZ,MURMAN AIR,Murmansk Aircompany,N
+MOC,MONARCH CARGO,Air Monarch Cargo,N
+MOH,MOTH,Tigerfly,N
+MON,MONARCH,Monarch Airlines,Y
+MOP,PUBLICITARIA,Aeropublicitaria De Angola,N
+MOR,AEROMORELIA,Aerolineas De Morelia,N
+MOV,MOV AIR,VIM Airlines,Y
+MOW,MOHAWK AIR,Mowhawk Airlines,N
+MPA,MID PAC,Mid-Pacific Airlines,N
+MPC,MOUNTAIN PACIFIC,Mountain Pacific Air,N
+MPD,RED COMET,Air Plus Comet,Y
+MPE,EMPRESS,Canadian North,Y
+MPH,MARTINAIR,Martinair,Y
+MPI,MOSPHIL,Mosphil Aero,N
+MPJ,MAPJET,MAP-Management and Planung,N
+MPO,AMPARO,Transportes Aereos Amparo,N
+MPS,METRO REGIONAL,Metroplis,N
+MPT,MIAPET,Miapet-Avia,N
+MPX,AEROMEXPRESS,Aeromexpress,N
+MQT,MUSKETEER,Air ITM,N
+MRA,MARTEX,Martinaire,N
+MRD,MERIDIAN,Meridian Air Cargo,N
+MRE,MED RESCUE,Namibia Commerical Aviation,N
+MRF,MAUR-FRET,Mauritanienne Air Fret,N
+MRG,MANAG'AIR,MANAG'AIR,N
+MRH,MARHAM,Marham Flying Training Unit,N
+MRI,MORITANI,Servicios Aereos Moritani,N
+MRK,MARKAIR,Markair,N
+MRL,AEROMORELOS,Aeromorelos,N
+MRM,MARITIME,Aerocharter,N
+MRN,MARIANNE,Missions Gouvernemtales Francaises,N
+MRO,MORRISON,Morrison Flying Service,N
+MRP,ABAS,Abas,N
+MRR,MARINER,San Juan Airlines,N
+MRS,snowball,Marusya Airways,Y
+MRT,MIKE ROMEO,Air Mauritanie,N
+MRW,AVIAMARS,Mars RK,N
+MRX,SPEEDMARK,Herman's Markair Express,N
+MRZ,MARS,Medical Air Rescue Services,N
+MSA,AIRMERCI,Mistral Air,N
+MSE,EGYPTAIR EXPRESS,EgyptAir Express,Y
+MSF,MAXESA,Max Sea Food,N
+MSG,SAR-REGIONAL,Servico Aereo Regional,N
+MSH,MARSHALAIR,US Marshals Service,N
+MSI,MOTOR SICH,Motor Sich,Y
+MSK,AIR SPORT,Air Sport,N
+MSL,MARSLANDAIR,Marsland Aviation,N
+MSM,AEROMAS EXPRESS,Aeromas,N
+MSN,MISIONAIR,Missionair,N
+MSO,MESO AMERICANAS,Aerol,N
+MSP,SEGURIDAD,Servicio De Viglancia Aerea Del Ministerio De Seguridad Publica,N
+MSQ,META,Meta Linhas A,N
+MSR,EGYPTAIR,Egyptair,Y
+MSS,WASATCH,Morris Air Service,N
+MSV,AERAFKAM,Aero-Kamov,N
+MSW,MASTER AIRWAYS,Master Airways,N
+MSX,EGYPTAIR CARGO,Egyptair Cargo,N
+MSY,MASSEY,Massey University School of Aviation,N
+MTA,GAK AVIATION,GAK/Mitchell Aero,N
+MTB,AEROMETROPOLIS,Aerotaxis Metropolitanos,N
+MTC,MOUNTAIN LEONE,Mountain Air Company,N
+MTE,AEROMET,Aeromet Linea Aerea,N
+MTF,INTERJET,Interjet,N
+MTH,RESEARCH,Massachusetts Institute of Technology,N
+MTI,MONTERREY AIR,Monerrey Air Taxi,N
+MTJ,METROJET,Metrojet,N
+MTK,AIRMETACK,Air Metack,N
+MTL,MITAVIA,RAF-Avia,N
+MTN,MOUNTAIN,Mountain Air Cargo,N
+MTO,MANITOULIN,Manitoulin Air Services,N
+MTP,METROCOPTER,Island Helicopters,N
+MTR,METRO,Metroflight,N
+MTS,MANTRUST,Mantrust Asahi Airways,N
+MTV,MOUNTAIN VALLEY,Mountain Valley Air Service,N
+MTW,MAURITANIA AIRWAYS,Mauritania Airways,Y
+MTX,MULTITAXI,Multi Taxi,N
+MTY,MONTY,Air Montegomery,N
+MTZ,MALI AIRWAYS,Mali Airways,N
+MUA,MURRAY AIR,Murray Air,N
+MUI,MAUI,Trans Air,N
+MUN,AEROMUNDO,Aeromundo Ejecutivo,N
+MUR,MURI,Aerolinea Muri,N
+MVA,VALAIR,Mississippi Valley Airways,N
+MVD,AIR MINVODY,Kavminvodyavia,Y
+MVG,MOLDOVA-STATE,Moldova,N
+MVK,MAVRIK,Helicopter Training & Hire,N
+MVL,Mavial,Mavial Magadan Airlines,N
+MVM,PEGASUS,Air Cargo America,N
+MVN,MARVIN,Marvin Limited,N
+MVR,MAV-AIR,Maverick Airways,N
+MWI,MWI,Malaysia Wings,Y
+MWR,RASLAN,Raslan Air Service,N
+MWS,MALTA WINGS,Malta Wings,N
+MWT,MIDWEST,Midwest Aviation Division,N
+MWY,MAURITANIENNE,Mauritanienne Airways,N
+MXA,MEXICANA,Mexicana de Aviaci,Y
+MXB,MEX BLUE,Mex Blue,N
+MXC,MEXICARGO,Compania Mexicargo,N
+MXD,Malindo,Malindo Air,Y
+MXE,MOZAMBIQUE EXPRESS,Mocambique Expresso,N
+MXI,LINK,MexicanaLink,Y
+MXJ,MAX-JET,Maxjet Airways,N
+MXL,MAXAIR,Maxair,Y
+MXO,MAXAERO,Aerotaxi Mexicano,N
+MXP,BEECHNUT,May Air Xpress,N
+MXQ,MEXIQUENSES,Transportes Aereos Mexiquenses,N
+MXS,MAXSUS-AVIA,Maxsus-Avia,N
+MXT,TRANSMEX,Mexico Transportes Aereos,N
+MXU,CARGO MAX,Maximus Air Cargo,N
+MXX,MERCHANT,Merchant Express Aviation,N
+MYA,MYFLUG,Myflug,Y
+MYD,MYLAND,Maya Island Air,Y
+MYI,MAYAIR,Mayair,N
+MYO,MAYORAL,Dominguez Toledo (Grupo Mayoral),N
+MYP,MANN ROYAL,Mann Yadanarpon Airlines,Y
+MYS,AERO YAQUI,Aero Yaqui Mayo,N
+MYT,KESTREL,MyTravel Airways,Y
+MYW,FRANKY,My Way Airlines,N
+MZL,MONTES AZULES,Aerovias Montes Azules,N
+MZS,MAHFOOZ,Mahfooz Aviation,N
+NAA,NOAA,National Oceanic and Atmospheric Administration,N
+NAC,YUKON,Northern Air Cargo,N
+NAD,SEULAWAH,Seulawah Nad Air,N
+NAE,NATIONS EXPRESS,Nations Air Express Inc,N
+NAF,NETHERLANDS AIR FORCE,Royal Netherlands Air Force,N
+NAH,NAHANNI,Nahanni Air Services Ltd,N
+NAI,NORTH-ADRIA,North Adria Aviation,N
+NAJ,JET GROUP,North American Jet Charter Group,N
+NAL,NATIONAL,National Airlines,N
+NAM,MANITOBA,Nortland Air Manitoba,N
+NAN,NATION AIR,National Airlines,N
+NAP,NAPIER,Napier Air Service Inc,N
+NAR,NIGHT AIR,Air Continental Inc,N
+NAS,NASAIRWAYS,Nasair,Y
+NAT,MASS AIR,North Atlantic Air Inc,N
+NAU,ANTANIK,Antanik-Air,N
+NAV,NAV DISPATCH,Nav Flight Planning,N
+NAX,NOR SHUTTLE,Norwegian Air Shuttle,Y
+NAY,NAYSA,Navegacion Servicios Aereos Canarios SA,N
+NAZ,NAZAS,Servicios Aereos del Nazas SA de CV,N
+NBE,NAKAIR,Novosibirsk Aviaenterprise,N
+NBK,AL-AIR,Albarka Air,N
+NBL,NOBIL AIR,Nobil Air,N
+NBN,TEESAIR,North British Airlines,N
+NBR,NORBROOK,Haughey Air,N
+NBS,NIMBUS,Nimbus Aviation,N
+NCA,NIPPON CARGO,Nippon Cargo Airlines,N
+NCB,NORTH CARIBOU,North Caribou Flying Service Ltd,N
+NCC,NORTH COAST,North Coast Air Services Ltd,N
+NCE,TOP HAT,Northcoast Executive Airlines,N
+NCF,COUNTY,Norfolk County Flight College,Y
+NCG,NETHERLANDS COASTGUARD,Nederlandse Kustwacht,N
+NCH,CHANCHANGI,Chanchangi Airlines,N
+NCL,ANCARGO AIR,ACA-Ancargo Air Sociedade de Transporte de Carga Lda,N
+NCM,AIR BANE,Nas Air,N
+NCN,NICON AIRWAYS,Nicon Airways,N
+NCO,NATALCO,Natalco Air Lines,N
+NCP,CAPITAL SHUTTLE,Capital Airlines Limited,N
+NCS,COMMUTER-CANADA,Simpson Air Ltd,N
+NDA,NORTHERN DAKOTA,Northern Airways,N
+NDC,NORDIC,FlyNordic,Y
+NDF,NAMIBIAN AIR FORCE,Namibian Defence Force,N
+NDN,ANDINOS,Transportes Aereos Cielos Andinos,Y
+NDU,SIOUX,University of North Dakota,N
+NEA,NEW ENGLAND,New England Airlines,Y
+NEB,NEBRASKA,State of Nebraska,N
+NEC,NECON AIR,Necon Air,N
+NEE,NORTHEAST,Northeast Airlines,N
+NEF,NORDEX,Nord-Flyg,N
+NEG,AGUAS NEGRAS,Linea Aerea de Fumig Aguas Negras,N
+NEL,AEROLAREDO,Aero Servicios de Nuevo Laredo,N
+NEN,NORTHEAST SWAN,North-East Airlines,N
+NER,NEWAIR,Air Newark,N
+NES,NORDESTE,Nordeste Linhas Aereas Regionais,N
+NET,NETWORK,Network Aviation Services,N
+NEX,NEATAX,Northern Executive Aviation,N
+NEZ,ENGAIR,New England Air Express,N
+NFA,NORTH FLYING,North Flying,N
+NFC,NORTH ATLANTIC,North Atlantic Cargo,N
+NFL,GREAT LAKES,Northaire Feight Lines,N
+NFT,NEFTEAVIA,Nefteyugansk Aviation Division,N
+NGA,NIGERIA,Nigeria Airways,N
+NGB,Nordic Global,Nordic Global Airlines,Y
+NGC,ANGOSERVICE,Angoservice,N
+NGE,ANGEL AIR,Angel Airlines,N
+NGF,ANGEL FLIGHT,Angel Flight America,N
+NGK,ORIENTAL BRIDGE,Oriental Air Bridge,N
+NGO,AIR ANGOL,Air-Angol,N
+NGP,REGAL EAGLE,Air Nigeria,N
+NGR,NIGERIAN AIRFORCE,Nigerian Air Force,N
+NGV,ANGOAVIA,Angoavia,N
+NGX,AIR GLOBAL,Nigerian Global,N
+NHG,HELGA,NHT Lineas Aereas,N
+NHK,NIGHTHAWK,Federal Aviation Administration,N
+NHL,NORTHUMBRIA,Northumbria Helicopters,N
+NHR,NUEVO HORIZONTE,Nuevo Horizonte Internacional,N
+NHT,NEWHEIGHTS,New Heights 291,N
+NHZ,NADA AIR,Nada Air Service,N
+NIA,NILEBIRD,Nile Air,Y
+NIC,ILLINOIS COMMUTER,Northern Illinois Commuter,N
+NID,AERONI,Aeroni,N
+NIE,AERONIETO,Aeroejecutiva Nieto,N
+NIG,AEROLINE,Aero Contractors,Y
+NIN,NURVINDO,Nurman Avia Indopura,N
+NIR,NORSEMAN,Norsk Flyrjeneste,N
+NIS,NICA,Nicaraguense De Aviacion,N
+NIT,NIGHTTRAIN,Midwest Aviation,N
+NJC,NASHVILLE JET,Nashville Jet Charters,N
+NJS,NATIONAL JET,National Jet Systems,Y
+NKF,NORDFLIGHT,Barents AirLink,Y
+NKL,NAKHEEL,Nakheel Aviation,N
+NKS,SPIRIT WINGS,Spirit Airlines,Y
+NKV,AIR NIKOLAEV,Nikolaev-Air,N
+NKZ,NOVOKUZNETSK,Aerokuzbass,N
+NLA,NEILTOWN AIR,Neiltown Air,N
+NLC,NELAIR,Nelair Charters,N
+NLG,NELCARGO,NEL Cargo,N
+NLH,NORSTAR,Norwegian Long Haul AS,Y
+NLK,ELAVIA,Elbrus-Avia Air Enterprise,N
+NLL,NORTHAFRICAN AIR,Northafrican Air Transport,N
+NLS,PANDER,Nationale Luchtvaartschool,N
+NLT,NALAIR,Newfoundland Labrador Air Transport,N
+NLW,NILE WINGS,Nile Wings Aviation Services,N
+NLY,FLYNIKI,Niki,Y
+NMA,Nesma Airlines,Nesma Airlines,Y
+NMB,NAMIBIA,Air Namibia,Y
+NMD,NOMAD AIR,Nomad Aviation,N
+NMI,TSUNAMI,Pacific Wings,Y
+NML,NEWMILL,Gambia New Millennium Air,N
+NOA,NORONTAIR,Norontair,N
+NOF,FONNA,Fonnafly,N
+NOH,NORTHOLT,No. 32 (The Royal) Squadron RAF,N
+NOK,NOK AIR,Nok Air,Y
+NOL,NAT AIRLINE,National Overseas Airlines Company,N
+NON,SERVICIOS LATINO,Servicios Aereos Latinoamericanos,N
+NOR,NORSKE,Norsk Helikopter,N
+NOS,MOONFLOWER,Neos,N
+NOT,COSTA NORTE,Linea Aerea Costa Norte,N
+NOV,NOVANILE,Nova Airline,N
+NOW,NORWEGIAN,Royal Norwegian Air Force,N
+NOY,NOY AVIATION,Noy Aviation,N
+NPC,NORPAC,Western Air Couriers,N
+NPL,AIR NEPAL,Air Nepal International,N
+NPO,NOVSIB,Novosibirsk Aviation Production Association,N
+NPT,NEPTUNE,Atlantic Airlines,N
+NPX,NORTHEAST EXPRESS,Northeast Aviation,N
+NRC,NORTH SEA,North Sea Airways,N
+NRD,NORTH RIDER,Nordic Regional,N
+NRE,AVIONES ARE,Aviones Are,N
+NRG,ENERGY,Ross Aviation,N
+NRK,NATURELINK,Naturelink Charter,N
+NRL,NOLINOR,Nolinor Aviation,N
+NRN,NETHERLANDS NAVY,Royal Netherland Navy,N
+NRO,AEROMASTER,Aero Rent JSC,N
+NRP,AERONORD,Aeronord-Grup,N
+NRR,NATUREAIR,Natureair,N
+NRS,NORTH SLOPE,Atlantic Richfield Company,N
+NRT,NORESTAIR,Norestair,N
+NRV,NORVAN,North Vancouver Airlines,N
+NRW,HUMMEL,Polizeifliegerstaffel Nordrhein-Westfalen,N
+NRX,NORSE AIR,Norse Air Charter,N
+NRZ,MONARREZ,Servicios Aereos Monarrez,N
+NSA,NILE SAFARIS,Nile Safaris Aviation,N
+NSC,TRANS-SOCIETE,Societe De Transport Aerien De Mauritanie,N
+NSE,SATENA,SATENA,Y
+NSF,NORTON,Northamptonshire School of Flying,N
+NSK,INTERSALONIKA,Air Intersalonika,N
+NSL,NERICAIR,Neric,N
+NSM,THUNDERCLOUD,Global Jet Corporation,N
+NSO,SOSA,Aerolineas Sosa,N
+NSP,NARPAIR,Novosibirsk Aircraft Repairing Plant,N
+NSR,NASAIR,National Air Charter,N
+NSS,NORTHSTAR,Northstar Aviation,N
+NTA,THUNDERBIRD,Northern Thunderbird Air,N
+NTB,SERVINORTE,Servicios Aereos Del Norte,N
+NTC,NIGHT CHASE,Gibson Aviation,N
+NTE,INTERMEX,Interaire,N
+NTG,INTERGRALES,Servicios Intergrales De Aviacion,N
+NTH,NORTH AIR,Hokkaido Air System,N
+NTJ,NEXTJET,NextJet,Y
+NTK,NATCA,Natioanl Air Traffic Controllers Association,N
+NTL,AIR ANATOLIA,Air Anatolia,N
+NTM,NORTHAM,North American Airlines,Y
+NTR,NITRO,TNT International Aviation,N
+NTS,NITE STAR,Cirrus Air,N
+NTT,INTER-TROPIC,Inter Tropic Airlines,N
+NTV,INTER-IVOIRE,Air Inter Ivoire,N
+NTW,NATIONWIDE,Nationwide Airlines,Y
+NTX,NORTAX,Northern Jet Management,N
+NUL,SERVICIOS NUEVOLEON,Aeroservicios De Nuevo Leon,N
+NUN,NUNASI,Nunasi-Central Airlines,N
+NVC,NAV CAN,NAV CANADA,N
+NVD,NORDVIND,Nordic Solutions,N
+NVG,SADKO AVIA,Novogorod Air Enterprise,N
+NVI,NEW AVIAL,Avial NV Aviation Company,N
+NVJ,NOUVINTER,Fly International Airways,N
+NVK,VARTOSKAVIA,Nizhnevartovskavia,N
+NVL,NAVLINES,Navigator Airlines,N
+NVM,NAVIERA,Naviera Mexicana,N
+NVR,NAVIGATOR,Novair,Y
+NVY,NAVY,Royal Navy,N
+NWA,NORTHWEST,Northwest Airlines,Y
+NWD,NEW WORLD,New World Jet Corporation,N
+NWG,NORWING,Airwing,N
+NWL,NORTHWRIGHT,North-Wright Airways,N
+NWN,NORTHWINDS,Northwinds Northern,N
+NWS,NORDLAND,NordWind Airlines,N
+NWT,TERRITORIAL,Northwest Territorial Airways,N
+NWW,HALANT,North West Airlines,N
+NWZ,ZAMNAT,Nationwide Airlines (Zambia),N
+NXA,BLUE-DOLPHIN,Air Next,N
+NXB,XB,NEXT Brasil,Y
+NXF,NEXTFLIGHT,Nextflight Aviation,N
+NXS,NEXUS AVIATION,Nexus Aviation,N
+NXT,NATIONAL FREIGHT,National Express,N
+NYA,NANYAH,Nanyah Aviation,N
+NYB,BELGIAN NAVY,Belgian Navy,N
+NYH,NEW YORK,New York Helicopter,N
+NYL,NILE,Mid Airlines,N
+NYS,NYASA,Nyasa Express,N
+NZM,MOUNTCOOK,Mount Cook Airlines,N
+OAB,Orbitaz,Orbit Airlines Azerbaijan,Y
+OAC,ORIENTAL AIR,Oriental Airlines,N
+OAD,ORSCOM,Orscom Tourist Installations Company,N
+OAE,OMNI-EXPRESS,Omni Air International,Y
+OAI,OA,Orbit International Airlines,Y
+OAL,OLYMPIC,Olympic Airlines,Y
+OAO,DVINA,Arkhangelsk 2 Aviation Division,N
+OAP,COAPA,COAPA AIR,N
+OAR,OA,Orbit Regional Airlines,Y
+OAV,OMNI,Omni - Aviacao e Tecnologia,N
+OAW,HELVETIC,Helvetic Airways,Y
+OBA,AEROBANANA,Aerobanana,N
+OBK,AMAKO AIR,Amako Airlines,N
+OBS,ORBEST,Orbest,Y
+OBT,Orbit,Orbit Airlines,Y
+OCA,AROSCA,Aserca Airlines,Y
+OCE,HELIOCEAN,Heliocean,N
+OCM,OCONNOR,O'Connor Airlines,N
+OCN,O-BIRD,O Air,N
+OCO,AIR COLLEGE,Ostend Air College,N
+OCS,OCEANSKY,Ocean Sky (UK),N
+ODI,H Air Taxi,Jonsson,N
+ODS,ODESSA AIR,Odessa Airlines,N
+ODY,ODYSSEY,Odyssey International,N
+OEA,ORIENT THAI,Orient Thai Airlines,Y
+OEC,CHRISTOPHORUS,Christophorus Flugrettungsverein,N
+OED,ORION CHARTER,Orion Air Charter,N
+OFA,OFAVI,Helitaxi Ofavi,N
+OFF,CHALLENGE AIR,Challenge International Airlines,N
+OGI,AEROGISA,Aerogisa,N
+OGJ,BAKO AIR,Bakoji Airlines Services,N
+OGN,ORIGIN,Origin Pacific Airways,Y
+OHK,OASIS,Oasis Hong Kong Airlines,Y
+OHY,ONUR AIR,Onur Air,Y
+OIX,ORIONIX,Orion-x,N
+OJY,OHJAY,Florida Air,N
+OKA,OKAYJET,Okay Airways,N
+OKJ,OKADA AIR,Okada Airlines,N
+OKL,OKLAHOMA,Oklahoma Department of Public Safety,N
+OKP,OKAPI,Okapi Airways,N
+OKS,SLOK GAMBIA,Slok Air Gambia,N
+OKT,SOKO AIR,Soko Aviation,N
+OLA,OVERLAND,Overland Airways,Y
+OLC,SOLARCARGO,Solar Cargo,N
+OLE,OPERADORA,Operadora de Lineas Ejecutivas,N
+OLO,SOLO,Soloflight,N
+OLR,COLAEREOS,Colaereos,N
+OLS,FLIGHT SOL,Sol Lineas Aereas,Y
+OLT,OLTRA,Ostfriesische Lufttransport,Y
+OLV,OLVE,Aerolineas Olve,N
+OLX,OLIMEX,Olimex Aerotaxi,N
+OLY,OLAVIA,Olympic Aviation,N
+OMA,OMAN AIR,Oman Air,Y
+OMF,OMNIFLYS,Omniflys,N
+OMG,OMEGA,Aeromega,N
+OML,MAMBRA,Organizacoes Mambra,N
+OMR,ORMINE,Minair,N
+OMS,OMSK,Omskavia Airline,N
+ONE,OCEANAIR,Oceanair,Y
+ONG,SONNIG,Sonnig SA,N
+ONR,EDER,Air One Nine,N
+ONT,ONTARIO,Air Ontario,N
+OOM,ZOOM,Zoom Airlines,Y
+OOT,OOTBAS,Out Of The Blue Air Safaris,N
+OPC,OPTIC,Krystel Air Charter,N
+OPS,OPS-JET,Jet-Ops,N
+OPT,OPTIONS,Flight Options,N
+OPV,OPERADORA DE VUELOS,Operadora de Veulos Ejectutivos,N
+ORA,LONG ISLAND,Long Island Airlines,N
+ORB,ORENBURG,Orenburg Airlines,Y
+ORD,ORANGE SERVICES,Orange Air Services,N
+ORE,ORANGE AVIATION,Orange Aviation,N
+ORF,OMAN,Oman Royal Flight,N
+ORJ,ORANGE SIERRA,Orange Air Sierra Leone,N
+ORK,ORCA TAXI,Orca Air,N
+ORL,ON AIR,On Air Limited,N
+ORM,ORPRISE,Orel State Air Enterprise,N
+ORN,ORIENT LINER,Orient Airways,N
+ORO,CAPRI,C N Air,N
+ORP,CORPSA,Aerocorp,N
+ORR,TURISTICA AURORA,Operadora Turistica Aurora,N
+ORS,AVIATION SERVICE,Action Air,N
+ORX,OREX,Orbit Express Airlines,N
+ORZ,ZOREX,Zorex,N
+OSH,OSH AVIA,Osh Avia,N
+OSL,SOSOLISO,Sosoliso Airlines,N
+OSN,AEROSAN,Aerosan,N
+OSS,NOTICIOSOS,Servicios Aereos Noticiosos,N
+OST,ALANIA,Airline Alania,N
+OSW,BEVO,JetAfrica Swaziland,N
+OSY,OPEN SKIES,Open Skies Consultative Commission,N
+OTA,ORGANIZACION,Organizacion De Transportes Aereos,N
+OTG,THAI EXPRESS,One Two Go Airlines,Y
+OTJ,TENDER AIR,Fly Romania,Y
+OTL,SOUTHLINE,South Airlines,N
+OTM,ZEDTIME,Onetime Airlines Zambia,N
+OTN,LASTP,LASTP,N
+OTP,OPERADORA AEREO,Operadora de Transportes Aereos,N
+OTR,ORIENTROC,Orient Airlines,N
+OUL,CITY EXPRESS,Air Atonabee,N
+OVA,AERONOVA,Aero Nova,N
+OVE,AEROMOVER,Aeromover,N
+OVI,VIAS EJECUTIVAS,Aerovias Ejecutivas,N
+OVV,ORIENTSYR,Orient Air,N
+OWL,NIGHT OWL,Miami Valley Aviation,N
+OXE,OXOE,Oxaero,N
+OXO,MILL AIR,Million Air,N
+OYE,KODA AIR,Koda International,N
+OZJ,AUSJET,Ozjet Airlines,Y
+OZR,OZARK,Ozark Air Lines,N
+OZU,HOZAVIA,Hozu-Avia,N
+OZW,OZWEST,Skywest Airlines,Y
+PAA,CLIPPER,Pan American World Airways,N
+PAB,AIR BOATS,Pacific Air Boats,N
+PAC,POLAR,Polar Air Cargo,N
+PAD,AIR PROFESSIONAL,Professional Express Courier Service,N
+PAE,PAISAJES,Paisajes Espanoles,N
+PAG,PERIMETER,Perimeter Aviation,N
+PAH,LANI,Panorama Air Tour,N
+PAI,SEA RAY,Paradise Airways,N
+PAJ,ALIPARMA,Aliparma,N
+PAK,PACIFIC ALASKA,Pacific Alaska Airlines,N
+PAL,PHILIPPINE,Philippine Airlines,Y
+PAM,PHOENIX,Phoenix Air Service,N
+PAO,POLYNESIAN,Polynesian Airlines,Y
+PAP,PROFLIGHT,Langtry Flying Group,N
+PAR,PACRIM,Pacific Rim Airways,N
+PAS,PELITA,Pelita Air Service,N
+PAT,PAT,Priority Air Transport,N
+PAV,NICOL,VIP Avia,N
+PAW,POINTAIR BURKINA,Pointair Burkina,N
+PAX,PANNEX,Pan Air,N
+PAZ,POINTAIR NIGER,Point Afrique Niger,N
+PBA,PEEBEE AIR,PB Air,Y
+PBB,ADEBAR,Polizeihubschrauberstaffel Brandenburg,N
+PBD,POBEDA,Pobeda,Y
+PBN,BLUEBIRD,Pacific Blue,N
+PBT,PARABET,Air Parabet,N
+PBU,AIR-BURUNDI,Air Burundi,N
+PBW,BUSSARD,Polizeihubschrauberstaffel Baden-Wurtemberg,N
+PBY,PEARL SERVICES,Pearl Air Services,N
+PCA,PENA DEL AIRE,Penya De L'Aire,N
+PCC,PERFORADORA CENTRAL,Perforadora Central,N
+PCE,PACE,Pace Airlines,N
+PCF,PACIFIC EXPRESS,Pacific Air Express,N
+PCG,POSTAL CARGO,Aeropostal Cargo de Mexico,N
+PCH,PILATUS WINGS,Pilatus Flugzeugwerke,N
+PCJ,PACIFIC JET,Pacific Jet,N
+PCK,AIRPACK EXPRESS,Air Pack Express,N
+PCL,PINNACLE GROUP,Pinnacle Air Group,N
+PCM,PAC VALLEY,Westair Industries,N
+PCN,PRINCETON,Princeton Aviation Corporation,N
+PCO,PASCO,Pacific Coastal Airline,Y
+PCR,PACAIR,PAC Air,N
+PCS,AIR PALACE,Air Palace,N
+PCV,PACAV,Pacific Aviation (Australia),N
+PCW,PACIFIC ORIENT,Trans-Pacific Orient Airways,N
+PDA,PODILIA,Podilia-Avia,N
+PDC,DISTRICT,Potomac Air,Y
+PDD,PADA,Phillips Alaska,N
+PDF,PELICAN AIRWAYS,Pelican Air Services,N
+PDG,OSPREY,PLM Dollar Group,N
+PDI,PARADISE ISLAND,Paradise Island Airways,N
+PDQ,DISPATCH,PDQ Air Charter,N
+PDR,SPEEDSTER,COMAV,N
+PDT,PIEDMONT,Piedmont Airlines (1948-1989),Y
+PDV,ELICAR,Elicar,N
+PDY,PENDLEY,Pen-Avia,N
+PEB,PALEMA,Benders Air,N
+PEC,PAC-EAST CARGO,Pacific East Asia Cargo Airlines,Y
+PEI,PANAMEDIA,Panamedia,N
+PEL,PELICAN,Aeropelican Air Services,Y
+PEM,PEM-AIR,Pem-Air,N
+PEN,PENINSULA,Peninsula Airways,Y
+PET,AEROPETRO,Aerotransporte Petrolero,N
+PEV,PEGAVIATION,Pegasus Aviation,N
+PEX,PELICAN EXPRESS,Pelican Express,N
+PFA,PACIFIC SING,Pacific Flight Services,N
+PFI,PACIFICO CHIHUAHUA,Aerolineas Chihuahua,N
+PFL,KOROR,Pacific Flier,Y
+PFN,PANAFRICAN,Pan African Air Services,N
+PFR,PACIFIC WEST,Pacificair Airlines,N
+PFS,PRAIRIE,Prairie Flying Service,N
+PFT,PROFREIGHT,Air Cargo Express International,N
+PFZ,PROFLIGHT-ZAMBIA,Propflight Air Services,N
+PGA,PORTUGALIA,Portugalia,Y
+PGI,PANAGRA,Panagra Airways,N
+PGL,PREMIERE,Premiair Aviation Services,N
+PGP,PERM AIR,Perm Airlines,N
+PGT,SUNTURK,Pegasus Airlines,Y
+PGX,PARAGON EXPRESS,Paragon Air Express,N
+PHA,GRAY BIRD,Phoenix Air Group,N
+PHB,PHOEBUS,Phoebus Apollo Aviation,N
+PHC,HELICOPTERS,Petroleum Helicopters de Colombia,N
+PHD,PANHANDLE,Duncan Aviation,N
+PHE,PAWAN HANS,Pawan Hans,N
+PHG,PHOENIX GROUP,Phoenix Aviation,N
+PHH,IBIS,Polizeihubschrauberstaffel Hessen,N
+PHI,PHILAIR,Philips Aviation Services,N
+PHJ,Pim Air,Pim Air,N
+PHL,PHILLIPS,Phillips Michigan City Flying Service,N
+PHM,PETROLEUM,Petroleum Helicopters,N
+PHN,PHOENIX BRASIL,Phoenix Air Lines,N
+PHO,PHOTOFLIGHT,L&L Flygbildteknik,N
+PHR,PHARAOH,Al Farana Airline,N
+PHS,PASSAT,Polizeihubschrauberstaffel Sachsen,N
+PHT,PANANK,Pan Havacilik Ve Ticaret,N
+PHU,PANNON,Pannon Air Service,N
+PHV,NEW BIRD,Phenix Aviation,N
+PHW,PHOENIX SHARJAH,Ave.com,N
+PHY,PHOENIX ARMENIA,Phoenix Avia,N
+PIA,PAKISTAN,Pakistan International Airlines,Y
+PIC,PACIFIC AIRLINES,Jetstar Pacific,Y
+PIE,PIRATE,Air South West,N
+PIF,AEROCALPA,Aeroservicios California Pacifico,N
+PIK,POLICE IKARUS,Polizeihuberschrauberstaffel Sachsen-Anhalt,N
+PIL,PINNACLE,Canada Jet Charters,N
+PIM,PINFRAMAT,Pinframat,N
+PIN,ROAD RUNNERS,Pacific International Airlines,N
+PIO,PIONEER,Pioneer Airlines,N
+PIR,PAMIR,Pamir Airways,N
+PIV,AEROSOKOL,Sokol,N
+PIX,METROPIX,Metropix UK,N
+PJA,PRIVATE FLIGHT,Private Jet Management,N
+PJE,PEE JAY,Private Jet Expeditions,N
+PJP,PRINCELY JETS,Princely Jets,N
+PJS,JETAVIATION,Jet Aviation,N
+PKA,PAKISTAN AIRWAY,AST Pakistan Airways,N
+PKP,PIKES PEAK,Mountain Air Express,N
+PKR,PAKKER AVIO,Pakker Avio,N
+PKW,PLATINUM WEST,Pak West Airlines,N
+PKZ,PRAVI,Prime Aviation,N
+PLA,POLYAIR,Polynesian Air-Ways,N
+PLB,POLYBLUE,Polynesian Blue,N
+PLC,SPECIAL,Police Aviation Services,N
+PLF,POLISH AIRFORCE,Polish Air Force,N
+PLI,Aeroperu,Aeroper,Y
+PLL,AIRPAL,Air Pal,N
+PLM,PULLMANTUR,Air Pullmantur,N
+PLN,PLANAR,Planar,N
+PLR,POLARIS,Northwestern Air,Y
+PLT,PALMETTO,South Carolina Aeronautics Commission,N
+PLU,PILATUS MEXICO,Pilatus PC-12 Center De Mexico,N
+PLX,POOLEX,Pool Aviation,N
+PLY,PUMA BRASIL,Puma Linhas Aereas,N
+PLZ,PLANET,Planet Airways,N
+PMA,PAN MALAYSIA,Pan Malaysian Air Transport,N
+PMC,PRIMAC,Primas Courier,N
+PME,ADUR,Premiair Fliyng Club,N
+PMM,PRIMAVIA,Primair,N
+PMO,POLAR MEXICO,Polar Airlines de Mexico,N
+PMR,SERVICIOS PREMIER,Servicios Aereos Premier,N
+PMS,PLANEMASTER,Planemaster Services,N
+PMT,MULTITRADE,PMTair,Y
+PMU,PREMIUM,Premium Aviation,N
+PMV,POLICE MERLIN,Polizeihubschrauberstaffel Mecklenburg-Vorpommern,N
+PMW,PARAWAY,Paramount Airways,Y
+PMX,PEMEX,Petroleos Mexicanos,N
+PMY,PHETCHABUN AIR,Phetchabun Airline,N
+PNA,PACIFIC NORTHERN,Universal Airlines,N
+PNC,PANAIRSA,Pan-Air,N
+PND,POND AIR,Pond Air Express,N
+PNE,PENINTER,Peninter Aerea,N
+PNF,PANWAYS,Panafrican Airways,N
+PNH,KUBAN LIK,Panh,N
+PNL,AEROPERSONAL,Aero Personal,N
+PNM,PANORAMA,Panorama,N
+PNP,PINEAPPLE AIR,Pineapple Air,N
+PNR,SKYJET,PAN Air,Y
+PNS,PENAS,Survey Udara (Penas),N
+PNT,PORTNET,Balmoral Central Contracts,N
+PNU,AERO PLATINUM,Aero Servicios Platinum,N
+PNW,PALESTINIAN,Palestinian Airlines,N
+PNX,PHOENIX,Imperial Airways,N
+PNY,POLISH NAVY,Polish Navy,N
+POA,PORTUGUESE ARMY,Portuguese Army,N
+POB,POBLANOS,Servicios Aereos Poblanos,N
+POC,POCONO,Pocono Air Lines,N
+POE,PORTER AIR,Porter Airlines,Y
+POF,AIRPOL,Police Aux Frontiers,N
+POI,BOJBAN,BGB Air,N
+PON,PORTUGUESE NAVY,Portuguese Navy,N
+POR,PORTEADORA,Porteadora De Cosola,N
+POT,POLET,Polet,Y
+POV,AIR POLTAVA,Meridian,N
+POW,AIRNET,Hagondale Limited,N
+POY,APOYO AEREO,Apoyo Aereo,N
+PPA,AIR PROP,Propheter Aviation,N
+PPC,PALAU ASIAPAC,Palau Asia Pacific Airlines,N
+PPG,PAPAGO,Phoenix Air Transport,N
+PPH,POLICE PHOENIX,Polizeihibschrauberstaffel Neidersachsen,N
+PPK,PELICAN,Ramp 66,N
+PPM,PACIFIC PEARL,Pacific Pearl Airways,N
+PPQ,PERSONSPAQ,Personas Y Pasquetes Por Air,N
+PPS,PIPESTONE,Butte Aviation,N
+PPW,PHNOM-PENH AIR,Royal Phnom Penh Airways,Y
+PQA,SAGE BRUSH,Pacific Coast Airlines,N
+PRA,PARSAVIA,Pars Aviation Service,N
+PRC,PACIFIC CHARTER,Pacific Air Charter,N
+PRD,PRESIDENTIAL,Presidential Aviation,N
+PRE,PRECISION,Precision Airlines,N
+PRF,PRECISION AIR,Precision Air,Y
+PRG,ASPAR,Empresa Aero-Servicios Parrague,N
+PRH,PROHAWK,Pro Air,N
+PRI,AEROPRIV,Aerotransportes Privados,N
+PRL,PEARL LINE,Pearl Air,N
+PRM,PRIME AIR,Prime Air,N
+PRN,PRINAIR EXPRESS,Pirinair Express,N
+PRO,PROPAIR,Propair,N
+PRP,PRONTO,PRT Aviation,N
+PRR,PARAMOUNT,Paramount Airlines,N
+PRT,PATRIOT,Atlantic Coast Jet,N
+PRV,PROVINCIAL,Provincial Express,N
+PRX,PAREX,VIP Avia,N
+PRY,PRIORITY AIR,Priority Air Charter,N
+PRZ,RADISAIR,Air Paradise International,N
+PSA,PACIFIC ISLE,Pacific Island Aviation,Y
+PSC,PASCAN,Pascan Aviation,N
+PSE,SIPSE,Aeroservicio Sipse,N
+PSF,LIZARD,Plymouth School of Flying,N
+PSG,SERVIAVIONES,Aviones Para Servirle,N
+PSH,PASSION,Red Aviation,N
+PSI,PONT,Pont International Airline Services,N
+PSL,CORSAN,Aeroservicios Corporativos De San Luis,N
+PSN,POTOSINA,Potosina Del Aire,N
+PSP,PUBLISERVICIOS,Publiservicios Aereos,N
+PSR,POLESTAR,Polestar Aviation,N
+PSS,PROGRESS,TSSKB-Progress,N
+PST,TURISMO REGIONAL,Parsa,N
+PSV,PROSERVICIOS,Servicios Aereos Profesionales,N
+PSW,PSKOVAVIA,Pskovavia,N
+PSX,SMILEY,Pacific Southwest Airlines,N
+PSZ,POP-AIR,Pro Air Service,N
+PTA,PTARMIGAN,Ptarmigan Airways,N
+PTB,PASSAREDO,Passaredo Transportes Aereos,Y
+PTC,PATRIA,Patria Cargas Aereas,N
+PTD,PITY,Aero Servicio Pity,N
+PTH,PROTEUS,Proteus Helicopteres,N
+PTI,PRIVATAIR,Privatair,Y
+PTK,PETROKAM,Petropavlovsk-Kamchatsk Air Enterprise,N
+PTL,PLANTATION,Providence Airline,N
+PTM,POSTMAN,Southeastern Airways,N
+PTN,PANTANAL,Pantanal Linhas Aéreas,N
+PTO,PHOTO,North West Geomatics,N
+PTP,TRANS PACIFIC,Palau Trans Pacific Airline,N
+PTQ,TOWNSEND,Port Townsend Airways,N
+PTR,PATROL,Nova Scotia Department of Lands and Forests,N
+PTS,POINTSCALL,Points of Call Airlines,N
+PTT,TOTOLAPA,Promotora Industria Totolapa,N
+PTV,PUNTAVIA,Puntavia Air Services,N
+PTY,PETTY,Petty Transport,N
+PUA,PLUNA,PLUNA,Y
+PUE,PUELCHE,Aeropuelche,N
+PUR,SPURWING,Spurwing Airlines,N
+PUV,PUBLIVOO,Publivoo,N
+PVA,TRANSPRIVADO,Aerotransportes Privados,N
+PVG,PRIVILEGE,Privilege Style L,N
+PVK,BORIS,Association of Private Pilots of Kazakhstan,N
+PVL,VOLARE,Professione VOlare,N
+PVO,PROVOST,Bearing Supplies Limited,N
+PVU,PEAU,Peau Vava%Gʻ%@u,N
+PVV,CONTAIR,Continental Airways,N
+PWA,PRIESTER,Priester Aviation,N
+PWC,PRATT,Pratt and Whitney Canada,N
+PWF,PRIVATE WINGS,Private Wings Flugcharter,N
+PWL,POWELL AIR,Powell Air,N
+PXA,PECOTOX,Pecotox Air,N
+PXP,PAK EXPRESS,Pacific Air Transport,N
+PXX,PINE STATE,Aroostook Aviation,N
+PYB,BOPY,All America BOPY,Y
+PYC,AEROPYCSA,Aeropycsa,N
+PYN,POYSTON,Haverfordwest Air Charter Services,N
+PYR,PYAIR,Pyramid Air Lines,N
+PYZ,PLAYERS AIR,Players Air,N
+PZA,AEREO PARAZA,Aereo Taxi Paraza,N
+PZR,PHAZER,Sky Trek International Airlines,N
+QAC,QATAR CARGO,Qatar Air Cargo,N
+QAF,AMIRI,Qatar Amiri Flight,N
+QAH,QUICK,Quick Airways Holland,N
+QAJ,DAGOBERT,Quick Air Jet Charter,N
+QAQ,QURINEA AIR,Qurinea Air Service,N
+QAS,QUISQUEYA,Quisqueya Airlines,N
+QAT,AIR QUASAR,Aero Taxi,N
+QCC,QWEST AIR,Qwest Commuter Corporation,N
+QCL,ACLA,Air Class Lineas Aereas,N
+QER,russian doll,SOCHI AIR CHATER,Y
+QFA,QANTAS,Qantas,Y
+QFZ,FARS AIR,Fars Air Qeshm,Y
+QGA,QUADRIGA,Windrose Air,N
+QKC,QUAKER CITY,Aero Taxi Aviation,N
+QLA,QUEBEC LABRADOR,Aviation Quebec Labrador,N
+QNA,QUEEN AIR,Queen Air,N
+QNK,KABO,Kabo Air,N
+QNT,QANAT SHARQ,Qanot Sharq,N
+QNZ,QANTAS JETCONNECT,JetConnect,N
+QRT,QUARTET,4D Air,N
+QSC,ZEBRA,African Safari Airways,N
+QTR,QATARI,Qatar Airways,Y
+QTX,AIR QUANTEX,Quantex Environmental,N
+QUE,QUEBEC,Quebec Government Air Service,N
+QUI,QUIMMCO,Aero Quimmco,N
+QVR,PEGASO,Kvadro Aero,N
+QWL,Q-CHARTER,Qwila Air,N
+QXE,HORIZON AIR,Horizon Air,Y
+RAA,RYNES AVIATION,Rynes Aviation,N
+RAB,Rainbow,Rainbow Air (RAI),Y
+RAC,TUZLA AIR,Icar Air,Y
+RAD,AIR ALADA,Alada,N
+RAE,REGIONAL EUROPE,Régional,Y
+RAF,FARNAS,Farnas Aviation Services,N
+RAG,GERMAN LINK,Regio Air,N
+RAH,REGENT,Regent Air,N
+RAI,DIASA,Aerotur-Air,N
+RAJ,RAJI,Raji Airlines,N
+RAK,SPORT CLUB,Riga Airclub,N
+RAL,ROSWELL,Roswell Airlines,N
+RAM,ROYALAIR MAROC,Royal Air Maroc,Y
+RAN,RENAN,Renan,N
+RAP,RAPTOR,Air Center Helicopters,N
+RAQ,RATH AVIATION,Rath Aviaton,N
+RAS,SHANHIL,Jim Ratliff Air Service,N
+RAT,RIVERRAT,Chief Rat Flight Services,N
+RAU,UGANDA ROYAL,Uganda Royal Airways,N
+RAV,REED AVIATION,Reed Aviation,N
+RAW,RAW,Royal Airways,Y
+RAX,AIR ROYAL,Royal Air Freight,N
+RAY,Rainbow CAN,Rainbow Air Canada,Y
+RAZ,RIJNMOND,Rijnmond Air Services,N
+RBA,BRUNEI,Royal Brunei Airlines,Y
+RBB,RABBIT,Rabbit-Air,N
+RBC,REPUBLICAIR,Republicair,N
+RBD,RED BIRD,Trans World Express,N
+RBE,RUM BENIN,Aur Rum Benin,N
+RBH,CALYPSO,Regal Bahamas International Airways,N
+RBJ,AEROBAJIO,Aeroserivios Del Bajio,N
+RBN,RED BARON,Red Baron Aviation,N
+RBT,ROBIN,Robinton Aero,N
+RBU,AIRBUS FRANCE,Airbus France,N
+RBV,AIR ROBERVAL,Air Roberval,N
+RBW,CAI HONG,Shandong Airlines Rainbow Jet,N
+RBX,ARUBA,Arubaexel,N
+RBY,RUBY,Vision Airlines (V2),Y
+RCA,RICHLAND,Richland Aviation,N
+RCB,BALEARES,Real Aero Club De Baleares,N
+RCC,RACER,Air Charters Eelde,N
+RCD,AEROCLUB,Real Aeroclub De Ternerife,N
+RCE,AEROCER,Aerocer,N
+RCF,AEROFLOT-CARGO,Aeroflot-Cargo,N
+RCG,ROYAL CARGO,Royal Air Cargo,N
+RCH,REACH,Air Mobility Command,N
+RCI,AIR CASSAI,Air Cassai,N
+RCJ,NEWPIN,Raytheon Corporate Jets,N
+RCK,ROCKROSE,Faroejet,N
+RCO,AEROCOAHUILA,Aero Renta De Coahuila,N
+RCP,AEROCORPSA,Aerocorp,N
+RCQ,REGIONAL CARGO,Aerolineas Regionales,N
+RCT,ARCTIC TRANPORT,Ryan Air Service,N
+RCU,AIR COURIER,Atlantic S.L.,N
+RCX,SERVICE CENTER,Air Service Center,N
+RCY,RACE CITY,Package Express,N
+RDD,ADLINES,Adygeya Airlines,N
+RDE,FLIGHT RED,II Lione Alato Arl,N
+RDK,IRISH TRANS,Irish Air Transport,N
+RDL,ROADAIR,Roadair Lines,N
+RDM,AIR ADA,Air Ada,N
+RDN,AERO DINAR,Dinar,N
+RDP,JET-ARROW,Eurojet Romania,N
+RDR,RED STAR,Goodridge (UK) Limited,N
+RDS,RHOADES EXPRESS,Rhoades Aviation,N
+RDV,RED AVIATION,Red Sea Aviation,N
+RDW,ROADWATCH,Valair AG (Helicoptere),N
+RDZ,RODZE AIR,Rodze Air,N
+REA,AER ARANN,Aer Arann,Y
+REB,REBUS,Rebus,N
+REC,TRANS-RECO,Trans Reco,N
+RED,RED CROSS,International Committee of the Red Cross,N
+REF,REEF AIR,Reef Air,N
+REG,REGIONAL SERVICES,Regional Air Services,N
+REI,RAY AVIATION,Ray Aviation,N
+REJ,REGIONAL LINK,SA Airlink Regional,N
+REK,REEM AIR,Reem Air,N
+REL,RELIANCE AIR,Reliance Aviation,N
+REN,AERORENT,Aero-Rent,N
+REO,RIO,Rio Airways,N
+REP,REGIOPAR,Regional Paraguaya,Y
+RER,REGAIR,Servicio Aereo Regional Regair,N
+RES,RESCUE,Australian Maritime Safety Authority,N
+REU,REUNION,Air Austral,Y
+REW,REGIONAL WINGS,Regional Air Express,N
+REX,RAM EXPRESS,Ram Air Freight,N
+REY,AEROREY,Aero-Rey,N
+REZ,CAL AIR,Cal-West Aviation,N
+RFA,RALEIGH SERVICE,Raleigh Flying Service,N
+RFC,AERO AFRICA,Aero Africa,N
+RFD,RAFHILER,Aerotransportes Rafilher,N
+RFF,RUSSIAN AIRFORCE,Russian Federation Air Force,N
+RFI,SHERLOCK,National Air Traffic Services,N
+RFL,INFLY,Interfly,N
+RFR,RAFAIR,Royal Air Force,N
+RFT,ROMANIAN ACADEMY,Scoala Superioara De Aviatie Civila,N
+RFX,REFLEX,J P Hunt Air Carriers,N
+RGA,ROYAL GHANA,Royal Ghanaian Airlines,N
+RGC,REGIOMONTANO,Servicios Aereos Regiomontanos,N
+RGL,MAROC REGIONAL,Regional Air Lines,N
+RGM,RANGEMILE,Rangemile Limited,N
+RGN,CYGNUS AIR,Cygnus Air,N
+RGO,ARGOS,Argo,N
+RGP,GARDEN CITY,River State Government of Nigeria,N
+RGR,REGIONAIR,Region Air,N
+RGS,RENOWN,Renown Aviation,N
+RGT,AIRGOAT,Airbourne School of Flying,N
+RGY,REGENCY,Regency Airlines,N
+RHA,Sherwood,Robin Hood Aviation,N
+RHC,REDAIR,Redhill Aviation,N
+RHD,RED HEAD,Bond Air Services,N
+RHL,ARCHIPELS,Air Archipels,N
+RIA,RICHAIR,Rich International Airways,N
+RIC,RICHARDSON,Richardson's Airway,N
+RID,AKRID,Ridder Avia,N
+RIF,INTERMIN AVIA,Aviation Ministry of the Interior of the Russian Federation,N
+RIM,RIMROCK,Rimrock Airlines,N
+RIS,AERIS,Aeris Gestion,N
+RIT,ASIAN SPIRIT,Asian Spirit,Y
+RIU,RIAU AIR,Riau Airlines,N
+RJA,JORDANIAN,Royal Jordanian,Y
+RJD,ROTANA,Rotana Jet,Y
+RJM,MILLEN,Millen Corporation,N
+RJS,ASERJET,Aeroservicios Jet,N
+RJT,RA JET,RA Jet Aeroservicios,N
+RJZ,JORDAN AIR FORCE,Royal Jordanian Air Force,N
+RKA,AIRAFRIC,Air Afrique,Y
+RKC,DAS CONGO,DAS Airlines,N
+RKH,KHMER AIR,Royal Khmer Airlines,N
+RKM,RAKAIR,RAK Airways,N
+RKT,ROCKET,Rotormotion,N
+RKW,ROCKWELL,Rockwell Collins Avionics,N
+RLA,AIRLINAIR,Airlinair,Y
+RLE,RICO,Rico Linhas A,N
+RLL,AEROLEONE,Air Leone,N
+RLM,ROYAL AMERICAN,Royal American Airways,N
+RLN,AERO LANKA,Aero Lanka,Y
+RLR,RATTLER,Business Airfreight,N
+RLS,S-AIRLINES,S-Air,N
+RLT,RELIANT,Reliant Airlines,N
+RLU,RUSLINE AIR,Rusline,Y
+RLV,REAL,Real Aviation,N
+RLX,RELAX,Go2Sky,Y
+RLZ,ALIZE,Air Alize,N
+RMA,ROCKY MOUNTAIN,Rocky Mountain Airways,N
+RMD,AIR AMDER,Air Amder,N
+RME,ARMENIAN,Armenian Airlines,N
+RMF,ANGKASA,Royal Malaysian Air Force,N
+RMG,RUMUGU AIR,Rumugu Air & Space Nigeria,N
+RMI,POINT AIRLINE,Point Airlines,N
+RMO,ARM-AERO,Arm-Aero,N
+RMP,SERAMSA,Servicios De Rampa Y Mostrador,N
+RMS,TASS AIR,Tas Aviation,N
+RMT,RAM FLIGHT,Ram Aircraft Corporation,N
+RMU,Societe,C.S.P.,N
+RMV,AEROMAVIA,Romavia,N
+RMX,AEROMAX,Air Max,N
+RNA,ROYAL NEPAL,Nepal Airlines,Y
+RNB,ROSBALT,Rosneft-Baltika,N
+RND,RUTLAND,Rutland Aviation,N
+RNE,AIR SALONE,Air Salone,Y
+RNG,ORANGE,Ornage Aircraft Leasing,N
+RNM,AEROMNEM,Aeronem Air Cargo,N
+RNR,RUNNER,Air Cargo Masters,N
+RNS,RONSO,Ronso,N
+RNV,ARMAVIA,Armavia,Y
+RNX,NEXTIME,1Time Airline,Y
+RNY,Rainbow Air,Rainbow Air US,Y
+ROA,RENO AIR,Reno Air,N
+ROD,AERODAN,Aerodan,N
+ROE,ESTE-BOLIVIA,Aeroeste,N
+ROF,ROMAF,Romanian Air Force,N
+ROG,REGO,Fundació Rego,N
+ROH,AEROGEN,Aero Gen,N
+ROI,AVIOR,Avior Airlines,N
+ROJ,ROYALJET,Royal Jet,N
+ROK,RED ROCK,National Airlines,N
+ROL,AEROEL,Aeroel Airways,N
+ROM,BRAVO QUEBEC,Aeromar,N
+RON,AIR NAURU,Nauru Air Corporation,Y
+ROO,AEROITALIA,Aeroitalia,N
+ROR,RORAIMA,Roraima Airways,N
+ROS,CATCHER,Rossair Europe,N
+ROT,TAROM,Tarom,Y
+ROU,ROBINSON CRUSOE,Transportes Aereos I.R. Crusoe,N
+ROV,ROVERAIR,Rover Airways International,N
+ROX,ROBLEX,Roblex Aviation,N
+RPA,BRICKYARD,Republic Airlines,Y
+RPB,AEROREPUBLICA,AeroRep,Y
+RPC,AEROPACSA,Aerolineas Del Pacifico,N
+RPH,PUBLIC EXPRESS,Republic Express Airlines,Y
+RPK,ROYAL PAKISTAN,Royal Airlines,N
+RPO,Rainbow Air,Rainbow Air Polynesia,Y
+RPS,RESPONSE,Global Air Charter,N
+RPX,RAPEX,BAC Express Airlines,N
+RQX,Engiadina,Air Engiadina-BRN,N
+RRA,ROYAL RWANDA,Royal Rwanda Airlines,N
+RRC,AEROROCA,Aero Roca,N
+RRE,AERO TORREON,Aerotransportes Internacionales De Torreon,N
+RRF,KITTY,Royal Air Force,N
+RRJ,russiancloud,AirRussia,Y
+RRL,MERLIN,Rolls-Royce Limited,N
+RRM,AIR ROMANIA,Acvila Air-Romanian Carrier,N
+RRR,ASCOT,Royal Air Force,N
+RRS,BLACKBOX,Boscombe Down DERA (Formation),N
+RRT,SIERRA ALTA,Transportes Aereos Sierra,N
+RRU,HELICIRRUS,Cirrus,N
+RRV,SKYROVER,Mombasa Air Safari,N
+RRY,AIRFERRY,Tbilisi Aviation University,N
+RRZ,ROLLRIGHT,Rollright Aviation,N
+RSA,ESRA,Elisra Airlines,N
+RSB,RUBYSTAR,Rubystar,N
+RSC,TARASCAS,Aerolineas Ejecutivas Tarascas,N
+RSD,STATE AERO,Russia State Transport,Y
+RSE,RED SEA,SNAS Aviation,N
+RSF,ARSAF,Royal Saudi Air Force,N
+RSH,SAHARA,Air Sahara,Y
+RSI,AIR SUNSHINE,Air Sunshine,Y
+RSK,REDSKIN,DSWA,N
+RSL,RIO SUL,Rio Sul Servi,N
+RSM,AIR SOMALIA,Air Somalia,N
+RSN,SWAZI NATIONAL,Royal Swazi National Airways,N
+RSO,AERO ASIA,Aero Asia International,N
+RSP,Red Stripe,Jet Suite,Y
+RSQ,SKYMEDIC,International SOS WIndhoek,N
+RSR,CONGOSERV,Aero-Service,Y
+RSS,ROSS CHARTER,Rossair,N
+RST,RESORT AIR,Resort Air,N
+RSU,AEROSUR,Aerosur,Y
+RSV,RED SKY,Red Sky Ventures,N
+RSY,RUSSIAN SKY,I-Fly,Y
+RTE,LUZAVIA,Aeronorte,Y
+RTH,ARTHELICO,Artis,N
+RTL,Rheintal,Rheintalflug,N
+RTM,AERO TRANSAM,Trans Am Compania,N
+RTN,RAYTHEON,Raytheon Aircraft Company,N
+RTO,ARTOAIR,Arhabaev Tourism Airlines,N
+RTQ,TURQUOISE,Air Turquoise,N
+RTR,ROTATUR,Rotatur,N
+RTS,RELIEF,Relief Transport Services,N
+RTU,AEROTUCAN,Aerotucan,N
+RTV,TIC-TAC,Nortavia,N
+RUC,RUTACA,Rutas Aereas,N
+RUD,ANASTASIA,Air Anastasia,N
+RUE,Rainbow Air,Rainbow Air Euro,Y
+RUM,AIR RUM,Air Rum,N
+RUN,CARGO TURK,ACT Havayollari,N
+RUS,CIRRUS AIR,Cirrus Airlines,Y
+RUZ,ROSTUERTOL,Rusuertol,N
+RVC,RIVER CITY,Richards Aviation,N
+RVE,AIRVENTURE,Airventure,N
+RVI,AERO SERVICIOS,Aero Servicios,N
+RVL,AIR VALLEE,Airvallee,N
+RVM,RIVER,River Ministries Air Charter,N
+RVN,RAVEN U-S,Raven Air,N
+RVP,AEROVIP,Air VIP,N
+RVR,RAVEN,Raven Air,N
+RVT,AIR-VET,Aircompany Veteran,N
+RVV,REEVE,Reeve Aleutian Airways,N
+RWC,ARROWEC,Arrow Ecuador Arrowec,N
+RWD,RWANDAIR,Rwandair Express,Y
+RWE,ROYAL WEST,Royal West Airlines,N
+RWG,RED WING,C&M Airways,N
+RWL,RHEINTRAINER,RWL Luftfahrtgesellschaft,N
+RWY,TYNWALD,Aerogroup 98 Limited,N
+RWZ,AIR RED,Red Wings,Y
+RXA,REX,Regional Express,Y
+RXP,ROY EXPRESS,Royal Aviation Express,N
+RXR,Rexair,REXAIR VIRTUEL,Y
+RXT,AERO-EXTRA,Aeroxtra,N
+RXX,REX AIR,Express Air Charter,N
+RYA,RYAN AIR,Ryan Air Services,Y
+RYB,ROYAL BAHRAIN,Royal Bahrain Airlines,N
+RYL,ROYAL ARUBAN,Royal Aruban Airline,N
+RYN,RYAN INTERNATIONAL,Ryan International Airlines,Y
+RYR,RYANAIR,Ryanair,Y
+RYS,ROYAL SKY,Royal Sky,N
+RYZ,RYAZAN AIR,Ryazan State Air Enterprise,N
+RZA,RAZOR,Jet Fighter Flights,N
+RZL,AERO ZAMBIA,Aero Zambia,N
+RZN,ZANO,Aero Zano,N
+RZO,AIR AZORES,SATA International,Y
+RZR,RECOVERY,Zephyr Express,N
+RZV,ZEDAVIA,Z-Avia,N
+RZZ,RED ZONE,Anoka Air Charter,N
+SAA,SPRINGBOK,South African Airways,Y
+SAB,SKY WORKER,Sky Way Air,N
+SAC,SASCO,SASCO Airlines,N
+SAE,ADLER EXPRESS,SOCHI AIR EXPRESS,Y
+SAF,SINGA,Republic of Singapore Air Force,N
+SAG,MEDICAL AIR,SOS Flygambulans,N
+SAH,SAYAKHAT,Sayakhat Airlines,N
+SAI,SHAHEEN AIR,Shaheen Air International,Y
+SAJ,SAJEN,Golden Eagle Air Services (FAA),N
+SAK,RED ARROWS,Red Arrows Display Squadron,N
+SAL,Spike Air,Spike Airlines,Y
+SAM,SAM,SAM Colombia,N
+SAN,AEREOS,Servicios Aereos Nacionales (SAN),N
+SAO,SAVSER,Sahel Aviation Service,N
+SAP,TOBOL,Avia Jaynar,N
+SAQ,SPRINGBANK,Springbank Aviation,N
+SAS,SCANDINAVIAN,Scandinavian Airlines System,Y
+SAT,SATA,SATA Air Acores,Y
+SAU,UNISERVE,United Aviation Services,N
+SAW,SHAMWING,Sham Wing Airlines,N
+SAX,SABAH AIR,Sabah Air,N
+SAY,SUCKLING,ScotAirways,Y
+SAZ,SWISS AMBULANCE,Swiss Air-Ambulance,N
+SBA,STA-MALI,STA-MALI,N
+SBB,SABER EXPRESS,Steinman Aviation,N
+SBC,SABIAN AIR,Emoyeni Air Charter,N
+SBF,S-BAR,Seven Bar Flying Service,N
+SBH,AEROSAAB,Aerosaab,N
+SBI,SIBERIAN AIRLINES,S7 Airlines,Y
+SBJ,TRANS SAHARA,Trans Sahara Air,N
+SBK,Air Srpska,Air Srpska,N
+SBL,SOBGHANA,Sobel Airlines of Ghana,N
+SBM,SKY BAHAMAS,Sky Bahamas,N
+SBO,STABAIR,Stabo Air,N
+SBQ,SKIBBLE,Smithkline Beacham Clinical Labs,N
+SBR,FREIGHTER,Saber Aviation,N
+SBS,SEABORNE,Seaborne Airlines,Y
+SBT,TAFTAN,Taftan Airlines,N
+SBU,BLACK FIN,Saint Barth Commuter,N
+SBX,SKY BOX,North Star Air Cargo,N
+SBZ,SCIBE AIRLIFT,Scibe Airlift,N
+SCA,SOUTH CENTRAL,South Central Air,N
+SCC,SEA-COASTER,Seacoast Airlines,N
+SCD,ASSOCIATED,Associated Aviation,N
+SCE,SCENIC,Scenic Airlines,Y
+SCF,SOCOFER,Socofer,N
+SCI,SAN CRISTOBAL,Servicios Aereos San Cristobal,N
+SCJ,SCANJET,Business Jet Sweden,N
+SCK,SKYCAM,Sky Cam,N
+SCL,SWIFTAIR,Switfair Cargo,N
+SCM,SCREAMER,American Jet International,N
+SCN,SOUTH AMERICAN,South American Airlines,N
+SCO,SWEDCOPTER,Helikopterservice Euro Air,N
+SCP,SCORPIO,Scorpio,N
+SCR,SICHART,Si-Chang Flying Service,N
+SCS,SOUTHERN CHARTERS,South African Non Scheduled Airways,N
+SCT,SAAB-CRAFT,SAAB-Aircraft,N
+SCU,SCORPIO UNIVERS,Air Scorpio,N
+SCV,SACSA,Servicios Aereos Del Centro,N
+SCW,SCANWING,Malmo Aviation,Y
+SCX,SUN COUNTRY,Sun Country Airlines,Y
+SDA,SAINT ANDREWS,St. Andrews Airways,N
+SDB,SU-CRAFT,Sukhoi Design Bureau Company,N
+SDC,SUNDANCE,Sunrise Airlines,N
+SDD,SKY DANCE,Skymaster Air Taxi,N
+SDF,SUNDORPH,Sundorph Aeronautical Corporation,N
+SDH,ARCOS,Servicio De Helicopteros,N
+SDI,FAREFLIGHT,San Dima Air,Y
+SDJ,SPACEJET,Club 328,N
+SDK,SADELCA,SADELCA - Sociedad Aerea Del Caqueta,N
+SDL,SKYDRIFT,Skydrift,N
+SDM,PULKOVO,Rossiya-Russian Airlines,Y
+SDN,BLUE NILE,Spirit of Africa Airlines,N
+SDO,AERO DOMINGO,Air Santo Domingo,N
+SDP,SUDPACIFICO,Aero Sudpacifico,N
+SDR,SWEDESTAR,City Airline,Y
+SDS,STANDARDS,United Kingdom Civil Aviation Authority,N
+SDU,SUD LINES,Sud Airlines,N
+SDV,SELVA,Servicios Aereos Del Vaupes,N
+SDX,SERVICIO TECNICO,Servicio Tecnico Aero De Mexico,N
+SDY,SANDY ISLE,Island Express,N
+SDZ,SUDANA,Sudan Pezetel for Aviation,N
+SEA,SOUTHEAST AIR,Southeast Air,Y
+SEB,SERVILUCE,Servicios Aereos Luce,N
+SEC,SECUREX,3D Aviation,N
+SED,SEDONA AIR,Sedona Air Center,N
+SEE,SHAHEEN CARGO,Shaheen Air Cargo,N
+SEF,SERVIPACIFICO,Aero Servicios Ejecutivas Del Pacifico,N
+SEG,SEN-EAGLE,Eagle International,N
+SEH,AIR CRETE,Sky Express,Y
+SEI,TRANSPORTE SIERRA,Transportes Aereos Sierra Madre,N
+SEJ,SPICEJET,Spicejet,Y
+SEK,SKALA,Skyjet,N
+SEL,SENTEL,Sentel Corporation,N
+SEM,SEMO,Cape Central Airways,N
+SEN,SEVENAIR,Sevenair,Y
+SEO,SELCON AIR,Selcon Airlines,N
+SEQ,SKY EYES,Sky Eyes,N
+SER,AEROCALIFORNIA,Aero California,N
+SES,SERVISAL,Servicio Aereo Saltillo,N
+SET,SAETA,SAETA,N
+SEU,STARWAY,XL Airways France,Y
+SEV,CARGOPRESS,Serair Transworld Press,N
+SEY,SEYCHELLES,Air Seychelles,Y
+SFA,SEFA,SEFA,N
+SFB,AIR SOFIA,Air Sofia,N
+SFC,SHUSWAP,Shuswap Flight Centre,N
+SFE,SEFOFANE,Sefofane Air Charters,N
+SFF,SWIFTWING,Safewings Aviation Company,N
+SFG,AERO GULF,Sun Freight Logistics,N
+SFJ,STARFLYER,Star Flyer,Y
+SFL,SOUTHFLIGHT,Southflight Aviation,N
+SFM,AIR SAFAR,A-Safar Air Services,N
+SFN,SAFIRAN,Safiran Airlines,N
+SFP,SAFE AIR,Safe Air,N
+SFR,CARGO,Safair,N
+SFS,SOUTHERN FRONTIER,Southern Frontier Air Transport,N
+SFT,SKYFREIGHT,Skyfreight,N
+SFU,SAINTS,Solent Flight,N
+SFX,SWAMP FOX,S.K. Logistics,N
+SFY,SKY FLITE,Gulf Flite Center,N
+SGA,AIR SAIGON,Air Saigon,N
+SGB,SONGBIRD,Sky King,N
+SGC,SOUTHERNRIGHT,Southern Right Air Charter,N
+SGD,AIR BISHKEK,Sky Gate International Aviation,N
+SGF,STAC,STAC Swiss Government Flights,N
+SGH,SERVISAIR,Servisair,N
+SGI,SERAGRI,Servicios Aereos Agricolas,N
+SGK,SKYWARD,Skyward Aviation,N
+SGM,SIGMA,Sky Aircraft Service,N
+SGN,SIAM,Siam GA,N
+SGP,SAGOLAIR,Sagolair Transportes Ejecutivos,N
+SGR,STINGER,Eastwind Airlines,N
+SGS,SASKATCHEWAN,Saskatchewan Government Executive Air Service,N
+SGT,SKYGATE,Skygate,N
+SGU,RAUSHAN,Samgau,N
+SGV,SEGOVIA,Aerosegovia,N
+SGY,SKAGWAY AIR,Skagway Air Service,Y
+SHA,SHARP,Sharp Airlines,Y
+SHB,SHABAIR,Shabair,N
+SHC,SKY HARBOR CHEYENNE,Sky Harbor Air Service,N
+SHE,SHELL,Shell Aircraft,N
+SHF,VORTEX,Royal Air Force,N
+SHG,SHOP AIR,Shoprite Group,N
+SHH,AIRSHARE,Airshare Holdings,N
+SHI,SEOUL AIR,Seoul Air International,N
+SHJ,SHARJAH,Sharjah Ruler's Flight,N
+SHL,SAMSON,Samson Aviation,N
+SHM,SHELTAM,Sheltam Aviation,N
+SHN,SUGAR ALFA,Shaheen Airport Services,N
+SHP,SAF,Service Aerien Francais,N
+SHQ,SHANGHAI CARGO,Shanghai Airlines Cargo,N
+SHR,SHOOTER,Shooter Air Courier,N
+SHS,SHURA AIR,Shura Air Transport Services,N
+SHT,SHUTTLE,British Airways Shuttle,N
+SHU,SATAIR,Sakhalinskie Aviatrassy (SAT),N
+SHV,SHAVANO,Shavano Air,N
+SHW,SHAWNEE,Shawnee Airline,N
+SHX,SLIM AIR,Slim Aviation Services,N
+SHY,ANTALYA BIRD,Sky Airlines,N
+SIA,SINGAPORE,Singapore Airlines,Y
+SIB,SIBAVIA,Sibaviatrans,Y
+SIE,SEREX,Sierra Express,N
+SIH,BLUEJET,Skynet Airlines,Y
+SII,ASEISA,Aero Servicios Ejecutivos Internacionales,N
+SIL,SERVICIOS INTEGRALES,Servicios Aeronauticos Integrales,N
+SIO,SIRIO,Sirio,N
+SIP,AIR SPIRIT,Air Spirit,N
+SIR,SALAIR,Salair,N
+SIV,SLOVENIAN,Slovenian Armed Forces,N
+SIW,SIRIO EXECUTIVE,Sirio Executive,N
+SIY,SIYUSA,Aerosiyusa,N
+SIZ,AEROSILZA,Aero Silza,N
+SJA,SERVICIOJAL,Servicios Aereos Especiales De Jalisco,N
+SJC,SERVIEJECUTIVO,Servicios Ejecutivos Continental,N
+SJE,SUNBIZ,Sunair 2001,N
+SJJ,SPIRIT JET,Spirit Aviation,N
+SJL,SERVICIOS JALISCO,Servicios Especiales Del Pacifico Jalisco,N
+SJM,RussianConnecty,Svyaz Rossiya,Y
+SJN,SAN JUAN,Air San Juan,N
+SJT,SWISS JET,Swiss Jet,N
+SJU,SKYJET,Skyjet Airlines,Y
+SJY,SRIWIJAYA,Sriwijaya Air,Y
+SKA,RIO EXPRESS,Rio Air Express,N
+SKB,SKYBUS,Skybus Airlines,N
+SKC,SKYMASTER AIR,Skymaster Air Lines,N
+SKD,SKY DAWG,Sky Harbor Air Service,N
+SKE,SKYISLE,Sky Tours,N
+SKF,SKYCRAFT,Skycraft,N
+SKG,SKYCRAFT-CANADA,Skycraft Air Transport,N
+SKH,SKYNEWS,British Sky Broadcasting,N
+SKI,SKYKING,Skyking,N
+SKK,SKYLINK,Skylink Aviation,N
+SKL,SKYCHARTER,Skycharter (Malton),N
+SKM,SKYTEM,Fayetteville Flying Service and Scheduled Skyways System,N
+SKN,SKYLINER,Skyline Aviation Services,N
+SKO,SKYWORK,Scottish Airways Flyers,N
+SKP,SKIPPER,Aero-North Aviation Services,N
+SKQ,SKYLAB,Labcorp,N
+SKR,SKYSCAPES,Skyscapes Air Charters,N
+SKS,SKY SERVICE,Sky Service,N
+SKT,SKY YOU,Skystar Airways,N
+SKU,AEROSKY,Sky Airline,Y
+SKV,Sky Regional,Sky Regional,Y
+SKW,SKYWEST,SkyWest,Y
+SKX,SKY EXPRESS,Skyways Express,Y
+SKY,SKYMARK,Skymark Airlines,Y
+SKZ,SKYWAY-INC,Skyway Enterprises,N
+SLA,SELAIR,Sierra National Airlines,N
+SLB,SLOK AIR,Slok Air,N
+SLC,SALSA,Salsa d\\'Haiti,Y
+SLD,SILVERLINE,Silver Air,N
+SLE,SLIPSTREAM,Streamline,N
+SLF,ELISTARFLY,Starfly,N
+SLG,LIFEGUARD,Saskatchewan Government,N
+SLH,SILVERHAWK,Silverhawk Aviation,N
+SLI,COSTERA,Aerolitoral,Y
+SLK,SILKAIR,SilkAir,Y
+SLL,SLOV LINE,Slovak Airlines,N
+SLM,SURINAM,Surinam Airways,Y
+SLN,SLOANE,Sloane Aviation,N
+SLO,SLOW,Edgartown Air,N
+SLP,SALPA,Salpa Aviation,N
+SLS,SERVICIOS SLAINTE,Servicios Aereos Slainte,N
+SLU,AVIO SLUZBA,Avio Sluzba,N
+SLV,AVISTELLA,Stella Aviation,N
+SLW,SALMA AIR,Salama Airlines Nigeria,N
+SLX,SETE,Sete Linhas Aereas,N
+SLY,SKYCO,Sky Line for Air Services,N
+SLZ,LUZA,Super Luza,N
+SMA,SESAME,SMA Airlines,N
+SMC,SAMER,Sabang Merauke Raya Air Charter,N
+SMD,SERVICIOS MARQUESA,Servicios Aereos La Marquesa,N
+SME,SEMICH,Semos,N
+SMF,GORDON,Smalandsflyg,N
+SMH,SMITHAIR,Smithair,N
+SMI,SAMI,Aero Sami,N
+SMJ,AVAVIA,Avient Aviation,Y
+SMK,ERTIS,Semeyavia,N
+SML,SMITH AIR,Smith Air (1976),N
+SMM,SUMMIT-AIR,Summit Airlines,N
+SMQ,SAMAR AIR,Samar Air,N
+SMR,SOMON AIR,Somon Air,N
+SMS,SANTOMENSES,Linhas Aereas Santomenses,N
+SMT,SKYLIMIT,Skyline,N
+SMW,Smartwings,Carpatair Flight Training,Y
+SMX,ALIEXPRESS,Alitalia Express,Y
+SMY,NAJIM,Sama Airlines,Y
+SMZ,SCAMPTON,RAF Scampton,N
+SNA,SENATOR,Senator Aviation Charter,N
+SNB,STERLING,Sterling Airlines,Y
+SNC,NIGHT CARGO,Air Cargo Carriers,Y
+SND,ARSAM,Air Samarkand,N
+SNE,SANSA,Servicios Aereos De Nicaragua (SANSA),N
+SNF,SHANS AIR,Shans Air,N
+SNG,AIR SENEGAL,Air Senegal International,N
+SNH,SENSERVICE,Senair Services,N
+SNI,SAVANAHLINE,Savanah Airlines,N
+SNJ,NEWSKY,Skynet Asia Airways,Y
+SNK,SUN KING,Southeast Airlines (Sun Jet International),N
+SNL,SOONAIR,Soonair Lines,N
+SNM,SERVIZI AEREI,Servizi Aerei,N
+SNO,SNOWBALL,Delta Air Charter,N
+SNP,SUN PACIFIC,Sun Pacific International,N
+SNQ,EXECU-QUEST,Sun Quest Executive Air Charter,N
+SNT,SUNCOAST,Suncoast Aviation,N
+SNV,SUDANESE,Sudanese States Aviation,N
+SNW,SUN WEST,Sun West Airlines,N
+SNX,SUNEX,Sun Air Aviation Services,N
+SNY,AIR SANDY,Air Sandy,N
+SOB,STABO,Stabo Freight,N
+SOD,ALSOL,Aerolineas Sol,N
+SOE,AIR SOLEIL,Air Soleil,N
+SOG,AEROSOGA,Aero Soga,N
+SOH,SOUTHERN OHIO,Southern Ohio Aviation Sales,N
+SOI,SOAVAIR,Southern Aviation,N
+SOL,SOLOMON,Solomon Airlines,Y
+SOM,SOMALAIR,Somali Airlines,N
+SON,SUNSHINE TOURS,Sunshine Air Tours,N
+SOO,SOUTHERN AIR,Southern Air,N
+SOP,SOLINAIR,Solinair,N
+SOR,SONAIR,Sonair Servico Aereo,N
+SOT,SOUTH COURIER,Southeast Correct Craft,N
+SOU,SOUTHERN EXPRESS,Southern Airways,Y
+SOV,SARATOV AIR,Saratov Aviation Division,Y
+SOW,SOWIND,Sowind Air,N
+SOX,SOLIDAIR,Solid Air,N
+SOY,SORIANO,Island Aviation,N
+SOZ,SATCO,Sat Airlines,Y
+SPA,SIERRA PACIFIC,Sierra Pacific Airlines,N
+SPB,SPRING CLASSIC,Springbok Classic Air,N
+SPC,PORT,Skyworld Airlines,N
+SPD,SPEEDLINE,Airspeed Aviation,N
+SPE,SPRAGUE,Sprague Electric Company,N
+SPF,SPACE WORLD,Space World Airline,N
+SPG,SPRING AIR,Springdale Air Service,N
+SPH,SAPPHIRE-CHARTER,Sapphire Executive Air,N
+SPI,SOUTH PACIFIC,South Pacific Island Airways,Y
+SPJ,AIR SKOPJE,Air Service,N
+SPK,SPARKLE,Diamond Aviation,N
+SPL,CORPORATIVOS LAGUNA,Servicios Corporativos Aereos De La Laguna,N
+SPN,AIR SKORPIO,Skorpion Air,N
+SPO,EJECTUIV PACIFICO,Aeroservicios Ejecutivos Del Pacifico,N
+SPP,SAPPHIRE,Sapphire Aviation,N
+SPQ,SERVICOS PALENQUE,Servicios Aereos Palenque,N
+SPR,SPEEDAIR,Provincial Airlines,N
+SPS,SALDUERO,SPASA,N
+SPT,SPEED AVIATION,Speed Aviation,N
+SPU,SPUTTER,Southeast Airmotive,N
+SPV,SERVICIOS PRIVADOS,Servicios Privados De Aviacion,N
+SPW,SPEEDWING,Speedwings,N
+SPY,THAI SPACE,Asian Aerospace Service,N
+SPZ,SPEED SERVICE,Airworld,N
+SQA,SLOVAK AEROCLUB,Slovak National Aeroclub,N
+SQC,SINGCARGO,Singapore Airlines Cargo,Y
+SQF,SLOVAK AIRFORCE,Slovak Air Force,N
+SQH,SASQUATCH,SeaPort Airlines,Y
+SQL,ALQUILER,Servicos De Alquiler,N
+SQR,ALSAQER AVIATION,Alsaqer Aviation,N
+SRA,SAIR,Sair Aviation,N
+SRB,Solar Air,Solar Air,Y
+SRC,SEARCA,Searca,N
+SRF,SAN RAFEAL,Transportes Aereos San Rafael,N
+SRH,SIEMREAP AIR,Siem Reap Airways,Y
+SRI,AIRSAFARI,Air Safaris and Services,N
+SRJ,SYRJET,C Air Jet Airlines,N
+SRK,SKYFOX,Sky Work Airlines,N
+SRL,Starline,Swedline Express,N
+SRN,SIRAIR,Sirair,N
+SRO,SAEREO,Servicios Aereos Ejecutivos Saereo,N
+SRP,SPERBER,Polizeihubschrafterstaffel Rheinland-Pfalz,N
+SRQ,SEAIR,South East Asian Airlines,Y
+SRR,WHITESTAR,Star Air,N
+SRS,PHOTO CHARLIE,Selkirk Remote Sensing,N
+SRT,TRASER,Trans Asian Airlines,N
+SRU,STAR-UP,Star Up,N
+SRV,SERVICORP,Aero Servicio Corporativo,N
+SRW,SARIA,Sarit Airlines,N
+SRX,SIERRA EX,Sierra Expressway Airlines,N
+SRY,Stingray,ViaAir,Y
+SRZ,STRATO,Strato Air Services,N
+SSB,SASIR,Sasair,N
+SSC,SOUTHERN SKIES,Southern Seaplane,N
+SSD,STAR SERVICE,Star Service International,N
+SSE,SUNSET,Servicios Aereos Sunset,N
+SSF,SEVERSTAL,Severstal,N
+SSG,SLOVAK GOVERNMENT,Slovak Government Flying Service,N
+SSH,SNOWSHOE,Heritiage Flight (Valley Air Services),N
+SSI,SUPER JET,Vision Airlines,N
+SSK,SKYSTAR,Skystar International,N
+SSL,SIERRA SULTAN,Air Sultan,N
+SSM,RAPID,Aero 1 Pro-Jet,N
+SSN,SUNSTREAM,Airquarius Air Charter,N
+SSO,DOPE,Special Scope Limited,N
+SSP,STARSPEED,Starspeed,N
+SSQ,SUNSTATE,Sunstate Airlines,N
+SSS,SAESA,SAESA,N
+SST,SUNFLIGHT,Sunwest Airlines,N
+SSU,SASCA,SASCA,N
+SSV,SKYTOUR,Skyservice Airlines,Y
+SSW,STREAMLINE,Streamline Aviation,N
+SSX,Shasta,Lynx Aviation (L3/SSX),N
+SSY,SIERRA SKY,Sky Aviation,N
+SSZ,SPECSAVERS,Specsavers Aviation,N
+STA,STAR,Star Aviation,N
+STB,STATUS-ALPHA,Status-Alpha Airline,N
+STC,STADIUM,Stadium City Limited,N
+STD,AERO AGUASCALINETES,Servicios De Aerotransportacion De Aguascalientes,N
+STE,SEMITRANS,Semitool Europe,N
+STG,Marshall,Sedalia,N
+STI,SONTAIR,Sontair,N
+STJ,STELLAVIA,Sella Aviation,N
+STK,SAT PAK,Aeropac,N
+STL,STAPLEFORD,Stapleford Flight Centre,N
+STN,SAINT ATHAN,RAF St Athan,N
+STO,SLOPS,Streamline Ops,N
+STP,SAOTOME AIRWAYS,STP Airways,Y
+STQ,STERA,Star Air,N
+STR,STARLINE,Red Star,N
+STS,STARLING,Starling Airlines Spain,N
+STT,PARADISE,Air St. Thomas,N
+STU,FUEGUINO,Servicios de Transportes A,Y
+STV,SOUTHERN AVIATION,Southern Aviation,N
+STW,SIERRA WHISKEY,South West Air Corporation,N
+STX,STARSAWAY,Stars Away Aviation,N
+STY,STYRIAN,Styrian Airways,N
+SUA,AIR SILESIA,Silesia Air,N
+SUB,SUB AIR,Suburban Air Freight,N
+SUD,SUDANAIR,Sudan Airways,Y
+SUE,AEROSURESTE,Aerolineas Del Sureste,N
+SUF,SUNFLOWER,Sun Air (Fiji),N
+SUG,SUNU AIR,Sunu Air,N
+SUH,LIGHT AIR,Sun Light,N
+SUI,SWISS AIR FORCE,Swiss Air Force,N
+SUK,SKYCARGO,Superior Aviation Services,N
+SUM,SUMES,State Unitary Air Enterprise,N
+SUO,SERVICIO SANLUIS,Aeroservicios De San Luis,N
+SUP,AEROSUPER,Aerosuper,N
+SUS,SUNSCAN,Sun Air of Scandinavia,N
+SUT,SISTEMAS AERONAUTICOS,Sistemas Aeronauuticos 2000,N
+SUU,SUNSTAR,Star West Aviation,N
+SUV,DANCEAIR,Sundance Air,N
+SUW,ASTAIR,Interavia Airlines,Y
+SUY,SURVEY,Aerial Surveys (1980) Limited,N
+SVA,SAUDIA,Saudi Arabian Airlines,Y
+SVD,GRENADINES,St. Vincent Grenadines Air (1990),N
+SVE,AEROESPECIAL,Aero Servicios Expecializados,N
+SVF,SWEDEFORCE,Swedish Armed Forces,N
+SVG,Grenadines,SVG Air,Y
+SVH,SILVER,Sterling Helicopters,N
+SVI,SETRA,Servicios De Transporte Aereo,N
+SVK,SLOVAKIA,Air Slovakia,N
+SVL,SEVAVIA,Sevastopol-Avia,N
+SVM,SERVIMONTE,Aeroservicios Monterrey,N
+SVN,SAVANAIR,Savanair (Angola),N
+SVO,SERVIORIENTE,Servicios Aeronauticos De Oriente,N
+SVR,SVERDLOVSK AIR,Ural Airlines,Y
+SVS,AEREOS SAAR,Servicios Aereos Saar,N
+SVT,SIERRA SERVICES,Seven Four Eight Air Services,N
+SVW,SILVER ARROWS,Global Jet Luxembourg,N
+SVX,SECURITY AIR,Security Aviation,N
+SVY,SURVEYOR,Cooper Aerial Surveys,N
+SWA,SOUTHWEST,Southwest Airlines,Y
+SWB,SWISSBOOGIE,Swissboogie Parapro,N
+SWC,SAINT CLAIR,South West Air,N
+SWD,SOUTHERN WINDS,Southern Winds Airlines,Y
+SWE,SWEDELINE,Swedeways,N
+SWF,GALAIR,Galair International,N
+SWG,SUNWING,Sunwing Airlines,N
+SWH,SHOCKWAVE,Adler Aviation,N
+SWI,SUNWORLD,Sunworld Airlines,N
+SWJ,STATES,Stateswest Airlines,N
+SWK,SKYWALKER,General Aerospace,N
+SWL,TRANSJET,Trans Jet Airways,N
+SWM,SKY ANGKOR,Sky Angkor Airlines (ZA),Y
+SWN,AIR SWEDEN,West Air Sweden,N
+SWO,SIVA,Surninam International Victory Airline,N
+SWP,STAR WORK,Star Work Sky,N
+SWQ,SWIFTFLIGHT,Swift Air (Interstate Equipment Leasing),N
+SWR,SWISS,Swiss International Air Lines,Y
+SWS,SUNNY WEST,Sunwest Aviation (Lindquist Investment),N
+SWT,SWIFT,Swiftair,N
+SWU,EUROSWISS,Swiss European Air Lines,Y
+SWV,FLYING SWEDE,Swe Fly,Y
+SWW,WAY AERO,Shovkoviy Shlyah,N
+SWX,SWAZI EXPRESS,Swazi Express Airways,N
+SWY,SWISSLINK,Sky Jet,N
+SWZ,Private Charter,Servair,N
+SXA,FERRY,Southern Cross Aviation,N
+SXC,SKY EXEC,Sky Exec Aviation Services,N
+SXE,DOGWOOD EXPRESS,Southeast Express Airlines,N
+SXM,SERVIMEX,Servicios Aereos Sepecializados Mexicanos,N
+SXP,EXPRESS SKY,Sky Express,N
+SXR,SKYSTORM,Sky Express,Y
+SXS,SUNEXPRESS,SunExpress,Y
+SXT,SERTA,Servicios De Taxi Aereo,N
+SXX,SATELLITE EXPRESS,Satellite Aero,N
+SXY,SAFARI EXPRESS,Safari Express Cargo,N
+SYA,LINEAS CARDINAL,Skyways,N
+SYC,SYSTEC,Systec 2000,N
+SYF,SKY FIRST,Sky One Express Airlines,N
+SYG,SYNERGY,Synergy Aviation,N
+SYK,AEROCAB,Satsair,N
+SYL,AIR YAKUTIA,Aircompany Yakutia,Y
+SYN,SYNCRUDE,Syncrude Canada,N
+SYR,SYRIANAIR,Syrian Arab Airlines,Y
+SYS,SHAWBURY,Shawbury Flying Training Unit,N
+SYT,SKYTRACK,Aerosud Aviation,N
+SYV,SPECIAL SYSTEM,Special Aviation Systems,N
+SYX,SKYWAY-EX,Skywalk Airlines,Y
+SYY,SKY COACH,South African Historic Flight,N
+SZA,AESA,Aerolineas De El Salvador,N
+SZL,SWAZILINK,Swaziland Airlink,N
+SZT,AERO ZEE,Servicios Aeronauticos Z,N
+TAA,AERO COSTA,Aeroservicios de La Costa,N
+TAC,TURBOT,Turbot Air Cargo,N
+TAD,TRANS DOMINICAN,Tranporte Aereo Dominicano,N
+TAE,TAME,TAME,Y
+TAG,TAG U-S,TAG Aviation USA,N
+TAH,AIR MOOREA,Air Moorea,Y
+TAJ,TUNISAVIA,Tunisavia,N
+TAK,TATARSTAN,Tatarstan Airlines,Y
+TAL,TALAIR,Talair,N
+TAM,TAM,TAM Brazilian Airlines,Y
+TAN,ZANAIR,Zanair,Y
+TAO,TRANS-AEROMAR,Aeromar,Y
+TAP,AIR PORTUGAL,TAP Portugal,Y
+TAQ,Taunusair,Taunus Air Gmbh,N
+TAR,TUNAIR,Tunisair,Y
+TAS,LOTUS FLOWER,Lotus Air,N
+TAT,TACA-COSTARICA,Grupo TACA,Y
+TAU,TRANSTAURO,Transportes Aereos Tauro,N
+TAV,TAVISA,Compania de Servicios Aereos Tavisa,N
+TAX,TRAVELAIR,Travelair,N
+TAY,QUALITY,TNT Airways,N
+TBA,TRANSBRASIL,Transbrasil,N
+TBD,ORCA,Thunderbird Tours,N
+TBI,TAB INTERNATIONAL,TAB Express International,N
+TBL,AEROTREBOL,Aerotrebol,N
+TBM,TABAN AIR,Taban Air Lines,N
+TBN,TEEBAH,Teebah Airlines,N
+TBO,AERO CABOS,Aero Taxi de Los Cabos,N
+TBR,TUBELAIR,Tubelair,N
+TBS,TRIBASA,Servicios Aereos Tribasa,N
+TBX,TABEX,Tobago Express,N
+TCA,TROPICANA,Tropican Air Services,N
+TCB,TRANSCARIBE,Transporte del Caribe,N
+TCC,TRANSCAL,Trans Continental Airlines,N
+TCD,TCHADLINES,Tchad Airlines,N
+TCE,TRANS-COLORADO,Trans-Colorado Airlines,N
+TCF,MERCURY,Shuttle America,Y
+TCG,THAI CARGO,Thai Air Cargo,Y
+TCH,TRANS GULF,Transcontinental Air,N
+TCI,KERRMONT,Air Turks and Caicos,N
+TCL,TRANS COASTAL,Coastal Air Transport,N
+TCM,TELEDYNE,Teledyne Continental Motors,N
+TCN,TRANSCON,Trans Continental Airlines,N
+TCO,TRANSCOLOMBIA,Aerotranscolombina de Carga,N
+TCP,TRANSCORP,Transcorp Airways,N
+TCR,TICOS,Lanaes Aereas Trans Costa Rica,N
+TCT,TRANS-CONT,Transcontinental Sur,N
+TCU,TRANSGLOBAL,Transglobal Airways Corporation,N
+TCV,CABOVERDE,TACV,Y
+TCW,THOMAS COOK,Thomas Cook Airlines,Y
+TCX,KESTREL,Thomas Cook Airlines,Y
+TCY,TWIN CITY,Twin Cities Air Service,N
+TDA,Toa Domes,TDA Toa Domestic Airlines,N
+TDB,THUNDER BAY,Welch Aviation,N
+TDC,TADAIR,Tadair,N
+TDE,TELLURIDE,Tellavia / Flight One,N
+TDG,TURBO DOG,Air Cargo Express,N
+TDI,TRANSIXTLAN,Transportes Aereos de Ixtlan,N
+TDM,TANDEM,Tandem Aero,N
+TDO,TRADO,TRADO,N
+TDR,TRADEAIR,Trade Air,N
+TDT,TRIDENT,Atlas Helicopters,N
+TDV,TAXI EVORA,Taxi Aero Nacional Del Evora,N
+TDX,TRADEWINDS EXPRESS,Tradewinds Airlines,N
+TDY,AIR TODAY,Air Today,N
+TEA,TRAVELMAX,Executive Turbine Aviation,N
+TEB,TENIR AIR,Tenir Airlines,N
+TED,AEROAZTECA,Aero Servicios Azteca,N
+TEE,TEEBIRD,West Freugh DTEO,N
+TEF,TECFOTO,Tecnicas Fotograficas,N
+TEH,TEMPELHOF,Tempelhof Airways,N
+TEL,TELFORD,Telford Aviation,N
+TEM,TECHMONT,Tech-Mont Helicopter Company,N
+TEN,TENNESSEE,Tennessee Airways,N
+TEP,TRANSEURLINE,Transeuropean Airlines,N
+TER,TERRI-AIRE,Territorial Airlines,N
+TES,TAES,TAES Transportes Aereos de El Salvador,N
+TET,TEPAVIA,Tepavia-Trans Airlines,N
+TEX,CATEX,Catex,N
+TFA,TRANS FLORIDA,Trans-Florida Airlines,N
+TFB,ROYAL TEE-AIR,Tair Airways,N
+TFF,TALON FLIGHT,Talon Air,N
+TFG,TRAFALGAR,MAS Airways,N
+TFH,THAI HELICOPTER,Thai Flying Helicopter Service,N
+TFL,ARKEFLY,Arkefly,Y
+TFN,SPRIT,Norwegian Aviation College,Y
+TFO,TRANSPORTES PACIFICO,Transportes Aereos del Pacifico,N
+TFT,THAI FLYING,Thai Flying Service,N
+TFY,TAYSIDE,Tayside Aviation,N
+TGA,AIR TOGO,Air Togo,N
+TGC,THANET,TG Aviation,N
+TGE,TASA,Trabajos Aereos,N
+TGI,TRANSPORTE REGIONAL,Transportes Aereos Regionales,N
+TGM,TAG ESPANA,TAG Aviation Espana,N
+TGN,TRIGANA,Trigana Air Service,Y
+TGO,TRANSPORT,Transport Canada,N
+TGT,TARGET,SAAB Nyge Aero,N
+TGW,GO CAT,Tiger Airways,Y
+TGX,TRANSGABON,Transair Gabon],N
+TGY,TRANS GUYANA,Trans Guyana Airways,N
+TGZ,TAMAZI,Georgian Airways,Y
+THA,THAI,Thai Airways International,Y
+THB,THAI SABAI,Spark Air,N
+THC,TARHEEL,Tar Heel Aviation,N
+THD,DONUT,611897 Alberta Limited,N
+THE,TOUMAI AIR,Toumai Air Tchad,N
+THF,TOURAINE HELICO,Touraine Helicoptere,N
+THG,THAI GLOBAL,Thai Global Airline,N
+THJ,THAI JET,Thai Jet Intergroup,N
+THK,HUR KUS,Turk Hava Kurumu Hava Taksi Isletmesi,Y
+THM,THAI AIRMARK,Airmark Aviation,N
+THN,ATHENA,International Security Assistance Force,N
+THO,LEMPIRA,TACA De Honduras,N
+THR,TEHRAN AIR,Tehran Airline,N
+THT,TAHITI AIRLINES,Air Tahiti Nui,Y
+THU,AIR THUNDER,Thunder Airlines,N
+THY,TURKAIR,Turkish Airlines,Y
+THZ,LYON HELIJET,Trans Helicoptere Service,N
+TIA,TRANS INTERNATIONAL,Trans International Airlines,N
+TIB,TRIP,TRIP Linhas A,Y
+TIC,TRAVEL INTERNATIONAL,Travel International Air Charters,N
+TIE,TIME AIR,Time Air,N
+TIH,TIRIAC AIR,S C Ion Tiriac,N
+TIK,TICAIR,Tic Air,N
+TIL,TIL,Tajikistan International Airlines,Y
+TIM,TEAM BRASIL,TEAM Transportes Aereos,N
+TIN,TAINO,Taino Tours,N
+TIP,TRANSPAC,C and M Aviation,N
+TIR,ANTAIR,Antair,N
+TIS,TESIS,Tesis,N
+TIW,TIACA,Transcarga Intl Airways,N
+TJA,T.J. Air,T.J. Air,Y
+TJK,TAJIKAIR,Tajikair,N
+TJN,NERON,Tien-Shan,N
+TJS,TYROLJET,Tyrolean Jet Service,N
+TJT,TWINJET,Twin Jet,Y
+TKC,TIKAL,Tikal Jets Airlines,N
+TKE,ISLAND BIRD,Take Air Line,N
+TKR,TANKER,Canadian Interagency Forest Fire Centre,N
+TKX,TROPEXPRESS,Tropical International Airways,N
+TKY,THAI SKY,Thai Sky Airlines,N
+TLA,TRANSLIFT,Translift Airways,Y
+TLB,TRIPLE-A,Atlantique Air Assistance,N
+TLC,CARIB-X,Caribbean Express,N
+TLD,AEREO AUTLAN,Aero Taxi Autlan,N
+TLE,AEROUTIL,Aero Util,N
+TLF,TRANS-LEONE,Transport Africa,N
+TLL,ATLANTIC LEONE,Trans Atlantic Airlines,N
+TLM,9F,Tramm Airlines,N
+TLO,TALON AIR,Eagle Canyon Airlines,N
+TLP,TULIPAIR,Tulip Air,N
+TLR,AIR LIBYA,Air Libya Tibesti,N
+TLS,TEALSY,TLC Air,N
+TLT,TURTLE,Turtle Airways,N
+TLU,AEROTOLUCA,Aero Toluca Internactional,N
+TLV,PAJAROS,Travelair,N
+TLW,Teamline,Teamline Air,N
+TLX,TELESIS,Telesis Transair,N
+TLY,TOPFLY,Top-Fly,N
+TMA,TANGO LIMA,Trans Mediterranean Airlines,Y
+TME,TAXICENTRO,Aero Taxi del Centro de Mexico,N
+TMG,TRILINES,Tri-MG Intra Asia Airlines,N
+TMH,TAXIMARAKAME,Taxis Turisticos Marakame,N
+TMI,TAMIRWAYS,Tamir Airways,N
+TMK,TOMAHAWK,Tomahawk Airways,N
+TML,TAM AIRLINE,TAM,N
+TMM,WILLOW RUN,TMC Airlines,N
+TMP,TEMPE,Arizona Express Airlines,N
+TMQ,TRAM AIR,TRAM,N
+TMR,TIMBER,Timberline Air,N
+TMS,TEMSCO,Temsco Helicopters,N
+TMT,TRANS MIDWEST,Trans Midwest Airlines,N
+TMX,TRAMON,Tramon Air,N
+TMY,MUNDO MAYA,Transportes Aereos del Mundo Maya,N
+TMZ,TRANS AMAZON,Tranporte Amazonair,N
+TNA,TransAsia,TransAsia Airways,Y
+TNB,TRANS-BENIN,Trans Air-Benin,N
+TNC,NATCOM,National Aviation Consultants,N
+TND,TAXIS CESSNA,Aero Taxis Cessna,N
+TNE,TAXINOROESTE,Taxis Aereos del Noroeste,N
+TNF,TRANSFAS,Transafricaine,N
+TNI,TRANSINTER,Transair International Linhas Aereas,N
+TNL,SKY HORSE,Tengeriyn Ulaach Shine,N
+TNM,TIARA,Tiara Air,Y
+TNO,AEROUNION,Aerotransporte de Carga Union,N
+TNP,TRANSPED,Transped Aviation,N
+TNR,TAN AIR,Tanana Air Services,N
+TNT,TRANS NORTH,Trans North Turbo Air,N
+TNU,TRANSNUSA,TransNusa Air,Y
+TNV,TRANSNORTHERN,Transnorthern,N
+TNW,TRANS-NATION,Trans Nation Airways,N
+TNX,TRAINER,Trener Ltd,N
+TNY,TWINCAL,Twin Town Leasing Company,N
+TOB,TOBRUK AIR,Tobruk Air,N
+TOC,TROPICMEX,Aerotropical,N
+TOF,TOPCLIFFE,RAF Topcliffe Flying Training Unit,N
+TOH,TOMISKO CARGO,Air Tomisko,N
+TOJ,TOJ AIRLINE,TOJ Airlines,N
+TOK,BALUS,Airlines PNG,Y
+TOL,TOL AIR,Tol-Air Services,N
+TOM,TOMSON,Thomsonfly,Y
+TON,AEROTANALA,Aero Tanala,N
+TOP,AIR TOP,Top Air,N
+TOR,TORONTAIR,Toronto Airways,N
+TOS,TROPISER,Tropic Air,Y
+TOW,TEE AIR,Tower Air,N
+TOX,SKY KINGDOM,Neosiam Airways,N
+TOY,TOYOTA,Toyota Canada,N
+TPA,TAMPA,TAMPA,Y
+TPB,AERO TROPICAL,Aero Tropical,N
+TPC,AIRCAL,Air Cal,N
+TPD,TOP SPEED,Top Speed,N
+TPF,TAXIPACIFICO,Taxis Aereos del Pacifico,N
+TPG,TRANSPEGASO,Transportes Aereos Pegaso,N
+TPK,TCHAD-HORIZON,Air Horizon,N
+TPL,INTERPILOT,TAR Interpilot,N
+TPM,TRANSPAIS,Transpais Aereo,N
+TPN,AEREA DELNORTE,Transportacion Aerea del Norte,N
+TPO,TAXI-POTOSI,Aero Taxi del Potosi,N
+TPP,TRANS EXPRESS,Transpac Express,N
+TPR,TAXIS PARRAL,Taxis Aereos De Parral,N
+TPS,TAPSA,TAPSA Transportes Aereos Petroleros,N
+TPT,TASSA,Transportes Aereo del Sureste,N
+TPU,TRANS PERU,Trans American Airlines (Trans Am),N
+TPV,THAI PACIFIC,Thai Pacific Airlines Business,N
+TPX,TRANSXALAPA,Transportes Aereos De Xalapa,N
+TPY,TRANS PROVINCIAL,Trans-Provincial Airlines,N
+TPZ,TRANSPAZ,Transportes La Paz,N
+TQF,RAINBOW,United Kingdom Royal VIP Flights,N
+TQM,TACOMA,JM Family Aviation,N
+TQN,TAQUAN,Taquan Air Services,N
+TQR,TRANSQUERETARO,Transportacion Aerea De Queretaro,N
+TQS,AEROTURQUESA,Aeroturquesa,N
+TRA,TRANSAVIA,Transavia Holland,Y
+TRB,KIROVTRANS,Ukraine Transavia,N
+TRC,TRACKER,Trans Air Charter,N
+TRD,TRANS ISLAND,Trans Island Air,N
+TRF,TAXI JET,Taxi Air Fret,N
+TRH,TRANSTAR,Airmark Aviation,N
+TRI,TRILLIUM,Executive Flight Operations Ontario Government,N
+TRJ,HIGH TIDE,Trans Euro Air,N
+TRK,TURKU,Turkuaz Airlines,Y
+TRL,STARSTREAM,Starlite Aviation,N
+TRM,SOTRANS,Transport Aerien de Mauritanie,N
+TRN,AEROTRON,Servicios Aereos Corporativos,N
+TRO,MOLOKAI,Tropic Airlines-Air Molokai,N
+TRP,TROOPER,Maryland State Police,N
+TRQ,HUNTER,Turdus Airways,N
+TRR,TRAMSON,Tramson Limited,N
+TRS,CITRUS,AirTran Airways,Y
+TRT,TRANS ARABIAN,Trans Arabian Air Transport,N
+TRU,TRI AIR,Triangle Airline (Uganda),N
+TRW,TRANS-WEST,Transwestern Airlines of Utah,N
+TRY,TRISTAR AIR,Tristar Airlines,N
+TRZ,TRANS-MERIDIAN,TransMeridian Airlines,N
+TSA,AIRTRAF,Transair France,N
+TSC,TRANSAT,Air Transat,Y
+TSD,TAFI,TAF-Linhas Aereas,N
+TSE,TRANSMILE,Transmile Air Services,N
+TSG,TRANS-CONGO,Trans-Air-Congo,N
+TSH,TRANSCANADA,Regional 1,N
+TSI,TRANSPORTAIR,Transport'air,N
+TSJ,TRAST AERO,Trast Aero,N
+TSK,TOMSK-AVIA,Trast Aero,N
+TSL,THAI AVIATION,Thai Aviation Services,N
+TSN,AIR TRANS,Trans-Air Services,N
+TSO,TRANSOVIET,Transaero Airlines,Y
+TSP,TRANSPO-INTER,Transportes Aereos Inter,N
+TSQ,AIRTRA,airtransse,N
+TSR,TRANS SERVICE,Trans Service Airlift,N
+TSS,TRI-STATE,Tri-State Aero,N
+TST,TRAST,TRAST,N
+TSU,TRANSAUTO,Gulf & Caribbean Cargo / Contract Air Cargo,N
+TSV,TROPIC,Tropair Airservices,N
+TSW,SWISSTRANS,Transwings,N
+TSX,THAI STAR,Thai Star Airlines,N
+TSY,TRIPLE STAR,Tristar Air,N
+TTA,KANIMANBO,TTA - Sociedade de Transporte e Trabalho Aereo,N
+TTB,AERO TURISTICAS,Aerolineas Turisticas del Caribe,N
+TTC,TRANSTECO,Transteco,N
+TTE,TETON,Avcenter,N
+TTF,CARGO UNIT,224th Flight Unit,N
+TTL,TOTAL,Total Linhas Aereas,N
+TTM,TOUT-AIR,Societe Tout Tranport Mauritanien,N
+TTP,MIGHTY WING,Triple O Aviation,N
+TTR,TRANSPORTACIONES,Transportaciones Y Servicios Aereos,N
+TTS,TECNICO,Transporte Aereo Tecnico Ejecutivo,N
+TUA,TURKMENISTAN,Turkmenistan Airlines,Y
+TUB,BEAUTY,TUI Airlines Belgium,N
+TUC,TURICHILE,Turismo Aereo de Chile,N
+TUD,TUNDRA,Flight Alaska,N
+TUK,TUCKERNUCK,Ocean Wings Commuter Service,N
+TUL,URSAL,Tulpar Air,N
+TUM,TUMTEL,Tyumenspecavia,N
+TUN,TUNGARU,Air Tungaru,N
+TUO,TURISTICO,Taxi Aereo Turistico,N
+TUP,TUPOLEVAIR,Aviastar-Tu,N
+TUS,ABSA Cargo,ABSA - Aerolinhas Brasileiras,Y
+TUX,TULPA,Tulpar Air Service,N
+TUY,AEREOTUY,Linea Turistica Aerotuy,N
+TUZ,TUNA,Tuna Aero,N
+TVA,TRANS-AMERICA,Trans America Airlines,N
+TVF,FRENCH SUN,Transavia France,Y
+TVH,TRAVASA,Trabajos Aereos Vascongados,N
+TVI,TIRAMAVIA,Tiramavia,N
+TVJ,THAIVIET JET,Thai Vietjet Air,Y
+TVL,TRAVEL SERVICE,Travel Service,N
+TVO,TRANS-BALLERIO,Transavio,N
+TVR,TAVREY,Tavrey Airlines,N
+TVS,SKYTRAVEL,Travel Service,Y
+TWA,TWA,Trans World Airlines,N
+TWB,TWAY AIR,Tway Airlines,Y
+TWD,TWD,Turkish Wings Domestic,Y
+TWE,TRANSWEDE,Transwede Airways,N
+TWF,CLOUD RUNNER,247 Jet Ltd,N
+TWL,TRADEWINDS CANADA,Tradewinds Aviation,N
+TWN,TWINARROW,Avialeasing Aviation Company,Y
+TWO,COLIBRI,Twente Airlines,N
+TWW,WELWITCHIA,Trans Air Welwitchia,N
+TXA,OKAY AIR,Texair Charter,N
+TXB,TEXTRON,Bell Helicopter Textron,N
+TXC,TRANSEXPORT,Transaviaexport,N
+TXD,TAXI OESTE,Aerotaxis del Noroeste,N
+TXE,TRANSAIR EXPRESS,Transilvania Express,N
+TXF,ALFE,Aerotaxis Alfe,N
+TXI,AEREOTAXIS,Aereotaxis,N
+TXL,TAXI COZATL,Taxi Aereo Cozatl,N
+TXM,TAXIMEX,Taxi Aereo de Mexico,N
+TXN,TEXAS NATIONAL,Texas National Airlines,N
+TXO,TAXIS SINALOA,Taxis Aereos de Sinaloa,N
+TXR,TAXIREY,Taxirey,N
+TXS,TEXAIR,Texas Airlines,N
+TXT,TEXAS CHARTER,Texas Air Charters,N
+TXU,ATESA,ATESA Aerotaxis Ecuatorianos,N
+TXV,TAXIVALLARTA,Puerto Vallarta Taxi Aereo,N
+TXW,TXW,Texas Wings,Y
+TXX,COWBOY,Austin Express,N
+TXZ,TEX STAR,Tex Star Air Freight,N
+TYF,TAYFLITE,Tayflite,N
+TYG,TRYGG,Trygg-Flyg,N
+TYR,TYROLEAN,Tyrolean Airways,Y
+TYW,TYROL AMBULANCE,Tyrol Air Ambulance,N
+TZA,AERO TOMZA,Aero Tomza,N
+TZE,TRANSPORTE SAENZ,Transporte Aereo Ernesto Saenz,N
+TZK,TAJIKSTAN,Tajikstan,N
+TZT,ZAMBEZI,Air Zambezi,N
+TZU,TAMAZULA,Servicios Aereos Tamazula,N
+UAB,UNITED ARABIAN,United Arabian Airlines,N
+UAC,UNITAIR,United Air Charters,Y
+UAE,EMIRATES,Emirates,Y
+UAF,UNIFORCE,United Arab Emirates Air Force,N
+UAG,AFRALINE,Afra Airlines,N
+UAI,UNAIR,Union Africaine des Transports,N
+UAK,AVIATION PLANT,Kiev Aviation Plant,N
+UAL,UNITED,United Airlines,Y
+UAR,AEROSTAR,Aerostar Airlines,N
+UAY,UAY,University of Birmingham Air Squadron (RAF),Y
+UBA,UNIONAIR,Myanma Airways,Y
+UBD,UNITED BANGLADESH,United Airways,Y
+UCA,COMMUTAIR,CommutAir,Y
+UCC,UGANDA CARGO,Uganda Air Cargo,N
+UCH,US CHARTER,US Airports Air Charter,N
+UCK,GALETA,Air Division of the Eastern Kazakhstan Region,N
+UCO,UCOAVIACION,Ucoaviacion,N
+UCR,CHARTER UKRAINE,Aero-Charter Ukraine,N
+UCS,UNITED CARRIERS,United Carriers Systems,N
+UDA,UDARA,Psudiklat Perhubungan Udara/PLP,N
+UDC,DONBASS AERO,DonbassAero,Y
+UDN,DNIEPRO,Dniproavia,Y
+UEA,UNITED EAGLE,United Eagle Airlines,N
+UED,AIR L-A,Air LA,N
+UEJ,JETCORP,Jetcorp,N
+UES,AVIASYSTEM,Ues-Avia Aircompany,N
+UFA,FLIGHT ACADEMY,State Flight Academy of Ukraine,N
+UFS,FEEDER EXPRESS,UFS,N
+UGA,UGANDA,Uganda Airlines,N
+UGC,URGEMER,Urgemer Canarias,N
+UGL,UGLY VAN,Inter-Island Air,N
+UGN,PLUTON,Yuzhnaya Aircompany,N
+UGP,SHARINK,Shar Ink,N
+UGX,CRANE,East African,Y
+UHL,UKRAINE COPTERS,Ukrainian Helicopters,N
+UHS,PILOT AIR,Ulyanovsk Higher Civil Aviation School,N
+UIA,Glory,Uni Air,Y
+UJR,UNIVERSAL JET,Universal Jet Rental de Mexico,N
+UJT,UNI-JET,Universal Jet Aviation,N
+UJX,Atlas Ukraine,AtlasGlobal Ukraine,Y
+UKA,UKAY,Buzzaway Limited,N
+UKI,KHALIQ,UK International Airlines,N
+UKL,UKRAINE ALLIANCE,Ukraine Air Alliance,N
+UKM,UKRAINE MEDITERRANEE,UM Airlines,Y
+UKN,ENTERPRISE UKRAINE,Ukraine Air Enterprise,N
+UKP,POLICE,United Kingdom Home Office,N
+UKR,AIR UKRAINE,Air Ukraine,N
+UKS,CARGOTRANS,Ukrainian Cargo Airways,N
+UKU,PYSHMA,Second Sverdlovsk Air Enterprise,N
+UKW,UKRAINE WEST,Lviv Airlines,N
+ULS,ULSTER,Carroll Air Service,N
+ULT,ULTRAIR,Ultrair,N
+UMA,HUMAYA,Lineas Aereas del Humaya,N
+UMB,AIR UMBRIA,Air Umbria,N
+UMK,YUZMASH,Yuzhmashavia,Y
+UMS,TOPAZ,Unitemp-M,N
+UNC,UNICOPTER,Uni-Fly,N
+UND,ATUNEROS UNIDOS,Atuneros Unidos de California,N
+UNF,UNION FLIGHTS,Union Flights,N
+UNJ,PROJET,Universal Jet,N
+UNR,RIVNE UNIVERSAL,Rivne Universal Avia,N
+UNS,UNSPED,Unsped Paket Servisi,N
+UNT,UNIVERSITARIO,Servicios Aereos Universitarios,N
+UNU,UNIEURO,Unifly Servizi Aerei,N
+UNY,UNIVERSITY,Lund University School of Aviation,N
+UPA,FOYLE,Air Foyle,Y
+UPL,PILOT SCHOOL,Ukrainian Pilot School,N
+UPS,UPS,United Parcel Service,N
+URA,ROSAVIA,Aircompany Rosavia,N
+URG,URGA,Air Urga,N
+URJ,STARAV,Star Air,N
+URN,TURAN,Turan Air,Y
+URP,AIR-ARP,ARP 410 Airlines,N
+URR,AIR AURORA,Aurora Airlines,N
+URV,URAI,Uraiavia,N
+URY,CENTURY AVIA,Century Aviation,N
+USA,U S AIR,US Airways,Y
+USB,TUSHETI,Tusheti,N
+USC,STAR CHECK,US Check Airlines,N
+USF,AFRICA EXPRESS,USAfrica Airways,N
+USH,US-HELI,US Helicopter,Y
+USJ,USJET,US Jet,N
+USK,SKIF-AIR,Skif-Air,N
+USN,SAMAS,Smarkand Aero Servise,N
+UST,AUSTRO AEREO,Austro Aereo,N
+USX,AIR EXPRESS,US Express,N
+UTA,UTAIR,UTair Aviation,Y
+UTG,UTAGE,UTAGE,N
+UTM,AVIATAPS,TAPC Aviatrans Aircompany,N
+UTN,TRANS-ULGII,Trans-Ulgii,N
+UTR,AIRUT,Utair South Africa,N
+UTS,AIRRUH,Ukrainian State Air Traffic Service Enterprise,N
+UTT,ARABIAN TRANSPORT,Transarabian Transportation Services,N
+UTY,UNITY,Alliance Airlines,Y
+UVA,UNIVERSAL,Universal Airways,N
+UVG,GUYANA JET,Universal Airlines,N
+UVM,UVAVEMEX,Uvavemex,N
+UVN,UNITED AVIATION,United Aviation,N
+UVS,UNI-LEONE,Air Universal,N
+UVT,AUVIA,Auvia Air,N
+UWW,moose,LSM International,Y
+UYC,CAM-AIR,Cameroon Airlines,N
+UZA,CONSTANTA,Constanta Airline,N
+UZB,UZBEK,Uzbekistan Airways,Y
+UZS,SOGDIANA,Samarkand Airways,N
+VAA,EUROVAN,Van Air Europe,N
+VAC,VACATIONAIR,Vacationair,N
+VAD,VALLES,Aero Taxi Los Valles,N
+VAE,AIR-EVANS,Air Evans,N
+VAG,SEGA,Vega,N
+VAI,AIR AVALAIR,Avalair,N
+VAL,VOYAGEUR,Voyageur Airways,N
+VAM,AMERAVIA,Ameravia,N
+VAN,CAMEL,Caravan Air,N
+VAP,PHUKET AIR,Phuket Air,N
+VAS,ATRAN,ATRAN Cargo Airlines,Y
+VAT,VISIONAIR,Visionair,N
+VAU,KANGA,V Australia Airlines,N
+VAV,AIR ANGKOR,Angkor Air,N
+VAZ,REMONT AIR,Airlines 400,N
+VBA,VEEBEE,V Bird Airlines Netherlands,N
+VBC,AIR VICTOR,AVB-2004 Ltd,N
+VBD,VEEBIRD-AVIA,V-Berd-Avia,N
+VBG,VYBORG AIR,North-West Air Transport Company - Vyborg,N
+VBI,BLUEY,Virgin Blue,N
+VBW,BURKINA,Air Burkina,Y
+VCA,VICA,VICA - Viacao Charter Aereos,N
+VCH,CONSORCIO HELITEC,Consorcio Helitec,N
+VCI,CI-TOURS,CI-Tours,N
+VCM,CARMEN,Volare Air Charter Company,N
+VCN,AVCON,Execujet Charter,N
+VCR,VOE CRUISER,Cruiser Linhas Aereas,N
+VCT,VISCOUNT AIR,Viscount Air Service,N
+VCV,CONVIASA,Conviasa,Y
+VCX,OCEANCARGO,Ocean Airlines,N
+VDA,VOLGA-DNEPR,Volga-Dnepr Airlines,Y
+VDO,AVANDARO,Servicios Aereos Avandaro,N
+VDR,VARDAR,Air Vardar,N
+VEA,VEGA AIRLINES,Vega Airlines,N
+VEC,VECAR,Venescar Internacional,N
+VEE,VICTOR ECHO,Victor Echo,N
+VEG,AEROVEGA,Aerovega,N
+VEI,GREEN ISLE,Virgin Express Ireland,N
+VEJ,VENEJECUTIV,Aero Ejecutivos,N
+VEN,TRANSAVEN AIRLINE,Transaven,N
+VER,ALMAVER,Almaver,N
+VES,VIEQUES,Vieques Air Link,N
+VEX,VIRGIN EXPRESS,Virgin Express,Y
+VFC,VASCO AIR,Vasco Air,Y
+VFT,ZETA FLIGHTS,VZ Flights,N
+VGA,AIR VEGAS,Air Vegas,N
+VGC,VANGUARDIA COLIMA,Vanguardia en Aviacion en Colima,N
+VGD,VANGUARD AIR,Vanguard Airlines,N
+VGF,VISTA GULF,Aerovista Gulf Express,N
+VGN,VIRGIN NIGERIA,Virgin Nigeria Airways,Y
+VGS,SMART,Stichting Vliegschool 16Hoven,N
+VGV,VOLOGDA AIR,Vologda State Air Enterprise,N
+VHA,AIR V-H,VH-Air Industrie,N
+VHM,EARLY BIRD,VHM Schul-und-Charterflug,N
+VHT,VEGAS HEAT,Corporate Flight International,N
+VIB,VITUS,Vibroair Flugservice,N
+VIC,VIP-EJECUTIVO,VIP Servicios Aereos Ejecutivos,N
+VID,AVIAPRAD,Aviaprad,N
+VIE,VIP EMPRESARIAL,VIP Empresarial,N
+VIF,VIENNA FLIGHT,VIF Luftahrt,N
+VIG,VEGA AVIATION,Vega Aviation,N
+VIH,VICHI,Vichi,N
+VIK,SWEDJET,Viking Airlines,N
+VIN,VINAIR,Vinair - Helicoptereos,N
+VIP,SOVEREIGN,Tag Aviation UK,N
+VIR,VIRGIN,Virgin Atlantic Airways,Y
+VIV,AEROENLACES,Aeroenlaces Nacionales,N
+VIZ,AEROVIZ,Aerovis Airlines,N
+VJA,CRITTER,ValueJet,N
+VJC,VIETJETAIR,VietJet Air,Y
+VJM,VIAJES MEXICANOS,Viajes Ejecutivos Mexicanos,N
+VJT,VISTA,Vistajet,N
+VKG,VIKING,Mytravel Airways,N
+VKH,DELPHI,Viking Hellas,Y
+VKJ,Vickjet,VickJet,Y
+VLA,NALAU,Valan International Cargo Charter,N
+VLE,VOLA,Volare Airlines,Y
+VLF,VOLANTE,DFS UK Limited,N
+VLG,VUELING,Vueling Airlines,Y
+VLI,AEROVOLAR,Avolar Aerolineas,N
+VLK,VLADAIR,Vladivostok Air,Y
+VLM,RUBENS,VLM Airlines,Y
+VLN,VALAN,Valan Limited,N
+VLO,VELOG,Varig Log,Y
+VLR,VILLAVERDE,Aerolineas Villaverde,N
+VLS,VIREL,Aero Virel,N
+VLT,VERTICAL,Vertical-T Air Company,N
+VLU,VALUAIR,Valuair,Y
+VLV,VLADLIFT,Avialift Vladivostok,N
+VLX,AVOLAR,Biz Jet Charter,N
+VMA,VERO MONMOUTH,Vero Monmouth Airlines,N
+VME,AVIAMERICA,Aviacion Comercial de America,N
+VMM,VUELOS MED,Grupo Vuelos Mediterraneo,N
+VMP,VAMPIRE,Execujet Scandinavia,N
+VMR,AERO VILAMOURA,Aero Vilamoura,N
+VNA,EBBA,Empresa Aviacion Interamericana,N
+VNE,VENEZOLANA,Empresa Venezolana,N
+VNG,VANGUARDIA,Aero Servicios Vanguardia,N
+VNT,AVIENT,Avient Air Zambia,N
+VNZ,TBILAVIA,Tbilaviamsheni,N
+VOA,VIAGGIO,Viaggio Air,N
+VOG,VOYAGER AIR,Voyager Airlines,N
+VOI,VOLARIS,Volaris,Y
+VOL,BLUE SPEED,Blue Chip Jet,N
+VOO,Volotea,Volotea,Y
+VOS,ROVOS,Rovos Air,N
+VOZ,VIRGIN,Virgin Australia,Y
+VPA,VIP TAXI,VIP Air,N
+VPB,VETERAN,Veteran Air,N
+VPP,VINTAGE,Vintage Props and Jets,N
+VPV,VIP AVIA,VIP-Avia,N
+VRA,VERITAIR,Vertair,N
+VRB,SILVERBACK,Silverback Cargo Freighters,N
+VRC,VERACRUZ,Taxi de Veracruz,N
+VRD,REDWOOD,Virgin America,Y
+VRE,UKRAINE VOLARE,Volare Airlines,N
+VRI,VILLARICA,Aerotaxi Villa Rica,N
+VRL,VOAR LINHAS,Voar Lda,N
+VRN,VARIG,VRG Linhas Aereas,Y
+VRO,AEROVITRO,Aerovitro,N
+VRS,VAIRSA,Sirvair,N
+VRT,AVERITT,Averitt Air Charter,N
+VSA,STARBIRD,Avstar Aviation,N
+VSB,VICKERS,Vickers Limited,N
+VSC,AVESCA,AVESCA,N
+VSG,VISIG,Visig Operaciones Aereas,N
+VSN,VISION,Vision Airways Corporation,N
+VSO,VASO,Voronezh Aircraft Manufacturing Society,N
+VSP,VASP,VASP,Y
+VSR,AVIOSTART,Aviostart AS,N
+VSS,WATERBIRD,Virign Islands Seaplane Shuttle,N
+VSV,VLASTA,Scat Air,Y
+VTA,AIR TAHITI,Air Tahiti,Y
+VTC,VUELOS TOLLOCAN,Vuelos Especializados Tollocan,N
+VTE,VOLUNTEER,Corporate Flight Management,N
+VTG,ATACARGO,Aviacao Transportes Aereos e Cargas,N
+VTH,VUELOS TEHUACAN,Vuelos Corporativos de Tehuacan,N
+VTK,VOSTOK,Vostok Airlines,N
+VTL,VITALA,Victor Tagle Larrain,N
+VTM,AERONAVES TSM,Aeronaves TSM,N
+VTS,EVERTS,Everts Air Alaska/Everts Air Cargo,N
+VTT,VIATRANSPORT,Avia Trans Air Transport,N
+VTV,VOINTEH,Vointeh,N
+VTX,VERATAXIS,Verataxis,N
+VTY,VICTORY,Air Midwest,N
+VUE,FLIGHTVUE,AD Aviation,Y
+VUL,ELIOS,Elios,N
+VUN,AIRIVOIRE,Air Ivoire,Y
+VUO,AEROVUELOX,Aerovuelox,N
+VUR,VIPEC,Vuelos Internos Privados VIP,N
+VUS,VUELA BUS,Vuela Bus,N
+VVA,IALSI,Aviast Air,N
+VVF,WORLDFOCUS,Dunyaya Bakis Hava Tasimaciligi,N
+VVG,AEROVILLA,Aerovilla,N
+VVM,JACKPOT,Viva Macau,Y
+VXG,AVIREX-GABON,Avirex,N
+VXN,VIXEN,Sunset Aviation,N
+VXP,AVION EXPRESS,Mali Air Express,N
+VXX,EXPRESSAVIA,Aviaexpress Aircompany,N
+VYT,ANGLESEY,RAF Valley Flying Training Unit,N
+VZA,Brian,ViznAir,N
+VZL,VZLYET,Vzlyet,N
+VZR,IAZUR,Aviazur,N
+WAA,WESTAIR WINGS,Westair Aviation,N
+WAB,WABASH,Aero Industries Inc,N
+WAC,WESTAF CARGO,West African Cargo Airlines,N
+WAD,VULCAN,Waddington FTU,N
+WAE,WESTERN EXPRESS,Western Air Express,N
+WAF,FLAMENCO,Flamenco Airways,N
+WAJ,WING ASIA,AirAsia Japan,Y
+WAK,WINGS ALASKA,Wings of Alaska,N
+WAL,WESTERN,Western Airlines,Y
+WAM,TAXI CARGO,Air Taxi & Cargo,N
+WAP,ARROW PANAMA,Arrow Panama,N
+WAR,WARBIRDS,NZ Warbirds Association,N
+WAS,WALSTEN,Walsten Air Services,N
+WAU,WIZZAIR UKRAINE,Wizz Air Ukraine,Y
+WAV,WARBELOW,Warbelow's Air Ventures,N
+WAW,WING SHUTTLE,Wings Airways,N
+WAY,GARONNE,Airways,N
+WBA,WESTBIRD,Finncomm Airlines,Y
+WBR,WEBER,Multi-Aero,N
+WCA,WEST-LEONE,West Coast Airways,N
+WCB,KILO YANKEE,West Africa Airlines,N
+WCC,WEST COAST,Sport Air Travel,N
+WCG,WHISKY INDIA,West Coast Airlines,N
+WCO,COLUMBIA HELI,Columbia Helicopters,N
+WCP,WHITECAP,Primaris Airlines,N
+WCR,WEST CARIBBEAN,West Caribbean Costa Rica,N
+WCY,TITAN AIR,Viking Express,N
+WDA,WIMBI DIRA,Wimbi Dira Airways,N
+WDG,Fisheries and Food,Ministry of Agriculture,N
+WDK,WOODSTOCK,Oxford Air Services,N
+WDL,WDL,WDL Aviation,N
+WDR,WIND RIDER,Air Net Private Charter,N
+WDS,WINDS,Four Winds Aviation,N
+WDY,WINDY CITY,Chicago Express,N
+WEA,WHITE EAGLE,White Eagle Aviation,N
+WEB,WEB-BRASIL,WebJet Linhas A,Y
+WEC,AIRGO,Universal Airlines,N
+WEL,Ukrainian Aviation Company,Veles,N
+WEN,Encore,WestJet Encore,Y
+WER,sovet,AeroWorld,Y
+WES,WEST EX,Western Express Air Lines,N
+WEV,VICTORIA UGANDA,Victoria International Airways,N
+WEW,WESTWIND,West Wind Aviation,N
+WEX,WINGS EXPRESS,Wings Express,N
+WFC,SWIFTCOPTERS,Swift Copters,N
+WFD,AVRO,BAE Systems,N
+WFO,WILBURS,Wilbur's Flight Operations,N
+WGA,WEGA FRANKO,Vega Air Company,N
+WGP,GRAND PRIX,Williams Grand Prix Engineering,N
+WGS,AIRWINGS,Airwings oy,N
+WGT,WORLDGATE,Lion Air Services,N
+WHE,WESTLAND,Westland Helicopters,N
+WHR,WHIRLEYBIRD,Hummingbird Helicopter Service,N
+WHS,WEEKING,Wiking Helikopter Service,N
+WHT,YOUNG SKY,White,N
+WHY,AIR SOREL,Air Sorel,N
+WIA,WINDWARD,Windward Islands Airways International,N
+WIF,WIDEROE,Widerøe,Y
+WIG,WIGGINS AIRWAYS,Wiggins Airways,N
+WIL,WILLIAMETTE,Aero Air,N
+WIN,WINLINK,Winlink,N
+WIS,WISCAIR,Paccair,N
+WIT,STRIKER,Wittering FTU,N
+WIW,VEE-AVIA,V-avia Airline,N
+WIZ,WIZARD,Micromatter Technology Solutions,N
+WJA,WESTJET,WestJet,Y
+WKH,WEST-KHARKOV,Kharkov Aircraft Manufacturing Company,N
+WLA,AIRLIMITED,Airwaves Airlink,N
+WLB,WING LEBANON,Wings of Lebanon Aviation,N
+WLC,WELCOMEAIR,Welcome Air,Y
+WLG,GOUMRAK,Volga Aviaexpress,N
+WLK,SKYWATCH,Skyrover CC,N
+WLR,AIRWALSER,Air Walser,N
+WLS,WILLIAMS AIR,Williams Air,N
+WLT,WINGLET,Aviation Partners,N
+WLV,WOLVERINE,Aviation North,N
+WLX,WEST LUX,West Air Luxembourg,N
+WML,MARLIN,Chantilly Air,N
+WNA,WINAIR,Winair,N
+WNR,WONDAIR,Wondair on Demand Aviation,N
+WOA,WORLD,World Airways,Y
+WOK,WOKAIR,Kovar Air,N
+WOL,WINGJET,Wings Aviation,N
+WON,WINGS ABADI,Wings Air,Y
+WOW,SWALLOW,Air Southwest,Y
+WPA,WESTPAC,Western Pacific Airservice,N
+WPK,WOLFPACK,Air-Lift Associates,N
+WPR,WESTPAC RESCUE,Auckland Regional Rescue Helicopter Trust,N
+WPT,WAPITI,Wapiti Aviation,N
+WRC,WIND ROSE,Wind Rose Aviation,Y
+WRF,WRIGHT FLYER,Wright Air Service,N
+WRR,WRAP AIR,WRA Inc,N
+WRT,WRIGHT-AIR,Wright Air Lines,N
+WSA,WESTATES,Westgates Airlines,N
+WSC,WESTCAR,Westair Cargo Airlines,N
+WSG,WASAYA,Wasaya Airways,N
+WSI,WIND SPIRIT,Wind Spirit Air,N
+WSL,WEST LINE,Westflight Aviation,N
+WSM,WISMAN,Wisman Aviation,N
+WST,WESTERN BAHAMAS,Western Air,N
+WTA,WEST TOGO,Africa West,Y
+WTC,WATCO,Weasua Air Transport Company,N
+WTF,WESTAF AIRTRANS,West African Air Transport,N
+WTJ,WHITEJET,Whitejets,Y
+WTN,TARNISH,BAE Systems,N
+WTP,WESTPOINT,Westpoint Air,N
+WTV,WESTAVIA,Western Aviators,N
+WVA,WABASH VALLEY,Hand D Aviation,N
+WVL,WIZZBUL,Wizz Air Hungary,Y
+WWD,WESTWARD,Westward Airways,N
+WWI,WORLDWIDE,Worldwide Jet Charter,N
+WWM,MANAS WING,World Wing Aviation,N
+WYC,WYCOMBE,Wycombe Air Centre,N
+WYG,WYOMING,Wyoming Airlines,N
+WZP,ZIPPER,Zip,N
+WZZ,WIZZ AIR,Wizz Air,Y
+XAB,AERO XABRE,Xabre Aerolineas,N
+XAK,SUNEXPRESS,Airkenya,N
+XAM,ALLIANCE,AMR Services Corporation,N
+XAP,MID-TOWN,Direct Air trading as Midway Connection,N
+XAR,TRAVEL EXPRESS,Travel Express Aviation Services,N
+XAU,XAIR,XAIR USA,Y
+XAV,AVIAPROM,Aviaprom Enterprises,N
+XAX,XANADU,AirAsia X,Y
+XBM,AIRMAX,CBM America,Y
+XCC,XCALAK,Ecoturistica de Xcalak,N
+XCT,AEROCOSTAXI,Aero Costa Taxi Aereo,N
+XEL,HELI EXCEL,Excel Charter,Y
+XER,XEROX,Xerox Corporation,N
+XFX,AIRCORP,Airways Corporation of New Zealand,N
+XJC,EXCLUSIVE JET,Xclusive Jet Charter Limited,N
+XJT,XRAY,Xjet Limited,N
+XLA,EXPO,Excel Airways,Y
+XLK,SAFARILINK,Safarilink Aviation,N
+XLL,TINGA-TINGA,Air Excel,N
+XLT,INFRAERO,Empressa Brasileira de Infra-Estrutura Aeroportuaria-Infraero,N
+XME,AUS-CARGO,Australian air Express,N
+XMR,AUTHORITY,Irish Aviation Authority,N
+XMS,SANTA,British Airways,N
+XMX,SENEAM,SENEAM,N
+XNA,EXPRESSNET,Express Net Airlines,N
+XNR,TAXI NORTE,Taxi Aero Del Norte,N
+XPE,EXPERT,Amira Air,N
+XPL,EXPRESSLINE,Express Line Aircompany,N
+XPS,XP PARCEL,XP Internation,N
+XPT,XPTO,XPTO,Y
+XRA,INTENSIVE,Intensive Air,N
+XSL,SATSLAB,Embry-Riddle Aeronautical University,N
+XSS,INTER EXPRESS,Aero Express Intercontinental,N
+XTA,TEXTRA,Servicios Aereos Textra,N
+XTO,EXPRESS TOURS,Express Tours,N
+XTR,EXTER,Sector Airlines,N
+XYZ,RAINBIRD,Island Air Express,N
+YAK,YAK AVIA,Yakolev,N
+YBE,YELLOW BIRD,Stewart Aviation Services,N
+YCC,Ciel,Ciel Canadien,Y
+YCP,CaNational,Canadian National Airways,Y
+YFS,YOUNG AIR,Young Flying Service,N
+YOG,YOGAN AIR,Central Aviation,N
+YRG,YUGAIR,Air Yugoslavia,N
+YZR,YANGTZE RIVER,Yangtze River Express,N
+YZZ,Moscow frog,LSM AIRLINES,Y
+ZAI,ZASAIR,Zaire Aero Service,N
+ZAN,ZANTOP,Zantop International Airlines,N
+ZAR,ZAIREAN,Zairean Airlines,N
+ZAS,ZAS AIRLINES,ZAS Airlines of Egypt,N
+ZAW,ZED AIR,Zoom Airways,N
+ZBA,BOSKY,Boskovic Air Charters Limited,N
+ZMA,ZAMBEZI WINGS,Zambezi Airlines,N
+ZNA,ZENITH,Zenith International Airline,Y
+ZTF,Mongol_AIr,Mongolian International Air Lines,Y
+ZTT,BAIKAL,ZABAIKAL AIRLINES,Y
+ZYZ,caribbean Wings,Caribbean Wings,N
+ZZZ,Lakeair,Zabaykalskii Airlines,Y
