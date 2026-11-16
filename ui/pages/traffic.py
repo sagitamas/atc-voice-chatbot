@@ -33,7 +33,6 @@ def layout(**_):
                              value=s.selected, placeholder="Search by callsign, airline or type…",
                              className="dd search-wide"),
                 html.Button("Show on radar", id="tr-show", className="btn secondary"),
-                html.Button("Refresh", id="tr-refresh", className="btn secondary"),
             ]),
             html.Div(HINT, id="tr-msg", className="hint"),
         ]),
@@ -179,12 +178,12 @@ def row_click(clicks):
 
 @callback(Output("tr-search", "options"), Output("tr-details", "children"), Output("tr-table", "children"),
           Output("tr-updated", "children"), Output("tr-count", "children"),
-          Input("tr-tick", "n_intervals"), Input("tr-search", "value"), Input("tr-refresh", "n_clicks"))
-def refresh(_, cs, __):
+          Input("tr-tick", "n_intervals"), Input("tr-search", "value"))
+def refresh(_, cs):
     """Live data: the dropdown options (only when the traffic changed), details and table."""
     global _last_options
     s = get_session()
-    traffic = s.traffic(max_age_s=0 if ctx.triggered_id == "tr-refresh" else 1.0)
+    traffic = s.traffic(max_age_s=1.0)
     if traffic is None:
         return (no_update, placeholder("BlueSky is not reachable - is the simulator running?", "error"),
                 "", "simulator offline", "")

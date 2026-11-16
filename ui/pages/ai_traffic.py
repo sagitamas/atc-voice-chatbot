@@ -187,7 +187,7 @@ def add(_, cs):
     s.log(f"[AI traffic] {cs} is flown by the AI from now on")
     return f"{cs} added – the AI pilot checks in within a few seconds."
 
-s@callback(Output("ai-msg", "children", allow_duplicate=True),
+@callback(Output("ai-msg", "children", allow_duplicate=True),
           Input({"type": "ai-remove", "index": ALL}, "n_clicks"), prevent_initial_call=True)
 def remove(clicks):
     if not ctx.triggered_id or not ctx.triggered or not ctx.triggered[0]["value"]:
