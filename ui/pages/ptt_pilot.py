@@ -8,6 +8,7 @@ from dash.exceptions import PreventUpdate
 from ui.components import STATUS_COLORS, page_header, placeholder, target_view
 from ui.controls import audio_output_control, model_dropdown, register_voice_callbacks
 from ui.state import get_session
+from phraseology import spoken_callsign
 
 dash.register_page(__name__, path="/push-to-talk", name="Push-to-talk pilot",
                    title="Push-to-talk pilot - ATC pilot simulator", order=2)
@@ -55,6 +56,10 @@ def layout(**_):
                 html.Section(className="card response-card", children=[
                     html.H2("Last exchange"),
                     html.Div(id="ptt-last", children=last_view(s.radio_log[0] if s.radio_log else None)),
+                ]),
+                html.Section(className="card", children=[
+                    html.H2("Recently selected aircraft"),
+                    html.Div(id="ppt-recent-selected-aircraft-list", children=recent_selected_aircraft_view(s.recent_selected_aircraft)),
                 ]),
             ]),
         ]),
@@ -115,6 +120,18 @@ def radio_log_view(log: list[dict]):
             ]),
         ]))
     return rows
+
+def recent_selected_aircraft_view(callsigns: list[str]):
+    """The last aircraft displayed with the callsigns and the spoken form"""
+    if not callsigns:
+        return placeholder("Select aircraft on the Traffic page(the last 7 appear here)")
+    traffic = get_session().cached_traffic()
+    live = {aircraft["callsign"] for aircraft in traffic} if traffic is not None else None
+    head = html.Tr([html.Th("Callsign"), html.Th("Radio format")])
+    rows = [html.Tr(className="muted" if live is not None and callsign not in live else "",
+                    children=[html.Td(callsign, className="mono strong"), html.Td(spoken_callsign(callsign))]) for callsign in callsigns]
+    return html.Table(className="traffic-table", children=[html.Thead(head), html.Tbody(rows)])
+    
 
 
 # Callbacks

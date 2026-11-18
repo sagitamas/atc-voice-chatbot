@@ -16,6 +16,7 @@ from main import ATCVoiceChatbot
 MAX_LOG_LINES = 500
 MAX_RADIO_LOG = 100
 TRAFFIC_CACHE_S = 1.0
+MAX_RECENT = 7
 
 
 class Session:
@@ -45,6 +46,7 @@ class Session:
         self._ptt = {"recording_seq": None, "released_seq": 0}
         self._ptt_lock = threading.Lock()
         self._radio_ready = False
+        self.recent_selected_aircraft: list[str] = []
 
     # Radio bus
     @property
@@ -195,7 +197,17 @@ class Session:
         self.selected = callsign
         if not callsign:
             return False
+        self.remember(callsign)
         return self.app.highlight(callsign, pan=pan)
+    
+    def remember(self, callsign: str | None):
+        """Puts the aircraft at the top of the recently selected list"""
+        if not callsign:
+            return
+        if callsign in self.recent_selected_aircraft:
+            self.recent_selected_aircraft.remove(callsign)
+        self.recent_selected_aircraft.insert(0, callsign)
+        del self.recent_selected_aircraft[MAX_RECENT:]
 
 
 _session: Session | None = None
