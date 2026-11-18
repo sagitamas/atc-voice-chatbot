@@ -5,11 +5,12 @@ Updates live every 2 s.
 """
 
 from datetime import datetime
-
+import json
 import dash
+import generate_live_scenario
 from dash import ALL, Input, Output, callback, ctx, dcc, html, no_update
 from dash.exceptions import PreventUpdate
-
+from pathlib import Path
 from phraseology import airline_info, spoken_callsign
 from ui.components import (aircraft_options, distance_bearing, fmt_fl, fmt_ft, page_header,
                            placeholder, tile, vertical)
@@ -24,7 +25,7 @@ HINT = "Selecting an aircraft highlights it in light blue on the radar and centr
 def layout(**_):
     s = get_session()
     return html.Div([
-        page_header("Traffic", "The aircraft in the simulation - search, inspect and show them on the radar."),
+        page_header("Traffic", _intro()),
 
         html.Section(className="card", children=[
             html.H2("Find aircraft"),
@@ -39,18 +40,28 @@ def layout(**_):
 
         html.Section(className="card", children=[
             html.Div(className="card-title-row", children=[
-                html.H2("Aircraft"), html.Span(id="tr-updated", className="hint")]),
+                html.H2("Selected aircraft details"), html.Span(id="tr-updated", className="hint")]),
             html.Div(id="tr-details", children=placeholder("Select an aircraft above or in the table below.")),
         ]),
 
         html.Section(className="card", children=[
             html.Div(className="card-title-row", children=[
-                html.H2("All traffic"), html.Span(id="tr-count", className="hint")]),
+                html.H2("All aircraft in Simulation"), html.Span(id="tr-count", className="hint")]),
             html.Div(id="tr-table", className="table-wrap"),
         ]),
 
         dcc.Interval(id="tr-tick", interval=REFRESH_MS),
     ])
+
+def _intro() -> str:
+    default_intro = "The aircraft in the simulation - search, inspect and show them on the radar."
+    try:
+        info = json.loads(Path(generate_live_scenario.INFO_OUTPUT_PATH).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default_intro
+    return (f"All the details of the aircraft in the simulation. The traffic was laoded live at "
+            f"{info['utc']} UTC ({info['date']}) around Budapest, within {info['radius_nm']} NM. "
+            f"Search, inspect and show aircraft on the radar!")
 
 
 # Details of one aircraft

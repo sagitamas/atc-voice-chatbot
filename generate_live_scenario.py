@@ -5,6 +5,7 @@ The script fetches aircraft data within a specified radius of Budapest, filters 
 
 import requests
 import os
+import json
 from datetime import datetime, timezone
 from pathlib import Path
 from sectors import load_sectors, sector_of
@@ -20,9 +21,22 @@ MIN_GS_KTS = 150
 MAX_AIRCRAFT = 50
 OUTPUT_DIR = str(Path(__file__).resolve().parent / "bluesky" / "scenario")
 OUTPUT_FILE = "budapest_live.scn"
-
-
+INFO_FILE = "budapest_live_info.json"
+INFO_OUTPUT_PATH = str(Path(__file__).resolve().parent / "data" / INFO_FILE)
 API_URL = f"https://api.adsb.lol/v2/point/{LAT}/{LON}/{RADIUS}"
+
+def save_info(number_of_aircraft: int):
+    """Save the metadata about the generated scenario (timestamp, date, radius, aircraft count) to a JSON file."""
+    info = {
+        "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        "utc": datetime.now(timezone.utc).strftime("%H:%M:%S"),
+        "radius_nm": RADIUS,
+        "aircraft_count": number_of_aircraft
+    }
+    
+    with open(INFO_OUTPUT_PATH, "w", encoding="utf-8") as f:
+        json.dump(info, f)
+
 
 
 def fetch_aircraft():
@@ -127,18 +141,17 @@ def sector_lines(sectors):
     lines.append("")
     return lines
 
-
 def generate_scn(aircraft_list, sectors=None):
     """Generates the content of the BlueSky SCN file."""
     sectors = sectors or []
     utc = datetime.now(timezone.utc)
     local = utc.astimezone(ZoneInfo("Europe/Budapest"))
-    now = f"{utc:%Y-%m-%d %H:%M} UTC"
+    now = f"{utc:%Y-%m-%d %H:%M:%S} UTC"
     lines = []
 
     lines.append(f"; ============================================================")
     lines.append(f"; budapest_live.scn")
-    lines.append(f"; Generated from live aircraft data: {now} ({local:%H:%M} Budapest time)")
+    lines.append(f"; Generated from live aircraft data: {now} ({local:%H:%M:%S} Budapest time)")
     lines.append(f"; Source: adsb.lol API, within {RADIUS} nm of Budapest")
     lines.append(f"; {len(aircraft_list)} aircraft")
     lines.append(f"; ============================================================")
@@ -209,7 +222,8 @@ def main():
 
     # 4. Save
     path = save_scn(scn_content)
-    print(f"\n[Done] Load it in BlueSky with: IC budapest_live")
+    save_info(len(aircraft))
+    print(f"\n[Done] Data fetched, filtered, SCN generated and saved. You can now load it in BlueSky.")
     return path
 
 
