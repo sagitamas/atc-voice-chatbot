@@ -14,8 +14,8 @@ from phraseology import airline_info
 from ui.components import page_header, placeholder
 from ui.state import get_session
 
-dash.register_page(__name__, path="/ai-traffic", name="AI traffic",
-                   title="AI traffic - ATC pilot simulator", order=5)
+dash.register_page(__name__, path="/traffic-simulation", name="Traffic simulation",
+                   title="Traffic simulation - ATC pilot simulator", order=5)
 SPEEDS = [1, 2, 4, 8]
 HINT = (f"Pick an aircraft that crosses a border soon (sorted by time to the next sector). The controller "
         f"hands it over about {config.HANDOVER_LEAD_S} s before the border.")
@@ -24,7 +24,7 @@ def layout(**_):
     s = get_session()
     s.radio # join the bus (heartbeat with the AI traffic)
     return html.Div([
-        page_header("AI traffic", "AI pilots and AI controllers talk by themselves: check-in, handover "
+        page_header("Traffic", "Pseudo-pilots and Pseudo-controllers talk by themselves: check-in, handover "
                                   "before the sector border, check-in with the next sector."),
         html.Div(className="grid-2", children=[
             html.Div(className="col", children=[
@@ -54,13 +54,13 @@ def layout(**_):
             html.Div(className="col", children=[
                 html.Section(className="card", children=[
                     html.Div(className="card-title-row", children=[
-                        html.H2("AI traffic"), html.Span(id="ai-updated", className="hint")]),
+                        html.H2("Simulated aircraft"), html.Span(id="ai-updated", className="hint")]),
                     html.Div(id="ai-table", className="table-wrap"),
                 ]),
             ]),
         ]),
         html.Section(className="card", children=[
-            html.H2("Radio – the AI traffic's transmissions (newest first)"),
+            html.H2("Radio - the simulated traffic's transmissions (newest first)"),
             html.Div(id="ai-radio", className="monitor"),
         ]),
         dcc.Interval(id="ai-tick", interval=2000),
@@ -184,8 +184,8 @@ def add(_, cs):
         raise PreventUpdate
     s = get_session()
     s.ai_tracked.add(cs)
-    s.log(f"[AI traffic] {cs} is flown by the AI from now on")
-    return f"{cs} added – the AI pilot checks in within a few seconds."
+    s.log(f"[Traffic] {cs} is flown by automatically")
+    return f"{cs} added - the pseudo-pilot checks in within a few seconds."
 
 @callback(Output("ai-msg", "children", allow_duplicate=True),
           Input({"type": "ai-remove", "index": ALL}, "n_clicks"), prevent_initial_call=True)
@@ -205,4 +205,4 @@ def speed(factor):
 def listen(value):
     s = get_session()
     s.ai_listen = "listen" in (value or [])
-    return "Listening to the AI radio." if s.ai_listen else "Not listening."
+    return "Listening to the simulated radio." if s.ai_listen else "Not listening."
