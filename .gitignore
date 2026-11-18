@@ -11,8 +11,7 @@ logs/
 stt_input/
 tts_output/
 piper_models/
-
-
+data/budapest_live_info.json
 
 documentation/
 others/

@@ -18,8 +18,13 @@ READY = "Ready - hold Space (or the button) and speak; release to transmit."
 def layout(**_):
     s = get_session()
     return html.Div([
-        page_header("Push-to-talk pilot", "Hold Space while you speak, release it to transmit - "
-                                          "the transcript, the pilot's readback and the command follow automatically."),
+        page_header("Push-to-talk to pilot", "You are the controller: you speak to the virtual pseudo-pilot by voice. Hold "
+                                            " space while you speak and release it to transmit.\n"
+                                            "Example instructions: \n\n"
+                                            "• [callsign] climb to flight level [value]\n"
+                                            "• [callsign] turn lef/rigth heading [value]\n"
+                                            "• [callsign] reduce/increase speed [value] knots\n"
+                                            ),
         html.Div(className="grid-2", children=[
             html.Div(className="col", children=[
                 html.Section(className="card ptt-card", children=[

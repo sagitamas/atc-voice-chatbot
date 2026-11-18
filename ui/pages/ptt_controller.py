@@ -17,7 +17,7 @@ from ui.state import get_session
 dash.register_page(__name__, path="/push-to-talk-controller", name="Push-to-talk controller",
                    title="Push-to-talk controller - ATC pilot simulator", order=4)
 
-SOURCE = "Push-to-talk controller"
+SOURCE = "Push-to-talk ATCO"
 READY = "Ready - hold Space (or the button), say your callsign and message, release to transmit."
 AUTO = "auto"
 INTENT_LABELS = {"identified": "identified", "clearance": "clearance", "unable": "unable",
@@ -28,10 +28,15 @@ INTENT_LABELS = {"identified": "identified", "clearance": "clearance", "unable":
 def layout(**_):
     s = get_session()
     return html.Div([
-        page_header("Push-to-talk controller",
-                    "You are the pilot. Hold Space, say your callsign and your message - e.g. “Budapest Control, "
-                    "Wizz Air nine six five five, radio check” - and release: your aircraft is recognised from "
-                    "what you said, and the AI controller answers."),
+        page_header("Push-to-talk to controller",
+                    "You are the pilot: on this page you talk to a virtual AI controller. Hold Space "
+                    "while you speak then release to transmit. Your aircraft is "
+                    "recognised from the callsign you said.\n\n"
+                    "Example calls:\n"
+                    "• [sector control], [callsign], radio check\n"
+                    "• [sector control], [callsign], flight level three six zero\n"
+                    "• [sector control], [callsign], request climb flight level three eight zero\n"
+                    "• [sector control], [callsign], request heading one two zero due weather"),
         html.Div(className="grid-2", children=[
             html.Div(className="col", children=[
                 html.Section(className="card ptt-card", children=[
