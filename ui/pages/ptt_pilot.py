@@ -3,9 +3,9 @@ push to talk pilot page: you are the pilot, the pseudo-controller answers
 """
 from datetime import datetime
 import dash
-from dash import Input, Output, State, callback, dcc, html
+from dash import Input, Output, State, callback, dcc, html, ctx, dcc, html, ALL
 from dash.exceptions import PreventUpdate
-from ui.components import STATUS_COLORS, page_header, placeholder, target_view
+from ui.components import STATUS_COLORS, page_header, placeholder, target_view, autopilot_targets, fmt_fl, vertical
 from ui.controls import audio_output_control, model_dropdown, register_voice_callbacks
 from ui.state import get_session
 from phraseology import spoken_callsign
@@ -72,6 +72,7 @@ def layout(**_):
         ]),
         dcc.Store(id="ptt-down"), # set by app.js when Space / the button is pressed
         dcc.Store(id="ptt-up"), # and released
+        dcc.Interval(id="ptt-tick", interval=1000)
     ])
 
 
@@ -99,6 +100,8 @@ def last_view(e: dict | None):
             html.Span(f"Sent to BlueSky: {_commands(e)}"),
             html.Span(e["timing"]),
         ]),
+        html.Div(id="ptt-selected-aircraft-live", children=selected_aircraft_live_view(e)),
+        html.Div(e["timing"], className="ex-meta")
     ])
 
 
@@ -121,15 +124,39 @@ def radio_log_view(log: list[dict]):
         ]))
     return rows
 
+def selected_aircraft_live_view(e: dict | None):
+    """The addressed aircraft's live state, values still moving to their target are highlighted."""
+    if not e or not e.get("callsign"):
+        return None
+    aircraft = get_session().aircraft(e["callsign"])
+    if aircraft is None:
+        return html.Div(f"{e['callsign']} is no longer in the simulation.", className="live muted")
+    t = autopilot_targets(aircraft)
+
+    def item(value, moving, target):
+        return html.Span(className="live-item moving" if moving else "live-item", children=[
+            value, html.Span(f" → {target}", className="live-target") if moving else ""])
+
+    return html.Div(className="live", children=[
+        html.Span("NOW", className="who live-who"),
+        item(fmt_fl(aircraft["alt_ft"]), t["alt_moving"], t["alt"]),
+        item(f"HDG {aircraft['hdg']:03d}°", t["hdg_moving"], t["hdg"]),
+        item(f"{aircraft['spd_kts']} kt", t["spd_moving"], t["spd"]),
+        html.Span(vertical(aircraft.get("vs_fpm"))[0], className="live-item"),
+    ])
+
 def recent_selected_aircraft_view(callsigns: list[str]):
     """The last aircraft displayed with the callsigns and the spoken form"""
     if not callsigns:
         return placeholder("Select aircraft on the Traffic page(the last 7 appear here)")
-    traffic = get_session().cached_traffic()
+    session = get_session()
+    traffic = session.cached_traffic()
     live = {aircraft["callsign"] for aircraft in traffic} if traffic is not None else None
     head = html.Tr([html.Th("Callsign"), html.Th("Radio format")])
-    rows = [html.Tr(className="muted" if live is not None and callsign not in live else "",
-                    children=[html.Td(callsign, className="mono strong"), html.Td(spoken_callsign(callsign))]) for callsign in callsigns]
+    rows = []
+    for callsign in callsigns:
+        cls = " ".join(c for c in ["selected" if callsign == session.selected else "", "muted" if live is not None and callsign not in live else ""] if c)
+        rows.append(html.Tr(id={"type": "ptt-recent-selected-aircraft-row", "index": callsign}, n_clicks=0, className=cls, children=[html.Td(callsign, className="mono strong"), html.Td(spoken_callsign(callsign))]))
     return html.Table(className="traffic-table", children=[html.Thead(head), html.Tbody(rows)])
     
 
@@ -171,6 +198,8 @@ def ptt_up(data, model_key, opts):
     t = _transcribe(s, wav, dur, model_key, entry)
     if t is not None:
         _ask_pilot(s, t, entry, opts)
+    if entry["callsign"]:
+        s.selected = entry["callsign"]
     s.add_exchange(entry)
     status = READY if t is not None else f"Not transmitted: {entry['error']}"
     return status, last_view(entry), radio_log_view(s.radio_log)
@@ -216,3 +245,22 @@ def _ask_pilot(s, t, entry: dict, opts):
 def clear_log(_):
     get_session().radio_log.clear()
     return radio_log_view([]), last_view(None)
+
+@callback(Output("ptt-selected-aircraft-live", "children"), Input("ptt-tick", "n_intervals"))
+def live(_):
+    s = get_session()
+    return selected_aircraft_live_view(s.radio_log[0] if s.radio_log else None)
+
+@callback(Output("ppt-recent-selected-aircraft-list", "children"),
+          Input({"type": "ptt-recent-selected-aircraft-row", "index": ALL}, "n_clicks"),
+          prevent_initial_call=True)
+def recent_row_click(clicks):
+    """Click on a recent aircraft: highlight it on the radar and centre the view on it."""
+    if not ctx.triggered_id or not ctx.triggered or not ctx.triggered[0]["value"]:
+        raise PreventUpdate # the list was re-rendered, nothing was clicked
+    s = get_session()
+    callsign = ctx.triggered_id["index"]
+    s.selected = callsign # stays in sync with the Traffic page
+    s.app.highlight(callsign, pan=True)
+    s.log(f"Selected {callsign} from the recent list - highlighted on the radar")
+    return recent_selected_aircraft_view(s.recent_selected_aircraft)

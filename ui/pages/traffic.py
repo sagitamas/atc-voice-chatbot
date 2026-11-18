@@ -13,7 +13,7 @@ from dash.exceptions import PreventUpdate
 from pathlib import Path
 from phraseology import airline_info, spoken_callsign
 from ui.components import (aircraft_options, distance_bearing, fmt_fl, fmt_ft, page_header,
-                           placeholder, tile, vertical)
+                           placeholder, tile, vertical, autopilot_targets)
 from ui.state import get_session
 
 dash.register_page(__name__, path="/", name="Traffic", title="Traffic - ATC pilot simulator", order=0)
@@ -64,27 +64,7 @@ def _intro() -> str:
             f"Search, inspect and show aircraft on the radar!")
 
 
-# Details of one aircraft
-def _angle_diff(a, b) -> float:
-    return abs((a - b + 180) % 360 - 180)
 
-
-def _targets(a: dict) -> dict:
-    """Autopilot targets and whether the aircraft is still moving towards them."""
-    sel_alt, sel_hdg = a.get("sel_alt_ft"), a.get("sel_hdg")
-    if "sel_spd_kts" in a:
-        spd, spd_moving = f"{a['sel_spd_kts']} kt", abs(a["sel_spd_kts"] - a["spd_kts"]) > 3
-    elif "sel_mach" in a:
-        spd, spd_moving = f"M{a['sel_mach']:.2f}", abs(a["sel_mach"] - a.get("mach", 0)) > 0.005
-    else:
-        spd, spd_moving = "-", False
-    return {
-        "alt": fmt_fl(sel_alt) if sel_alt is not None else "-",
-        "alt_moving": sel_alt is not None and abs(sel_alt - a["alt_ft"]) > 100,
-        "hdg": f"{sel_hdg:03d}°" if sel_hdg is not None else "-",
-        "hdg_moving": sel_hdg is not None and _angle_diff(sel_hdg, a["hdg"]) > 2,
-        "spd": spd, "spd_moving": spd_moving,
-    }
 
 
 def details(a: dict, highlighted: bool):
@@ -92,7 +72,7 @@ def details(a: dict, highlighted: bool):
     info = airline_info(cs)
     vs_txt, vs_word = vertical(a.get("vs_fpm"))
     dist, brg = distance_bearing(a["lat"], a["lon"])
-    t = _targets(a)
+    t = autopilot_targets(a)
 
     airline = (f"{info['name']} ({info['icao']}) - radio name “{info['telephony']}”" if info["known"]
                else f"{info['icao'] or cs}: airline not in the database - the radio callsign is spelled out")
@@ -100,7 +80,7 @@ def details(a: dict, highlighted: bool):
     if a.get("in_conflict"):
         badges.append(html.Span("⚠ in conflict", className="badge warn"))
     if highlighted:
-        badges.append(html.Span("◆ highlighted on radar", className="badge info"))
+        badges.append(html.Span("highlighted on radar", className="badge info"))
 
     speeds = (f"TAS {a['tas_kts']} kt · GS {a['gs_kts']} kt · M{a['mach']:.2f}")
     moving = lambda flag: "moving" if flag else ""   # noqa: E731 - tile style while not reached yet
@@ -132,13 +112,12 @@ def details(a: dict, highlighted: bool):
         ]),
     ])
 
-
 def table(traffic: list[dict], selected: str | None):
     head = html.Tr([html.Th(h) for h in
                     ["Callsign", "Radio callsign", "Type", "Level", "Vertical", "HDG", "CAS", "Target", "From LHBP"]])
     rows = []
     for a in sorted(traffic, key=lambda a: a["callsign"]):
-        t = _targets(a) if "sel_alt_ft" in a else {}
+        t = autopilot_targets(a) if "sel_alt_ft" in a else {}
         target = " ".join(x for x in [
             f"→{t['alt']}" if t.get("alt_moving") else "",
             f"→{t['hdg']}" if t.get("hdg_moving") else "",

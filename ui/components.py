@@ -79,8 +79,30 @@ def target_view(r: dict):
     if not cs:
         return "Addressed: ✘ " + str(r.get("error") or "not recognised"), "target error", "", None
     method = "recognised" if r.get("callsign_source") == "resolver" else "given"
-    head = f"Addressed: {cs} – {method}   ◆ highlighted on radar"
+    head = f"Addressed: {cs} - {method} highlighted on radar"
     children = [html.Div(head)]
     if r.get("state"):
         children.append(html.Div(fmt_state(r["state"]), className="sub"))
     return children, "target ok", head, method
+
+# Details of one aircraft
+def angle_diff(a, b) -> float:
+    return abs((a - b + 180) % 360 - 180)
+
+
+def autopilot_targets(a: dict) -> dict:
+    """Autopilot targets and whether the aircraft is still moving towards them."""
+    sel_alt, sel_hdg = a.get("sel_alt_ft"), a.get("sel_hdg")
+    if "sel_spd_kts" in a:
+        spd, spd_moving = f"{a['sel_spd_kts']} kt", abs(a["sel_spd_kts"] - a["spd_kts"]) > 3
+    elif "sel_mach" in a:
+        spd, spd_moving = f"M{a['sel_mach']:.2f}", abs(a["sel_mach"] - a.get("mach", 0)) > 0.005
+    else:
+        spd, spd_moving = "-", False
+    return {
+        "alt": fmt_fl(sel_alt) if sel_alt is not None else "-",
+        "alt_moving": sel_alt is not None and abs(sel_alt - a["alt_ft"]) > 100,
+        "hdg": f"{sel_hdg:03d}°" if sel_hdg is not None else "-",
+        "hdg_moving": sel_hdg is not None and angle_diff(sel_hdg, a["hdg"]) > 2,
+        "spd": spd, "spd_moving": spd_moving,
+    }

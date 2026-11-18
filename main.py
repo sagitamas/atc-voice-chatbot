@@ -155,7 +155,7 @@ class ATCVoiceChatbot:
         result.update(self._ask_pilot_engine(instruction, execute))
 
         if result.get("callsign"):
-            self.highlight(result["callsign"])
+            self.highlight(result["callsign"], pan=True)
         tts_text = (result.get("output") or {}).get("tts_text")
         if speak and tts_text:
             self.tts.speak(tts_text)

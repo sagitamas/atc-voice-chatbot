@@ -334,3 +334,8 @@ a { color: var(--primary); }
 ::-webkit-scrollbar { width: 10px; height: 10px; }
 ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 6px; }
 ::-webkit-scrollbar-track { background: transparent; }
+
+.live { display: flex; flex-wrap: wrap; align-items: baseline; gap: 14px; margin-top: 10px; padding-top: 8px;
+        border-top: 1px dashed var(--border); font-family: Consolas, monospace; font-size: 14px; }
+.live-item.moving { color: var(--primary); font-weight: 600; }
+.live-target { font-size: 12.5px; }
