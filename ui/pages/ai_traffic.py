@@ -1,5 +1,5 @@
 """
-AI ↔ AI radio: select aircraft, and the AI pilots and the AI controllers talk to each other by themselves.
+Pseudo pilot and pseudo controller communication: they talk to each other automatically.
 """
 
 from datetime import datetime

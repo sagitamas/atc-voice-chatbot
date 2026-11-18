@@ -1,5 +1,5 @@
 """
-push to talk controller: you are the pilot, the AI controller answers
+push to talk controller: you are the pilot, the pseudo-controller answers
 """
 
 from datetime import datetime
@@ -28,8 +28,8 @@ INTENT_LABELS = {"identified": "identified", "clearance": "clearance", "unable":
 def layout(**_):
     s = get_session()
     return html.Div([
-        page_header("Push-to-talk to controller",
-                    "You are the pilot: on this page you talk to a virtual AI controller. Hold Space "
+        page_header("Push-to-talk to ATCO",
+                    "You are the pilot: on this page you talk to a virtual pseudo-controller. Hold Space "
                     "while you speak then release to transmit. Your aircraft is "
                     "recognised from the callsign you said.\n\n"
                     "Example calls:\n"
@@ -107,7 +107,7 @@ def frequency_for(state: dict | None, choice: str) -> tuple[str | None, dict | N
         return None, None, "you are outside every sector - choose a frequency"
     if sec.get("role", "own") != "own":
         return sec["frequency"], sec, (f"you are in {S.describe(sec)} - a neighbour sector, "
-                                       f"no AI controller there (choose a Budapest frequency)")
+                                       f"no pseudo-controller there (choose a Budapest frequency)")
     return sec["frequency"], sec, f"you are in sector {S.describe(sec)}"
 
 
@@ -230,7 +230,7 @@ def _ask_controller(s, t, callsign: str | None, choice: str, opts) -> dict:
         s.add_exchange(entry, s.pttc_log)
         return entry
     if callsign:
-        s.flying = callsign # announced on the bus: the AI pilots leave it alone
+        s.flying = callsign # announced on the bus: the pseudo-pilots leave it alone
 
     s.log(f"[{SOURCE}] {callsign or 'unknown station'} on {freq}: {t.text}")
     with s.lock:

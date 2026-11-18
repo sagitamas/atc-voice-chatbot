@@ -1,5 +1,5 @@
 """
-push to talk pilot page: you are the pilot, the AI controller answers
+push to talk pilot page: you are the pilot, the pseudo-controller answers
 """
 from datetime import datetime
 import dash
