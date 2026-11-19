@@ -3,18 +3,18 @@ push to talk pilot page: you are the pilot, the pseudo-controller answers
 """
 from datetime import datetime
 import dash
-from dash import Input, Output, State, callback, dcc, html, ctx, dcc, html, ALL
+from dash import Input, Output, State, callback, dcc, html, ctx, html, ALL
 from dash.exceptions import PreventUpdate
 from ui.components import STATUS_COLORS, page_header, placeholder, target_view, autopilot_targets, fmt_fl, vertical
 from ui.controls import audio_output_control, model_dropdown, register_voice_callbacks
 from ui.state import get_session
 from phraseology import spoken_callsign
+from voices import voice_for
 
 dash.register_page(__name__, path="/push-to-talk", name="Push-to-talk pilot",
                    title="Push-to-talk pilot - ATC pilot simulator", order=2)
 
 READY = "Ready - hold Space (or the button) and speak; release to transmit."
-
 
 def layout(**_):
     s = get_session()
@@ -221,7 +221,7 @@ def _transcribe(s, wav: bytes, dur: float, model_key: str, entry: dict):
 def _ask_pilot(s, t, entry: dict, opts):
     """Step 2: addressee -> LLM pilot -> command; the readback is played in the background."""
     with s.lock:
-        r = s.app.handle(t.text, speak=False, execute="exec" in opts, transcript=t)
+        r = s.app.handle(t.text, execute="exec" in opts, transcript=t)
     entry["target"], entry["target_cls"], _, method = target_view(r)
     entry["callsign"], entry["executed"] = r.get("callsign"), r["executed"]
     if r.get("callsign"):
@@ -237,7 +237,7 @@ def _ask_pilot(s, t, entry: dict, opts):
           + (f"  BlueSky: {'; '.join(r['executed'])}" if r["executed"] else ""))
     tts_text = (r.get("output") or {}).get("tts_text")
     if "tts" in opts and tts_text:
-        s.speak_in_background(tts_text)
+        s.speak_in_background(tts_text, voice_for("pilot", r.get("callsign")))
 
 
 @callback(Output("ptt-log", "children", allow_duplicate=True), Output("ptt-last", "children", allow_duplicate=True),

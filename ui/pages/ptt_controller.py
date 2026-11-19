@@ -13,6 +13,7 @@ from callsign_resolver import resolve_callsign
 from ui.components import page_header, placeholder
 from ui.controls import audio_output_control, model_dropdown, register_voice_callbacks
 from ui.state import get_session
+from voices import voice_for
 
 dash.register_page(__name__, path="/push-to-talk-controller", name="Push-to-talk controller",
                    title="Push-to-talk controller - ATC pilot simulator", order=4)
@@ -245,7 +246,7 @@ def _ask_controller(s, t, callsign: str | None, choice: str, opts) -> dict:
     if not entry["reply"] and not entry["error"]:
         entry["note"] = "(the controller says nothing - e.g. your readback was correct)"
     if "tts" in opts and r.get("tts_text"):
-        s.speak_in_background(r["tts_text"])
+        s.speak_in_background(r["tts_text"], voice_for("controller", freq=freq))
     s.log(f"[{SOURCE}] ATC: {entry['reply'] or entry['note'] or entry['error']}"
           + (f"  autopilot: {'; '.join(entry['executed'])}" if entry["executed"] else ""))
     s.add_exchange(entry, s.pttc_log)

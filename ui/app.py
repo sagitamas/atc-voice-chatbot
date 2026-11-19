@@ -90,7 +90,7 @@ def create_app() -> Dash:
                suppress_callback_exceptions=True) # page components exist only on their page
     app.layout = build_layout()
     # Load the TTS voice at startup (takes a few seconds, but the first readback is then fast)
-    s.app.tts.preload()
+    threading.Thread(target=s.app.tts.preload, daemon=True, name="tts-preload").start()
     return app
 
 

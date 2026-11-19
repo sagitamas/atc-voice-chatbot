@@ -34,10 +34,7 @@ class ATCVoiceChatbot:
             tcp_port=config.BS_PORT,
         )
         self.tts = TTSEngine(
-            model_dir=config.PIPER_MODEL_DIR,
-            model_name=config.PIPER_MODEL_NAME,
             enabled=config.TTS_ENABLED if tts_enabled is None else tts_enabled,
-            output_dir=config.TTS_OUTPUT_DIR,
             output_device=find_output_device(config.AUDIO_OUTPUT_DEVICE),
         )
         self._radio = None
@@ -133,8 +130,7 @@ class ATCVoiceChatbot:
         return (reply.get("data") or {}).get("result") or {"callsign": None, "error": "Empty answer from the pilot engine"}
 
     # One instruction
-    def handle(self, instruction: str, speak: bool = True, execute: bool = True,
-               transcript: Transcript | None = None) -> dict:
+    def handle(self, instruction: str, execute: bool = True, transcript: Transcript | None = None) -> dict:
         """
         Process one ATC instruction end to end: the pilot engine answers over the radio bus;
         here the aircraft is highlighted, the readback spoken and everything logged.
@@ -156,9 +152,6 @@ class ATCVoiceChatbot:
 
         if result.get("callsign"):
             self.highlight(result["callsign"], pan=True)
-        tts_text = (result.get("output") or {}).get("tts_text")
-        if speak and tts_text:
-            self.tts.speak(tts_text)
         self._log(result)
         return result
 

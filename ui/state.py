@@ -12,6 +12,7 @@ from datetime import datetime
 import config
 from bluesky_connector import BlueSkyConnector
 from main import ATCVoiceChatbot
+from voices import voice_for
 
 MAX_LOG_LINES = 500
 MAX_RADIO_LOG = 100
@@ -70,18 +71,19 @@ class Session:
     def _on_radio(self, msg: dict):
         """(listener thread) AI traffic transmissions are queued to be read aloud if 'Listen' is on."""
         if self.ai_listen and msg["type"] == "transmission" and msg.get("text") and self.involves_ai(msg):
-            self._speech_q.put(msg["text"])
+            voice = voice_for(msg["from"]["role"], msg["from"]["station"], msg.get("freq"))
+            self._speech_q.put((msg["text"], voice))
 
     def _speech_worker(self):
-        """Reads the queued AI radio transmissions aloud, one after the other."""
+        """Reads the queued AI radio transmissions aloud, one after the other, each in its speaker's voice."""
         from phraseology import to_speech
         while True:
-            text = self._speech_q.get()
+            text, voice = self._speech_q.get()
             if not self.ai_listen:
                 continue
             self.speaking = True
             try:
-                self.app.tts.speak(to_speech(text))
+                self.app.tts.speak(to_speech(text), voice)
             finally:
                 self.speaking = self._speech_q.qsize() > 0
 
@@ -162,11 +164,11 @@ class Session:
         log.insert(0, entry)
         del log[MAX_RADIO_LOG:]
 
-    def speak_in_background(self, text: str):
-        """Plays the pilot's readback without blocking the caller; .speaking is True meanwhile."""
+    def speak_in_background(self, text: str, voice: str = "default"):
+        """Plays a transmission in the given voice without blocking the caller; .speaking is True meanwhile."""
         def play():
             try:
-                if not self.app.tts.speak(text) and self.app.tts.enabled:
+                if not self.app.tts.speak(text, voice) and self.app.tts.enabled:
                     self.log(f"[TTS] Readback not played: {self.app.tts.last_error}")
             finally:
                 self.speaking = False

@@ -56,8 +56,33 @@ DEFAULT_AC_COLOR = (0, 255, 0)
 TTS_ENABLED = True
 PIPER_MODEL_DIR = str(ROOT / "piper_models")
 PIPER_MODEL_NAME = "en_US-lessac-medium"
-TTS_OUTPUT_DIR = None
 AUDIO_OUTPUT_DEVICE = None
+TTS_VOICES = {
+    "default": {"model": PIPER_MODEL_NAME}, # fallback
+    "WEST":  {"model": "en_GB-alan-medium"}, # Budapest Control 133.205
+    "EAST":  {"model": "en_GB-cori-medium"}, # Budapest Control 120.380
+    "NORTH": {"model": "en_US-joe-medium"}, # Budapest Control 118.725
+    "LOVV":  {"model": "en_GB-jenny_dioco-medium"}, # Wien Radar
+    "LZBB":  {"model": "en_US-ryan-medium"}, # Bratislava Radar
+    "UKLV":  {"model": "en_GB-northern_english_male-medium"},  # Lviv Radar
+    "LRBB":  {"model": "en_US-amy-medium"}, # Bucharest Radar
+    "LYBA":  {"model": "en_US-john-medium"}, # Beograd Center
+    "LDZO":  {"model": "en_US-kristin-medium"}, # Zagreb Radar
+}
+
+_PILOT_SPEAKERS = {
+    # speaker ids of the multi-speaker models
+    "en_GB-vctk-medium": [3, 17, 88, 81, 97, 79],
+    "en_US-l2arctic-medium": [2, 12, 7, 21, 16, 5],
+}
+
+TTS_PILOT_VOICES = []
+for _model, _ids in _PILOT_SPEAKERS.items():
+    for _sid in _ids:
+        _name = f"pilot_{_model.split('-')[1]}_{_sid}"
+        TTS_VOICES[_name] = {"model": _model, "speaker": _sid}
+        TTS_PILOT_VOICES.append(_name)
+
 
 # Radio channel simulation (applied to the recording before STT)
 RADIO_ENABLED = False
