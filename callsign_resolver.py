@@ -32,6 +32,26 @@ class CallsignMatch:
         return asdict(self)
 
 
+def _split_letter_words(word: str) -> list[str] | None:
+    """
+    A word made of several phonetic-alphabet words written together, split into them
+    ('echopapa' -> ['echo', 'papa'], as Whisper sometimes writes it); None if it is not one.
+    """
+    if word in LETTER_WORDS or not word.isalpha():
+        return None
+    def split(rest: str) -> list[str] | None:
+        if not rest:
+            return []
+        for lw in LETTER_WORDS:
+            if rest.startswith(lw):
+                tail = split(rest[len(lw):])
+                if tail is not None:
+                    return [lw] + tail
+        return None
+    parts = split(word)
+    return parts if parts and len(parts) > 1 else None
+
+
 def compact(text: str) -> str:
     """
     Convert a transcript into a compact form to make a standard format for easier comparison
@@ -39,11 +59,13 @@ def compact(text: str) -> str:
         -remove hypen in case of xray
         -replace everything, which is not a letter, number or space with a space
         - cuts into a list of words
+        - split phonetic words written together ('echopapa' -> 'echo', 'papa')
         - replace number words with digits
         - replace letter words with letters if they are after a digit or another nato word
         - join the list of words into a single string so basically remove all spaces
     """
     words = re.sub(r"[^a-z0-9 ]+", " ", text.lower().replace("x-ray", "xray")).split()
+    words = [part for w in words for part in (_split_letter_words(w) or [w])]
     words = [NUMBER_WORDS.get(w, w) for w in words]
     out = []
     for i, w in enumerate(words):
