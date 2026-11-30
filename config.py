@@ -21,7 +21,7 @@ def _load_key() -> str:
 GROQ_API_KEY = _load_key()
 LLM_MODEL = "qwen/qwen3.8-27b"
 
-# Pilot limits
+# Default pilot limits: for aircraft types without data (see aircraft_limits.py)
 MAX_LEVEL_FT = 45000
 MIN_SPEED_KT = 150
 MAX_SPEED_KT = 350

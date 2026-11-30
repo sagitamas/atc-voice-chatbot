@@ -8,8 +8,8 @@ from datetime import datetime
 import json
 import dash
 import generate_live_scenario
-import config
 from llm_engine import validate_commands
+from aircraft_limits import describe, limits_for
 from dash import ALL, Input, Output, State, callback, ctx, dcc, html, no_update
 from dash.exceptions import PreventUpdate
 from pathlib import Path
@@ -55,8 +55,7 @@ def layout(**_):
                 dcc.Input(id="tr-set-spd", type="number", placeholder="kt", className="target-input"),
                 html.Button("Apply", id="tr-set-apply", className="btn small"),
             ]),
-            html.Div(f"Empty fields are not changed. Limits: up to FL{config.MAX_LEVEL_FT // 100}, "
-                     f"heading 1-360, speed {config.MIN_SPEED_KT}–{config.MAX_SPEED_KT} kt.",
+            html.Div("Empty fields are not changed. The limits depend on the aircraft type (shown above).",
                      id="tr-set-msg", className="hint"),
         ]),
 
@@ -89,6 +88,7 @@ def details(a: dict, highlighted: bool):
     vs_txt, vs_word = vertical(a.get("vs_fpm"))
     dist, brg = distance_bearing(a["lat"], a["lon"])
     t = autopilot_targets(a)
+    lim = limits_for(a.get("type"))
 
     airline = (f"{info['name']} ({info['icao']}) - radio name “{info['telephony']}”" if info["known"]
                else f"{info['icao'] or cs}: airline not in the database - the radio callsign is spelled out")
@@ -120,6 +120,7 @@ def details(a: dict, highlighted: bool):
         ]),
 
         html.H3("Autopilot targets – what the instructions set"),
+        html.Div(f"Limits of the type: {describe(lim)}", className="hint"),
         html.Div(className="tiles", children=[
             tile("Target level", t["alt"], "→ on the way" if t["alt_moving"] else "reached", moving(t["alt_moving"])),
             tile("Target heading", t["hdg"], "→ turning" if t["hdg_moving"] else "reached", moving(t["hdg_moving"])),
@@ -236,7 +237,8 @@ def set_targets(_, __, ___, ____, cs, fl, hdg, spd):
         return "Enter at least one value.", *keep
 
     warnings: list[str] = []
-    commands = validate_commands(wanted, {"ALT", "HDG", "SPD"}, warnings)
+    lim = limits_for((get_session().aircraft(cs) or {}).get("type")) # the selected aircraft's type
+    commands = validate_commands(wanted, {"ALT", "HDG", "SPD"}, warnings, limits=lim)
     if not commands:
         return f"Nothing sent - {'; '.join(warnings)}.", *keep
     sent = get_session().app.bluesky.execute(cs, commands)

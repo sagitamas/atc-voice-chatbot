@@ -1,0 +1,18 @@
+-----------------------------------
+Lufthanse one two charlie, budapest control, how do you read?
+-----------------------------------
+Lufthanse one two charlie, climb to flight level three six zero
+-----------------------------------
+Lufthanse one two charlie, turn right heading one two zero
+-----------------------------------
+Lufthanse one two charlie climb flight level four seven zero (unable)
+-----------------------------------
+Lufthanse one two charlie, increase speed to three six zero knots (unable)
+-----------------------------------
+Lufthanse one two charlie, climb to flight level (< current) -> say again
+-----------------------------------
+Lufthansa one two charlie, turn left heading zero eight zero, climb flight level three nine zero.
+-----------------------------------
+Lufthansa one two charlie, reduce speed to one four zero knots -> unable
+-----------------------------------
+-----------------------------------                 

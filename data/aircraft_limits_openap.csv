@@ -1,0 +1,56 @@
+type,name,max_fl,min_kt,max_kt,source
+A124,(similar to Boeing 747-400),450,155,365,"OpenAP, synonym of B744"
+A19N,Airbus A319neo,410,,350,OpenAP
+A20N,Airbus A320neo,410,,350,OpenAP
+A21N,Airbus A321neo,410,,350,OpenAP
+A306,(similar to Airbus A330-200),410,140,330,"OpenAP, synonym of A332"
+A310,(similar to Airbus A318),410,,350,"OpenAP, synonym of A318"
+A318,Airbus A318,410,,350,OpenAP
+A319,Airbus A319,410,130,350,OpenAP
+A320,Airbus A320,410,140,350,OpenAP
+A321,Airbus A321,410,145,350,OpenAP
+A332,Airbus A330-200,410,140,330,OpenAP
+A333,Airbus A330-300,410,140,330,OpenAP
+A343,Airbus A340-300,410,145,330,OpenAP
+A359,Airbus A350-900,430,,340,OpenAP
+A388,Airbus A380-800,430,140,340,OpenAP
+B37M,Boeing 737 MAX 7,410,,340,OpenAP
+B38M,Boeing 737 MAX 8,410,,340,OpenAP
+B39M,Boeing 737 MAX 9,410,,340,OpenAP
+B3XM,Boeing 737 MAX 10,410,,340,OpenAP
+B733,(similar to Boeing 737-400),410,,340,"OpenAP, synonym of B734"
+B734,Boeing 737-400,410,,340,OpenAP
+B735,(similar to Boeing 737-400),410,,340,"OpenAP, synonym of B734"
+B737,Boeing 737-700,410,135,340,OpenAP
+B738,Boeing 737-800,410,150,340,OpenAP
+B739,Boeing 737-900,410,150,340,OpenAP
+B744,Boeing 747-400,450,155,365,OpenAP
+B748,Boeing 747-8,430,,365,OpenAP
+B752,Boeing 757-200,420,135,350,OpenAP
+B762,(similar to Boeing 767-300),430,145,360,"OpenAP, synonym of B763"
+B763,Boeing 767-300,430,145,360,OpenAP
+B772,Boeing 777-200/200ER,430,,330,OpenAP
+B773,Boeing 777-300,430,,330,OpenAP
+B77L,(similar to Boeing 777-300ER),430,150,330,"OpenAP, synonym of B77W"
+B77W,Boeing 777-300ER,430,150,330,OpenAP
+B788,Boeing 787-8,430,145,,OpenAP
+B789,Boeing 787-9,430,150,,OpenAP
+C25A,(similar to Cessna Citation II),430,,270,"OpenAP, synonym of C550"
+C525,(similar to Cessna Citation II),430,,270,"OpenAP, synonym of C550"
+C550,Cessna Citation II,430,,270,OpenAP
+C56X,(similar to Cessna Citation II),430,,270,"OpenAP, synonym of C550"
+CRJ2,(similar to Embraer ERJ145 (LR)),370,,320,"OpenAP, synonym of E145"
+CRJ9,BOMBARDIER CRJ9,410,,320,OpenAP
+E145,Embraer ERJ145 (LR),370,,320,OpenAP
+E170,Embraer E170,410,,320,OpenAP
+E190,Embraer E190 (LR),410,135,320,OpenAP
+E195,Embraer E195 (LR),410,,320,OpenAP
+E290,(similar to Embraer E190 (LR)),410,135,320,"OpenAP, synonym of E190"
+E75L,Embraer E175 (LR),410,,320,OpenAP
+GL5T,(similar to Gulfstream G650 / 650ER),,,,"OpenAP, synonym of GLF6"
+GLF5,(similar to Gulfstream G650 / 650ER),,,,"OpenAP, synonym of GLF6"
+GLF6,Gulfstream G650 / 650ER,,,,OpenAP
+LJ45,(similar to Gulfstream G650 / 650ER),,,,"OpenAP, synonym of GLF6"
+MD11,(similar to Boeing 777-300),430,,330,"OpenAP, synonym of B773"
+PC24,(similar to Cessna Citation II),430,,270,"OpenAP, synonym of C550"
+SU95,(similar to Embraer E170),410,,320,"OpenAP, synonym of E170"

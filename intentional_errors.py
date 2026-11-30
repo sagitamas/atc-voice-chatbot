@@ -27,7 +27,7 @@ Modes:
 import random
 import re
 
-import config
+from aircraft_limits import limits_for
 from phraseology import DIGIT_WORDS
 
 TYPES = ("wrong_value", "no_reply", "incomplete_readback")
@@ -46,7 +46,7 @@ def _pattern(ctype: str, value: int) -> re.Pattern:
     return re.compile(r"\b" + r"[\s-]+".join(words) + r"\b", re.IGNORECASE)
 
 # The wrong value
-def _wrong(ctype: str, value: int, varied: bool = False) -> int:
+def _wrong(ctype: str, value: int, varied: bool = False, limits: dict | None = None) -> int:
     """
     A plausible wrong value within the limits.
     Forced (varied=False): always the smallest step up. Random (varied=True): step and direction at random.
@@ -55,12 +55,13 @@ def _wrong(ctype: str, value: int, varied: bool = False) -> int:
     sign = random.choice((1, -1)) if varied else 1
     if ctype == "HDG":
         return (value + sign * step - 1) % 360 + 1 # stays within 1..360 (355 + 10 -> 5)
-    low, high = (1000, config.MAX_LEVEL_FT) if ctype == "ALT" else (config.MIN_SPEED_KT, config.MAX_SPEED_KT)
+    lim = limits or limits_for(None) # the aircraft type's limits
+    low, high = (1000, lim["max_alt_ft"]) if ctype == "ALT" else (lim["min_kt"], lim["max_kt"])
     new = value + sign * step
     return new if low <= new <= high else value - sign * step # outside the limits: the other direction
 
 # The three errors
-def wrong_value(out: dict, varied: bool = False) -> dict | None:
+def wrong_value(out: dict, varied: bool = False, limits: dict | None = None) -> dict | None:
     """The first value found in the readback is changed in the readback AND in the command."""
     for i, c in enumerate(out["commands"]):
         if c["type"] not in VALUE_TYPES:
@@ -68,7 +69,7 @@ def wrong_value(out: dict, varied: bool = False) -> dict | None:
         pat = _pattern(c["type"], c["value"])
         if not pat.search(out["tts_text"]):
             continue
-        new = _wrong(c["type"], c["value"], varied)
+        new = _wrong(c["type"], c["value"], varied, limits)
         text = pat.sub(_words(c["type"], new), out["tts_text"], count=1)
         commands = [dict(x) for x in out["commands"]]
         commands[i]["value"] = new
@@ -96,19 +97,19 @@ def incomplete_readback(out: dict) -> dict | None:
     return None
 
 # Choosing and applying an error
-def apply(error_type: str, out: dict, varied: bool = False) -> dict | None:
+def apply(error_type: str, out: dict, varied: bool = False, limits: dict | None = None) -> dict | None:
     """The changed output, or None if this error does not fit this answer."""
     if error_type != "no_reply" and out.get("status") != "ACCEPT":
         return None # a wrong or incomplete readback needs an accepted instruction
     if error_type == "wrong_value":
-        return wrong_value(out, varied)
+        return wrong_value(out, varied, limits)
     if error_type == "no_reply":
         return no_reply(out)
     if error_type == "incomplete_readback":
         return incomplete_readback(out)
     return None
 
-def decide(settings: dict | None, callsign: str, out: dict, last_was_error: bool):
+def decide(settings: dict | None, callsign: str, out: dict, last_was_error: bool, limits: dict | None = None):
     """
     settings (sent by the UI with the transmission): {"next": type | None, "aircraft": callsign | None, "rate": 0..1}
     last_was_error: the previous reply of this aircraft had a deliberate error.
@@ -118,13 +119,13 @@ def decide(settings: dict | None, callsign: str, out: dict, last_was_error: bool
         return None
     forced = settings.get("next")
     if forced and settings.get("aircraft") in (None, "", callsign):
-        new = apply(forced, out)
+        new = apply(forced, out, limits=limits)
         if new is not None:
             return forced, "forced", new
     rate = settings.get("rate") or 0
     if rate > 0 and not last_was_error and random.random() < rate:
         for type_value in random.sample(TYPES, len(TYPES)): # a random type that fits this answer
-            new = apply(type_value, out, varied=True)
+            new = apply(type_value, out, varied=True, limits=limits)
             if new is not None:
                 return type_value, "random", new
     return None

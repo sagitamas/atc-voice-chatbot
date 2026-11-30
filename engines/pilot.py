@@ -20,7 +20,8 @@ from callsign_resolver import resolve_callsign # noqa: E402
 from llm_engine import LLMEngine # noqa: E402
 from phraseology import spoken_callsign, spoken_level # noqa: E402
 from radio.protocol import new_message # noqa: E402
-import intentional_errors
+import intentional_errors # noqa: E402
+from aircraft_limits import limits_for # noqa: E402
 
 
 class PilotEngine:
@@ -64,7 +65,9 @@ class PilotEngine:
         """Applies a intentional pilot error to the validated answer, if one is due."""
         if result.get("error"):
             return # never on top of a real failure
-        choice = intentional_errors.decide(settings, callsign, result["output"], self.last_error.get(callsign, False))
+        limits = limits_for((result.get("state") or {}).get("type")) # wrong values stay within the type's limits
+        choice = intentional_errors.decide(settings, callsign, result["output"], self.last_error.get(callsign, False),
+                                           limits=limits)
         self.last_error[callsign] = choice is not None
         if choice is None:
             return

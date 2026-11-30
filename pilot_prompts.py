@@ -1,7 +1,7 @@
 """
 System prompts for the pilot simulator.
 """
-import config
+from aircraft_limits import describe, limits_for
 from phraseology import digits_to_words, spoken_callsign
 
 
@@ -14,12 +14,14 @@ def _format_state(state: dict) -> str:
         f"- Altitude: {alt} ft (FL{fl:03d})\n"
         f"- Heading: {int(state.get('hdg', 0)):03d} degrees\n"
         f"- Indicated airspeed: {int(state.get('spd_kts', 0))} knots\n"
+        f"- Aircraft type: {state.get('type') or 'unknown'} ({describe(limits_for(state.get('type')))})\n"
         f"- Position: {state.get('lat', '?')} N, {state.get('lon', '?')} E"
     )
 
 def build_pilot_prompt(state: dict) -> str:
     cs = spoken_callsign(state["callsign"])
     readability = digits_to_words(str(int(state.get("readability", 5))))
+    limits = limits_for(state.get("type"))
     return f"""You are the pilot of airline flight {state['callsign']}, flying en route in Hungarian airspace.
 You talk to an air traffic controller (ATC) on the radio. Your job is to respond exactly like a real, professional airline pilot.
 
@@ -43,7 +45,7 @@ HOW TO RESPOND
    "<station>, {cs}, readability {readability}." Status "ACKNOWLEDGE", no commands.
 4. Decide the status:
    - "ACCEPT": the instruction is clear and possible.
-   - "UNABLE": the instruction is clear but not possible (altitude above FL{config.MAX_LEVEL_FT // 100}, speed below {config.MIN_SPEED_KT} or above {config.MAX_SPEED_KT} knots,
+   - "UNABLE": the instruction is clear but not possible (outside the limits of your aircraft type: altitude above FL{limits['max_alt_ft'] // 100}, speed below {limits['min_kt']} or above {limits['max_kt']} knots,
      heading outside 001-360). Say "Unable ..., {cs}".
    - "SAY_AGAIN": the instruction is unclear, is missing a value, or contradicts the aircraft state
      (for example "climb" to a level below your current level). Ask for clarification: "Say again, {cs}".

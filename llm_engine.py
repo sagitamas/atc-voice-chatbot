@@ -5,6 +5,7 @@ import re
 import json
 import time
 import config
+from aircraft_limits import limits_for
 from llm_roles import LLMResult, PilotRole, Role
 from phraseology import to_speech
 
@@ -15,7 +16,7 @@ def extract_json(raw: str) -> dict:
         raise ValueError(f"The answer is not a JSON object: {data}")
     return data
 
-def validate_commands(commands, allowed, warnings: list) -> list:
+def validate_commands(commands, allowed, warnings: list, limits: dict | None = None) -> list:
     """
     Keeps the commands whose type is in `allowed` (the role's command types), the others are dropped with a warning.
     """
@@ -35,7 +36,7 @@ def validate_commands(commands, allowed, warnings: list) -> list:
         if value is None:
             warnings.append(f"Invalid value: {c}")
             continue
-        value = _in_range(ctype, value, warnings)
+        value = _in_range(ctype, value, warnings, limits)
         if value is not None:
             valid.append({"type": ctype, "value": value})
     return valid
@@ -54,18 +55,20 @@ def _frequency(value) -> str | None:
     return f"{m.group(1)}.{m.group(2):0<3}" if m else None
 
 
-def _in_range(ctype: str, value, warnings: list):
-    """The value corrected / checked for its command type, or None (dropped)."""
+def _in_range(ctype: str, value, warnings: list, limits: dict | None = None):
+    """The value corrected / checked for its command type, or None (dropped).
+    limits: the aircraft type's limits (aircraft_limits.limits_for); None = the defaults in config.py."""
+    lim = limits or limits_for(None)
     if ctype == "ALT":
         if value < 1000:
             warnings.append(f"ALT {value} -> interpreted as a flight level: {value * 100}")
             value *= 100
-        ok = 0 <= value <= config.MAX_LEVEL_FT
+        ok = 0 <= value <= lim["max_alt_ft"]
     elif ctype == "HDG":
         value = 360 if value == 0 else value
         ok = 1 <= value <= 360
     elif ctype == "SPD":
-        ok = config.MIN_SPEED_KT <= value <= config.MAX_SPEED_KT
+        ok = lim["min_kt"] <= value <= lim["max_kt"]
     elif ctype == "FREQ":
         ok = True
     else:
@@ -121,12 +124,12 @@ class LLMEngine:
         except Exception as e:
             r.error = f"API error: {e}"
         if r.error is None:
-            self._parse(r, role)
+            self._parse(r, role, role.limits(context))
         r.latency_ms = int((time.perf_counter() - t0) * 1000)
         return role.respond(r, to_speech(r.text) if r.text else "")
 
     @staticmethod
-    def _parse(r: LLMResult, role: Role):
+    def _parse(r: LLMResult, role: Role, limits: dict | None = None):
         """JSON -> text, label, commands, role rules (fills r)."""
         try:
             r.data = extract_json(r.raw)
@@ -137,5 +140,5 @@ class LLMEngine:
             return
         r.text = str(r.data.get(role.text_field) or "").strip()
         r.label = role.check_label(r.data.get(role.label_field), r.warnings)
-        r.commands = validate_commands(r.data.get("commands") or [], role.commands, r.warnings)
+        r.commands = validate_commands(r.data.get("commands") or [], role.commands, r.warnings, limits)
         role.apply_rules(r)

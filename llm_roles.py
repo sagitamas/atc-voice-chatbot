@@ -16,6 +16,7 @@ the commands, make the speakable text - and asks the role only for what differs:
 from dataclasses import asdict, dataclass, field
 from controller_prompts import build_controller_prompt
 from pilot_prompts import build_pilot_prompt
+from aircraft_limits import limits_for
 
 
 @dataclass
@@ -84,6 +85,10 @@ class Role:
     def user_message(self, text: str) -> str:
         return f'{self.user_prefix}: "{text}"'
 
+    def limits(self, context: dict) -> dict | None:
+        """The performance limits the commands are checked against (None = the defaults in config.py)."""
+        return None
+
     # label
     def check_label(self, value, warnings: list) -> str | None:
         """The model's label if it is allowed, else the role's default (with a warning)."""
@@ -114,6 +119,9 @@ class PilotRole(Role):
 
     def build_prompt(self, context: dict):
         return build_pilot_prompt(context)
+
+    def limits(self, context: dict) -> dict:
+        return limits_for(context.get("type")) # the limits of the addressed aircraft's type
 
     def apply_rules(self, result: LLMResult):
         if result.label == "ACCEPT" and not result.commands:
