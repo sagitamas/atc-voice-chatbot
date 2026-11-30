@@ -8,7 +8,9 @@ from datetime import datetime
 import json
 import dash
 import generate_live_scenario
-from dash import ALL, Input, Output, callback, ctx, dcc, html, no_update
+import config
+from llm_engine import validate_commands
+from dash import ALL, Input, Output, State, callback, ctx, dcc, html, no_update
 from dash.exceptions import PreventUpdate
 from pathlib import Path
 from phraseology import airline_info, spoken_callsign
@@ -42,6 +44,20 @@ def layout(**_):
             html.Div(className="card-title-row", children=[
                 html.H2("Selected aircraft details"), html.Span(id="tr-updated", className="hint")]),
             html.Div(id="tr-details", children=placeholder("Select an aircraft above or in the table below.")),
+            # Not inside tr-details: that is rebuilt every 2 s and would clear what is being typed
+            html.Div(className="row set-targets", children=[
+                html.Span("Set new targets:", className="label"),
+                html.Span("Level FL", className="label"),
+                dcc.Input(id="tr-set-fl", type="number", placeholder="FL", className="target-input"),
+                html.Span("Heading", className="label"),
+                dcc.Input(id="tr-set-hdg", type="number", placeholder="°", className="target-input"),
+                html.Span("Speed kt", className="label"),
+                dcc.Input(id="tr-set-spd", type="number", placeholder="kt", className="target-input"),
+                html.Button("Apply", id="tr-set-apply", className="btn small"),
+            ]),
+            html.Div(f"Empty fields are not changed. Limits: up to FL{config.MAX_LEVEL_FT // 100}, "
+                     f"heading 1-360, speed {config.MIN_SPEED_KT}–{config.MAX_SPEED_KT} kt.",
+                     id="tr-set-msg", className="hint"),
         ]),
 
         html.Section(className="card", children=[
@@ -112,6 +128,14 @@ def details(a: dict, highlighted: bool):
         ]),
     ])
 
+def _placeholders(a: dict | None) -> tuple[str, str, str]:
+    """The current autopilot targets, shown greyed out in the empty input fields."""
+    if not a:
+        return "FL", "°", "kt"
+    t = autopilot_targets(a)
+    return t["alt"], t["hdg"], t["spd"] # e.g. "FL360", "100°", "270 kt"
+
+
 def table(traffic: list[dict], selected: str | None):
     head = html.Tr([html.Th(h) for h in
                     ["Callsign", "Radio callsign", "Type", "Level", "Vertical", "HDG", "CAS", "Target", "From LHBP"]])
@@ -168,6 +192,7 @@ def row_click(clicks):
 
 @callback(Output("tr-search", "options"), Output("tr-details", "children"), Output("tr-table", "children"),
           Output("tr-updated", "children"), Output("tr-count", "children"),
+          Output("tr-set-fl", "placeholder"), Output("tr-set-hdg", "placeholder"), Output("tr-set-spd", "placeholder"),
           Input("tr-tick", "n_intervals"), Input("tr-search", "value"))
 def refresh(_, cs):
     """Live data: the dropdown options (only when the traffic changed), details and table."""
@@ -176,7 +201,7 @@ def refresh(_, cs):
     traffic = s.traffic(max_age_s=1.0)
     if traffic is None:
         return (no_update, placeholder("BlueSky is not reachable - is the simulator running?", "error"),
-                "", "simulator offline", "")
+                "", "simulator offline", "", no_update, no_update, no_update)
 
     options = aircraft_options(traffic)
     options_out = options if options != _last_options else no_update
@@ -189,4 +214,37 @@ def refresh(_, cs):
         info = placeholder(f"{cs} has left the simulation.", "error")
     else:
         info = placeholder("Select an aircraft above or in the table below.")
-    return options_out, info, table(traffic, cs), f"live · {datetime.now():%H:%M:%S}", f"{len(traffic)} aircraft"
+    return (options_out, info, table(traffic, cs), f"live · {datetime.now():%H:%M:%S}", f"{len(traffic)} aircraft",
+            *_placeholders(a))
+
+
+@callback(Output("tr-set-msg", "children"),
+          Output("tr-set-fl", "value"), Output("tr-set-hdg", "value"), Output("tr-set-spd", "value"),
+          Input("tr-set-apply", "n_clicks"),
+          Input("tr-set-fl", "n_submit"), Input("tr-set-hdg", "n_submit"), Input("tr-set-spd", "n_submit"),
+          State("tr-search", "value"),
+          State("tr-set-fl", "value"), State("tr-set-hdg", "value"), State("tr-set-spd", "value"),
+          prevent_initial_call=True)
+def set_targets(_, __, ___, ____, cs, fl, hdg, spd):
+    """Instructor: sets the autopilot targets of the selected aircraft directly in BlueSky (not over the radio)."""
+    keep = (no_update, no_update, no_update) # leave the fields as they are (so the values can be corrected)
+    if not cs:
+        return "Select an aircraft first.", *keep
+    alt = fl * 100 if fl is not None and fl < 1000 else fl # FL 360 -> 36000 ft (a value in feet is kept)
+    wanted = [{"type": t, "value": v} for t, v in (("ALT", alt), ("HDG", hdg), ("SPD", spd)) if v is not None]
+    if not wanted:
+        return "Enter at least one value.", *keep
+
+    warnings: list[str] = []
+    commands = validate_commands(wanted, {"ALT", "HDG", "SPD"}, warnings)
+    if not commands:
+        return f"Nothing sent - {'; '.join(warnings)}.", *keep
+    sent = get_session().app.bluesky.execute(cs, commands)
+    if not sent:
+        return "Could not reach BlueSky (is the command_receiver plugin running?).", *keep
+
+    get_session().log(f"[Instructor] {cs}: {'; '.join(sent)}")
+    msg = f"✔ Sent to {cs}: {'; '.join(sent)}"
+    if warnings:
+        msg += f" - not sent: {'; '.join(warnings)}"
+    return msg, None, None, None # clear the fields: the placeholders now show the new targets

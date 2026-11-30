@@ -350,3 +350,7 @@ a { color: var(--primary); }
 .ac-fields { width: 100%; border-collapse: collapse; font-size: 13.5px; }
 .ac-fields td { padding: 3px 0; vertical-align: top; }
 .ac-label { width: 110px; color: var(--muted); }
+
+/* Traffic page: setting the autopilot targets (instructor) */
+.set-targets { flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.set-targets .target-input { width: 90px; }
