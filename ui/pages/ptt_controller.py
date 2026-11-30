@@ -15,7 +15,7 @@ from ui.controls import audio_output_control, model_dropdown, register_voice_cal
 from ui.state import get_session
 from voices import voice_for
 
-dash.register_page(__name__, path="/push-to-talk-controller", name="Push-to-talk controller",
+dash.register_page(__name__, path="/push-to-talk-controller", name="Push-to-talk to controller",
                    title="Push-to-talk to controller - ATC pilot simulator", order=4)
 
 SOURCE = "Push-to-talk ATCO"
