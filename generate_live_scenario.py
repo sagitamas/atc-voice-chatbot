@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from sectors import load_sectors, sector_of
 from zoneinfo import ZoneInfo
+import config
 
 # Configuration
 # Budapest
@@ -93,6 +94,13 @@ def filter_aircraft(aircraft_list):
     # Keep only the highest aircraft (en-route traffic)
     filtered.sort(key=lambda x: x['alt_ft'], reverse=True)
     return filtered[:MAX_AIRCRAFT]
+
+
+def add_demo_aircraft(aircraft_list):
+    """Puts the demo aircraft (config.DEMO_AIRCRAFT) first; a live aircraft with the same callsign is dropped."""
+    demo = [dict(ac) for ac in config.DEMO_AIRCRAFT]
+    demo_callsigns = {ac["callsign"] for ac in demo}
+    return demo + [ac for ac in aircraft_list if ac["callsign"] not in demo_callsigns]
 
 
 def tas_to_cas_kts(tas_kts, alt_ft):
@@ -204,10 +212,12 @@ def main():
         return None
 
     # 2. Filter
-    aircraft = filter_aircraft(raw)
+    aircraft = add_demo_aircraft(filter_aircraft(raw))
     if not aircraft:
         print("[!] No suitable aircraft left after filtering.")
         return None
+    if config.DEMO_AIRCRAFT:
+        print(f"[Demo] Added: {', '.join(ac['callsign'] for ac in config.DEMO_AIRCRAFT)}")
 
     print(f"\n[After filtering] {len(aircraft)} aircraft go into the simulation:")
     for ac in aircraft:

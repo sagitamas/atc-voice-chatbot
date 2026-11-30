@@ -6,10 +6,28 @@ from dash import html
 
 from geo import distance_bearing  # noqa: F401 – re-exported for the pages
 from phraseology import airline_info, spoken_callsign
+import sectors
 
 VS_LEVEL_FPM = 200 # |vertical speed| below this counts as level flight
 STATUS_COLORS = {"ACCEPT": "#3fb950", "UNABLE": "#e3873b", "SAY_AGAIN": "#d29922", "ACKNOWLEDGE": "#4ea1ff"}
+NEIGHBOUR_PALETTE = ["#e07b91", "#b48ead", "#d08770", "#8fbcbb", "#ebcb8b", "#a3be8c"]
 
+def freq_colour(freq: str | None) -> str:
+    """Own sectors: their radar colour; neighbours: a palette colour; unknown frequency: muted grey."""
+    s = sectors.by_frequency(freq)
+    if s is None:
+        return "var(--muted)"
+    if s.get("role", "own") == "own" and s.get("colour"):
+        r, g, b = s["colour"]
+        return f"rgb({r}, {g}, {b})"
+    neighbours = [x for x in sectors.all_sectors() if x.get("role", "own") != "own"]
+    i = next(i for i, x in enumerate(neighbours) if x["frequency"] == freq)
+    return NEIGHBOUR_PALETTE[i % len(NEIGHBOUR_PALETTE)]
+
+def freq_badge(freq: str | None, text: str | None = None):
+    """The frequency as a small coloured badge (text defaults to the frequency itself)."""
+    c = freq_colour(freq)
+    return html.Span(text or freq or "–", className="freq", style={"color": c, "borderColor": c})
 
 # Formatting 
 def fmt_fl(alt_ft) -> str:

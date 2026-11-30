@@ -44,7 +44,8 @@ CONTROLLER_TRAFFIC_NM = 20 # traffic within this distance is shown to the AI con
 CONTROLLER_TRAFFIC_FT = 2000 # and within this many feet vertically
 
 # AI <-> AI traffic
-HANDOVER_LEAD_S = int(os.environ.get("ATC_HANDOVER_LEAD_S", 90))
+HANDOVER_LEAD_S = int(os.environ.get("ATC_HANDOVER_LEAD_S", 60))
+CHECKIN_WINDOW_S = 20
 CONTROLLER_SERVES_NEIGHBOURS = True
 RADAR_INTERVAL_S = 2.0
 
@@ -106,3 +107,13 @@ STT_MIN_LEVEL = 0.005
 STT_MIN_DURATION_S = 0.3
 STT_SAMPLE_RATE = 16000
 STT_SAVE_DIR = None
+
+
+# Demo aircraft: always added to the live scenario (on top of the live traffic), so the
+# presentation has a known callsign and position. Empty list = live traffic only.
+# Position: west of Budapest in the WEST sector, eastbound: EAST sector after ~6 min, Bucharest (LRBB) after ~22 min.
+# spd_kts is ground speed (taken as TAS), converted to CAS like the live aircraft.
+DEMO_AIRCRAFT = [
+    {"callsign": "DLH12C", "type": "A320", "lat": 47.50, "lon": 17.80,
+     "alt_ft": 34000, "hdg": 100, "spd_kts": 450},
+]

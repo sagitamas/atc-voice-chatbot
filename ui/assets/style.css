@@ -339,3 +339,14 @@ a { color: var(--primary); }
         border-top: 1px dashed var(--border); font-family: Consolas, monospace; font-size: 14px; }
 .live-item.moving { color: var(--primary); font-weight: 600; }
 .live-target { font-size: 12.5px; }
+
+.freq { font-family: Consolas, monospace; font-size: 12.5px; padding: 1px 7px;
+        border: 1px solid; border-radius: 10px; white-space: nowrap; }
+
+/* ── Traffic simulation page: one block per simulated aircraft ── */
+.ac-block { border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; margin-bottom: 10px; }
+.ac-block:last-child { margin-bottom: 0; }
+.ac-block-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.ac-fields { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.ac-fields td { padding: 3px 0; vertical-align: top; }
+.ac-label { width: 110px; color: var(--muted); }
