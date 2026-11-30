@@ -221,7 +221,9 @@ def _transcribe(s, wav: bytes, dur: float, model_key: str, entry: dict):
 def _ask_pilot(s, t, entry: dict, opts):
     """Step 2: addressee -> LLM pilot -> command; the readback is played in the background."""
     with s.lock:
-        r = s.app.handle(t.text, execute="exec" in opts, transcript=t)
+        r = s.app.handle(t.text, execute="exec" in opts, transcript=t, intentional_error=s.intentional_error_settings())
+    if r.get("intentional_error"):
+        s.record_intentional_error(r)
     entry["target"], entry["target_cls"], _, method = target_view(r)
     entry["callsign"], entry["executed"] = r.get("callsign"), r["executed"]
     if r.get("callsign"):
@@ -231,7 +233,7 @@ def _ask_pilot(s, t, entry: dict, opts):
         entry["error"] = r.get("error")
         s.log(f"[PTT] No answer: {r.get('error')}")
         return
-    entry.update(status=resp["status"], readback=resp["readback"], error=resp.get("error"))
+    entry.update(status=resp["status"] if resp["readback"] else None, readback=resp["readback"], error=resp.get("error"))
     entry["timing"] += f" · pilot {resp['latency_ms']} ms"
     s.log(f"[PTT] Pilot: {resp['readback']}  [{resp['status']}]"
           + (f"  BlueSky: {'; '.join(r['executed'])}" if r["executed"] else ""))

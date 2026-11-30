@@ -20,41 +20,58 @@ from callsign_resolver import resolve_callsign # noqa: E402
 from llm_engine import LLMEngine # noqa: E402
 from phraseology import spoken_callsign, spoken_level # noqa: E402
 from radio.protocol import new_message # noqa: E402
+import intentional_errors
 
 
 class PilotEngine:
     def __init__(self, bluesky: BlueSkyConnector | None = None, llm: LLMEngine | None = None):
         self.bluesky = bluesky or BlueSkyConnector(config.ZMQ_HOST, config.BS_HOST, config.BS_PORT)
         self.llm = llm or LLMEngine(api_key=config.GROQ_API_KEY, model=config.LLM_MODEL)
+        self.last_error: dict[str, bool] = {} # callsign and its last reply had an intentional error or not
 
-    def answer(self, instruction: str, execute: bool = True, callsign: str | None = None) -> dict:
+    def answer(self, instruction: str, execute: bool = True, callsign: str | None = None, intentional_error: dict | None = None) -> dict:
         """
         One controller instruction, answered by the addressed aircraft's pilot.
         """
-        r = {"callsign": None, "state": None, "response": None, "output": None, "executed": [], "error": None,
+        result = {"callsign": None, "state": None, "response": None, "output": None, "executed": [], "error": None,
              "callsign_source": "resolver" if callsign is None else "given"}
 
         if callsign is None:
-            callsign = self._resolve(instruction, r)
+            callsign = self._resolve(instruction, result)
             if callsign is None:
-                return r
+                return result
         callsign = callsign.upper().strip()
-        r["callsign"] = callsign
+        result["callsign"] = callsign
 
         state = self.bluesky.get_aircraft_state(callsign)
         if not state:
-            r["error"] = f"{callsign} was not found in the simulation (or state_reader is not running)."
-            return r
-        r["state"] = state
+            result["error"] = f"{callsign} was not found in the simulation (or state_reader is not running)."
+            return result
+        result["state"] = state
 
         resp = self.llm.run(state, instruction)
-        r["output"] = resp.output() # JSON: readback, tts_text, status, commands
-        r["response"] = resp.to_dict() # details (raw output, latency, warnings)
+        result["output"] = resp.output() # JSON: readback, tts_text, status, commands
+        result["response"] = resp.to_dict() # details (raw output, latency, warnings)
         if resp.error:
-            r["error"] = resp.error
-        if execute and resp.status == "ACCEPT" and resp.commands:
-            r["executed"] = self.bluesky.execute(callsign, resp.commands)
-        return r
+            result["error"] = resp.error
+        self._deliberate(result, callsign, intentional_error)
+        out = result["output"]
+        if execute and out["status"] == "ACCEPT" and out["commands"]:
+            result["executed"] = self.bluesky.execute(callsign, out["commands"])
+        return result
+    
+    def _deliberate(self, result: dict, callsign: str, settings: dict | None):
+        """Applies a intentional pilot error to the validated answer, if one is due."""
+        if result.get("error"):
+            return # never on top of a real failure
+        choice = intentional_errors.decide(settings, callsign, result["output"], self.last_error.get(callsign, False))
+        self.last_error[callsign] = choice is not None
+        if choice is None:
+            return
+        etype, mode, new = choice
+        result["intentional_error"] = {"type": etype, "mode": mode, "original": result["output"]}
+        result["output"] = new
+        result["response"].update(readback=new["readback"], tts_text=new["tts_text"], commands=new["commands"])
 
     def _resolve(self, instruction: str, r: dict) -> str | None:
         """The callsign resolver step (fills callsign_match / error into r)."""
@@ -140,25 +157,26 @@ class PilotStation:
             return
         self._answer(msg, d, callsign)
 
-    def _answer(self, msg: dict, d: dict, callsign: str | None):
+    def _answer(self, msg: dict, data: dict, callsign: str | None):
         t0 = time.perf_counter()
-        r = self.engine.answer(msg["text"] or "", execute=d.get("execute", True), callsign=callsign)
-        r["engine_ms"] = int((time.perf_counter() - t0) * 1000)
-        out = r.get("output") or {}
-        if r["callsign"] and r["callsign"] in self.human_flown():
+        result = self.engine.answer(msg["text"] or "", execute=data.get("execute", True), callsign=callsign, intentional_error=data.get("intentional_error"))
+        result["engine_ms"] = int((time.perf_counter() - t0) * 1000)
+        out = result.get("output") or {}
+        if result["callsign"] and result["callsign"] in self.human_flown():
             return
         if out.get("readback"):
             self.radio.transmit(msg["freq"], out["readback"], to=msg["from"]["station"], in_reply_to=msg["id"],
-                                data={"result": r, "callsign": r["callsign"]}, role="pilot", station=r["callsign"])
+                                data={"result": result, "callsign": result["callsign"]}, role="pilot", station=result["callsign"])
         else:
             self.radio.publish(new_message("result", "pilot_engine", self.radio.station, freq=msg["freq"],
-                                           in_reply_to=msg["id"], data={"result": r}))
+                                           in_reply_to=msg["id"], data={"result": result}))
         freq = next((c["value"] for c in out.get("commands") or [] if c["type"] == "FREQ"), None)
-        if freq and out.get("status") == "ACCEPT" and r["callsign"] in self.radios:
-            self.tune(r["callsign"], freq)
+        if freq and out.get("status") == "ACCEPT" and result["callsign"] in self.radios:
+            self.tune(result["callsign"], freq)
+        error_tag = f" [intentional {result['intentional_error']['type']}]" if result.get("intentional_error") else ""
         print(f"[{datetime.now():%H:%M:%S}] {msg['freq']} ATC: {msg['text']}\n"
-              f"{'':11}→ {r['callsign'] or 'nobody'}: {out.get('readback') or r.get('error')}  "
-              f"{r['executed'] or ''} ({r['engine_ms']} ms)", flush=True)
+              f"{'':11}→ {result['callsign'] or 'nobody'}: {out.get('readback') or result.get('error')}  "
+              f"{result['executed'] or ''} ({result['engine_ms']} ms){error_tag}", flush=True)
 
     def tune(self, callsign: str, freq: str):
         """Frequency change: tune, and check in with the new unit once in its sector."""

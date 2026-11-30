@@ -116,10 +116,10 @@ class ATCVoiceChatbot:
             self._radio = RadioClient(role="ui", station=f"ui@{socket.gethostname()}", listen_all=True)
         return self._radio
 
-    def _ask_pilot_engine(self, instruction: str, execute: bool) -> dict:
+    def _ask_pilot_engine(self, instruction: str, execute: bool, intentional_error: dict | None = None) -> dict:
         """The instruction goes out on the practice frequency; the pilot engine answers."""
         msg = new_message("transmission", "controller", "Budapest Control", freq=config.PRACTICE_FREQUENCY,
-                          text=instruction, data={"execute": execute})
+                          text=instruction, data={"execute": execute, "intentional_error": intentional_error})
         # No pilot engine heard on the bus -> don't wait the full timeout for an answer that won't come
         online = self.radio.wait_for("pilot_engine", timeout=3.0)
         reply = self.radio.request(msg, timeout=config.ENGINE_TIMEOUT_S if online else 3.0)
@@ -130,7 +130,7 @@ class ATCVoiceChatbot:
         return (reply.get("data") or {}).get("result") or {"callsign": None, "error": "Empty answer from the pilot engine"}
 
     # One instruction
-    def handle(self, instruction: str, execute: bool = True, transcript: Transcript | None = None) -> dict:
+    def handle(self, instruction: str, execute: bool = True, transcript: Transcript | None = None, intentional_error: dict | None = None) -> dict:
         """
         Process one ATC instruction end to end: the pilot engine answers over the radio bus;
         here the aircraft is highlighted, the readback spoken and everything logged.
@@ -148,7 +148,7 @@ class ATCVoiceChatbot:
         if transcript is not None:
             result["stt"] = transcript.to_dict()
 
-        result.update(self._ask_pilot_engine(instruction, execute))
+        result.update(self._ask_pilot_engine(instruction, execute, intentional_error))
 
         if result.get("callsign"):
             self.highlight(result["callsign"], pan=True)

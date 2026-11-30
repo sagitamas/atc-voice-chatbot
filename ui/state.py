@@ -48,6 +48,11 @@ class Session:
         self._ptt_lock = threading.Lock()
         self._radio_ready = False
         self.recent_selected_aircraft: list[str] = []
+        # intentional pilot errors (Instructor page)
+        self.next_error: str | None = None # for the next reply it fits, then cleared
+        self.next_error_aircraft: str | None = None # None = any aircraft
+        self.error_rate = 0.0 # random errors (0..1), stays until changed
+        self.error_log: list[dict] = [] # injected errors, newest first
 
     # Radio bus
     @property
@@ -174,6 +179,23 @@ class Session:
                 self.speaking = False
         self.speaking = True
         threading.Thread(target=play, daemon=True).start()
+        
+    def intentional_error_settings(self) -> dict | None:
+        """Sent with each trainee transmission; the pilot engine decides and applies (intentional_errors.py)."""
+        if not self.next_error and not self.error_rate:
+            return None
+        return {"next": self.next_error, "aircraft": self.next_error_aircraft, "rate": self.error_rate}
+
+    def record_intentional_error(self, result: dict):
+        """A reply came back with a deliberate error: log it for the instructor, clear a forced one."""
+        error = result["intentional_error"]
+        if error["mode"] == "forced":
+            self.next_error = self.next_error_aircraft = None
+        self.error_log.insert(0, {"time": datetime.now().strftime("%H:%M:%S"), "callsign": result.get("callsign"),
+                                  "type": error["type"], "mode": error["mode"], "instruction": result.get("instruction"),
+                                  "original": error["original"].get("readback"),
+                                  "erroneous": (result.get("output") or {}).get("readback") or "(no reply)"})
+        del self.error_log[MAX_RADIO_LOG:]
 
     # Traffic
     def traffic(self, max_age_s: float = TRAFFIC_CACHE_S) -> list[dict] | None:
