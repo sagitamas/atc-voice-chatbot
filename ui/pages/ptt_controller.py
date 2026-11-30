@@ -16,7 +16,7 @@ from ui.state import get_session
 from voices import voice_for
 
 dash.register_page(__name__, path="/push-to-talk-controller", name="Push-to-talk controller",
-                   title="Push-to-talk controller - ATC pilot simulator", order=4)
+                   title="Push-to-talk to controller - ATC pilot simulator", order=4)
 
 SOURCE = "Push-to-talk ATCO"
 READY = "Ready - hold Space (or the button), say your callsign and message, release to transmit."

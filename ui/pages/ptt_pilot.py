@@ -12,7 +12,7 @@ from phraseology import spoken_callsign
 from voices import voice_for
 
 dash.register_page(__name__, path="/push-to-talk", name="Push-to-talk pilot",
-                   title="Push-to-talk pilot - ATC pilot simulator", order=2)
+                   title="Push-to-talk to pilot - ATC pilot simulator", order=2)
 
 READY = "Ready - hold Space (or the button) and speak; release to transmit."
 
