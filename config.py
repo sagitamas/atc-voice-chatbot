@@ -84,6 +84,11 @@ for _model, _ids in _PILOT_SPEAKERS.items():
         TTS_VOICES[_name] = {"model": _model, "speaker": _sid}
         TTS_PILOT_VOICES.append(_name)
 
+# Fixed voices for chosen aircraft (callsign -> a key of TTS_VOICES); the others get one from the pool
+TTS_PILOT_VOICE_OVERRIDES = {
+    "DLH12C": "pilot_vctk_3", # the demo aircraft
+}
+
 
 # Radio channel simulation (applied to the recording before STT)
 RADIO_ENABLED = False
