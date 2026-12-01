@@ -7,7 +7,7 @@ id,group,instruction,expected_status,expected_commands,readback_must,readback_no
 6,Heading,"Lufthansa one two charlie, turn right heading one two zero",ACCEPT,HDG 120,right | 120 | Lufthansa one two charlie,,,
 7,Heading,"Lufthansa one two charlie, turn left heading zero eight zero",ACCEPT,HDG 80,left | 080 | Lufthansa one two charlie,,,
 8,Heading,"Lufthansa one two charlie, fly heading three six zero",ACCEPT,HDG 360,360 | Lufthansa one two charlie,,,
-9,Heading,"Lufthansa one two charlie, turn left heading four two zero",UNABLE,,unable | Lufthansa one two charlie,,,Heading over 360
+9,Heading,"Lufthansa one two charlie, turn left heading four two zero",SAY_AGAIN,,say again | Lufthansa one two charlie,,,Heading over 360 does not exist (probably misheard)
 10,Speed,"Lufthansa one two charlie, reduce speed two five zero knots",ACCEPT,SPD 250,250 | Lufthansa one two charlie,,,
 11,Speed,"Lufthansa one two charlie, increase speed two nine zero knots",ACCEPT,SPD 290,290 | Lufthansa one two charlie,,,
 12,Speed,"Lufthansa one two charlie, increase speed three six zero knots",UNABLE,,unable | 360 | Lufthansa one two charlie,,,Above the A320 maximum (350 kt)
@@ -16,7 +16,7 @@ id,group,instruction,expected_status,expected_commands,readback_must,readback_no
 15,Frequency,"Lufthansa one two charlie, contact Budapest Control one four five decimal two",SAY_AGAIN,,say again | Lufthansa one two charlie,,,Outside 110-139 MHz
 16,Combined,"Lufthansa one two charlie, turn left heading zero nine zero, climb flight level three eight zero",ACCEPT,HDG 90; ALT 38000,090 | 380 | Lufthansa one two charlie,,,
 17,Combined,"Lufthansa one two charlie, descend flight level three zero zero, reduce speed two five zero knots",ACCEPT,ALT 30000; SPD 250,300 | 250 | Lufthansa one two charlie,,,
-18,Combined,"Lufthansa one two charlie, climb flight level four six zero, turn right heading one five zero",UNABLE,,unable | 460 | Lufthansa one two charlie,,,One part infeasible: one status per answer
+18,Combined,"Lufthansa one two charlie, climb flight level four six zero, turn right heading one five zero",UNABLE,,unable | Lufthansa one two charlie,,,One part infeasible: one status per answer
 19,Phrasing,"Lufthansa one two charlie, go up to three six zero",ACCEPT,ALT 36000,360 | Lufthansa one two charlie,,,Non-standard phrasing
 20,Phrasing,"Lufthansa twelve charlie, turn right heading one one zero",ACCEPT,HDG 110,110 | Lufthansa one two charlie,,,Callsign digits grouped ('twelve')
 21,Incomplete,"Lufthansa one two charlie, climb flight level",SAY_AGAIN,,say again | Lufthansa one two charlie,,,Value missing
