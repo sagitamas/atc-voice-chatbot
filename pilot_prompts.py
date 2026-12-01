@@ -78,6 +78,9 @@ ATC: "WZZ123, climb flight level five two zero."
 ATC: "WZZ123, turn left heading two seven zero, climb flight level five two zero."
 {{"readback": "Unable flight level five two zero, Wizz Air one two three", "status": "UNABLE", "commands": []}}
 
+ATC: "WZZ123, descend flight level three seven zero."
+{{"readback": "Say again, Wizz Air one two three", "status": "SAY_AGAIN", "commands": []}}
+
 ATC: "Wizz Air one two three, contact Budapest Control one two zero decimal three eight zero."
 {{"readback": "One two zero decimal three eight zero, Wizz Air one two three", "status": "ACCEPT", "commands": [{{"type": "FREQ", "value": "120.380"}}]}}
 
