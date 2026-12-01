@@ -124,6 +124,16 @@ class PilotRole(Role):
         return limits_for(context.get("type")) # the limits of the addressed aircraft's type
 
     def apply_rules(self, result: LLMResult):
+        given = [c for c in result.data.get("commands") or [] if isinstance(c, dict)]
+        dropped = len(given) > len(result.commands) # the validation rejected at least one command
+        freq_dropped = (any(str(c.get("type", "")).upper() == "FREQ" for c in given)
+                        and not any(c["type"] == "FREQ" for c in result.commands))
+        # an accepted instruction with a rejected value is neither flown nor accepted (all or nothing):
+        # a rejected frequency -> SAY_AGAIN (probably misheard), a rejected level/heading/speed -> UNABLE
+        if result.label == "ACCEPT" and dropped:
+            result.label = "SAY_AGAIN" if freq_dropped else "UNABLE"
+            result.warnings.append(f"ACCEPT, but the validation rejected a command -> {result.label}")
+            result.commands = []
         if result.label == "ACCEPT" and not result.commands:
             result.warnings.append("ACCEPT, but no valid command")
         if result.label != "ACCEPT" and result.commands:
