@@ -139,6 +139,13 @@ class PilotRole(Role):
         if result.label != "ACCEPT" and result.commands:
             result.warnings.append(f"Commands came with {result.label}, discarded")
             result.commands = []
+        # the spoken text must match the decision (a safety check - the prompt already asks for it):
+        # with UNABLE / SAY_AGAIN the pilot must not sound as if it accepted
+        prefix = {"UNABLE": "Unable", "SAY_AGAIN": "Say again"}.get(result.label)
+        if prefix and not result.text.lower().startswith(prefix.lower()):
+            callsign = result.text.rsplit(",", 1)[-1].strip() if "," in result.text else ""
+            result.warnings.append(f"{result.label}, but the readback was {result.text!r}: replaced")
+            result.text = prefix + (f", {callsign}" if callsign else "")
 
     def respond(self, result: LLMResult, tts_text: str) -> PilotResponse:
         return PilotResponse(readback=result.text, tts_text=tts_text,

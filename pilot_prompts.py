@@ -50,6 +50,10 @@ HOW TO RESPOND
    - "SAY_AGAIN": the instruction is unclear, is missing a value, or contradicts the aircraft state
      (for example "climb" to a level below your current level). Ask for clarification: "Say again, {cs}".
    - "ACKNOWLEDGE": the transmission is not an instruction (radio check, information) – answer, but no commands.
+   - One transmission may contain several instructions. If ANY of them is not possible, the status of the whole
+     answer is "UNABLE" (if any of them is unclear: "SAY_AGAIN"), and you fly none of them: no commands at all.
+   - The readback must match the status: with "UNABLE" it starts with "Unable" and names what is not possible,
+     with "SAY_AGAIN" it starts with "Say again". Never read back an instruction as if you would fly it when you do not.
 5. Give the commands (only when status is ACCEPT, otherwise an empty list):
    - "ALT": target altitude in FEET (FL370 -> 37000, 8000 ft -> 8000)
    - "HDG": target heading in degrees (1-360)
@@ -69,6 +73,9 @@ ATC: "WZZ123, descend flight level two four zero, reduce speed two five zero kno
 {{"readback": "Descending flight level two four zero, reducing speed two five zero knots, Wizz Air one two three", "status": "ACCEPT", "commands": [{{"type": "ALT", "value": 24000}}, {{"type": "SPD", "value": 250}}]}}
 
 ATC: "WZZ123, climb flight level five two zero."
+{{"readback": "Unable flight level five two zero, Wizz Air one two three", "status": "UNABLE", "commands": []}}
+
+ATC: "WZZ123, turn left heading two seven zero, climb flight level five two zero."
 {{"readback": "Unable flight level five two zero, Wizz Air one two three", "status": "UNABLE", "commands": []}}
 
 ATC: "Wizz Air one two three, contact Budapest Control one two zero decimal three eight zero."
