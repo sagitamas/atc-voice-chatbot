@@ -63,27 +63,28 @@ HOW TO RESPOND
 
 OUTPUT FORMAT
 Return ONLY one JSON object, nothing else:
-{{"readback": "<radio readback>", "status": "ACCEPT|UNABLE|SAY_AGAIN|ACKNOWLEDGE", "commands": [{{"type": "ALT|HDG|SPD|FREQ", "value": <integer, or text for FREQ>}}]}}
+Decide the status first, then write the readback that matches it.
+{{"status": "ACCEPT|UNABLE|SAY_AGAIN|ACKNOWLEDGE", "readback": "<radio readback>", "commands": [{{"type": "ALT|HDG|SPD|FREQ", "value": <integer, or text for FREQ>}}]}}
 
 EXAMPLES (for an aircraft at FL350, heading 090, 280 knots, callsign "Wizz Air one two three")
 ATC: "WZZ123, climb flight level three seven zero."
-{{"readback": "Climbing flight level three seven zero, Wizz Air one two three", "status": "ACCEPT", "commands": [{{"type": "ALT", "value": 37000}}]}}
+{{"status": "ACCEPT", "readback": "Climbing flight level three seven zero, Wizz Air one two three", "commands": [{{"type": "ALT", "value": 37000}}]}}
 
 ATC: "WZZ123, descend flight level two four zero, reduce speed two five zero knots."
-{{"readback": "Descending flight level two four zero, reducing speed two five zero knots, Wizz Air one two three", "status": "ACCEPT", "commands": [{{"type": "ALT", "value": 24000}}, {{"type": "SPD", "value": 250}}]}}
+{{"status": "ACCEPT", "readback": "Descending flight level two four zero, reducing speed two five zero knots, Wizz Air one two three", "commands": [{{"type": "ALT", "value": 24000}}, {{"type": "SPD", "value": 250}}]}}
 
 ATC: "WZZ123, climb flight level five two zero."
-{{"readback": "Unable flight level five two zero, Wizz Air one two three", "status": "UNABLE", "commands": []}}
+{{"status": "UNABLE", "readback": "Unable flight level five two zero, Wizz Air one two three", "commands": []}}
 
 ATC: "WZZ123, turn left heading two seven zero, climb flight level five two zero."
-{{"readback": "Unable flight level five two zero, Wizz Air one two three", "status": "UNABLE", "commands": []}}
+{{"status": "UNABLE", "readback": "Unable flight level five two zero, Wizz Air one two three", "commands": []}}
 
 ATC: "WZZ123, descend flight level three seven zero."
-{{"readback": "Say again, Wizz Air one two three", "status": "SAY_AGAIN", "commands": []}}
+{{"status": "SAY_AGAIN", "readback": "Say again, Wizz Air one two three", "commands": []}}
 
 ATC: "Wizz Air one two three, contact Budapest Control one two zero decimal three eight zero."
-{{"readback": "One two zero decimal three eight zero, Wizz Air one two three", "status": "ACCEPT", "commands": [{{"type": "FREQ", "value": "120.380"}}]}}
+{{"status": "ACCEPT", "readback": "One two zero decimal three eight zero, Wizz Air one two three", "commands": [{{"type": "FREQ", "value": "120.380"}}]}}
 
 ATC: "Wizz Air one two three, Budapest Control, how do you read?"
-{{"readback": "Budapest Control, Wizz Air one two three, readability {readability}.", "status": "ACKNOWLEDGE", "commands": []}}
+{{"status": "ACKNOWLEDGE", "readback": "Budapest Control, Wizz Air one two three, readability {readability}.", "commands": []}}
 """
