@@ -169,11 +169,12 @@ class Session:
         log.insert(0, entry)
         del log[MAX_RADIO_LOG:]
 
-    def speak_in_background(self, text: str, voice: str = "default"):
-        """Plays a transmission in the given voice without blocking the caller; .speaking is True meanwhile."""
+    def speak_in_background(self, text: str, voice: str = "default", t0: float | None = None):
+        """Plays a transmission in the given voice without blocking the caller; .speaking is True meanwhile.
+        t0: end of the trainee's transmission (time.perf_counter()), for the end-to-end time in logs/tts.jsonl."""
         def play():
             try:
-                if not self.app.tts.speak(text, voice) and self.app.tts.enabled:
+                if not self.app.tts.speak(text, voice, t0=t0) and self.app.tts.enabled:
                     self.log(f"[TTS] Readback not played: {self.app.tts.last_error}")
             finally:
                 self.speaking = False

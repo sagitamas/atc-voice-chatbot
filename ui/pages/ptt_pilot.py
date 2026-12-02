@@ -1,6 +1,7 @@
 """
 push to talk pilot page: you are the pilot, the pseudo-controller answers
 """
+import time
 from datetime import datetime
 import dash
 from dash import Input, Output, State, callback, dcc, html, ctx, html, ALL
@@ -185,6 +186,7 @@ def ptt_down(data):
           prevent_initial_call=True)
 def ptt_up(data, model_key, opts):
     """Space / button released: stop recording, then transcript -> pilot -> readback + command."""
+    t0 = time.perf_counter() # end of the transmission: the start of the end-to-end time (logs/tts.jsonl)
     s = get_session()
     opts = opts or []
     recording = s.ptt_stop((data or {}).get("seq", 0))
@@ -197,7 +199,7 @@ def ptt_up(data, model_key, opts):
              "executed": [], "error": None, "timing": ""}
     t = _transcribe(s, wav, dur, model_key, entry)
     if t is not None:
-        _ask_pilot(s, t, entry, opts)
+        _ask_pilot(s, t, entry, opts, t0)
     if entry["callsign"]:
         s.selected = entry["callsign"]
     s.add_exchange(entry)
@@ -218,7 +220,7 @@ def _transcribe(s, wav: bytes, dur: float, model_key: str, entry: dict):
     return t
 
 
-def _ask_pilot(s, t, entry: dict, opts):
+def _ask_pilot(s, t, entry: dict, opts, t0: float | None = None):
     """Step 2: addressee -> LLM pilot -> command; the readback is played in the background."""
     with s.lock:
         r = s.app.handle(t.text, execute="exec" in opts, transcript=t, intentional_error=s.intentional_error_settings())
@@ -239,7 +241,7 @@ def _ask_pilot(s, t, entry: dict, opts):
           + (f"  BlueSky: {'; '.join(r['executed'])}" if r["executed"] else ""))
     tts_text = (r.get("output") or {}).get("tts_text")
     if "tts" in opts and tts_text:
-        s.speak_in_background(tts_text, voice_for("pilot", r.get("callsign")))
+        s.speak_in_background(tts_text, voice_for("pilot", r.get("callsign")), t0=t0)
 
 
 @callback(Output("ptt-log", "children", allow_duplicate=True), Output("ptt-last", "children", allow_duplicate=True),
