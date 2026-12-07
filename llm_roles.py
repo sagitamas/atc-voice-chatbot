@@ -107,6 +107,14 @@ class Role:
         raise NotImplementedError
 
 
+def _in_heading_range(value) -> bool:
+    """True if the value is a heading that exists (1-360 degrees)."""
+    try:
+        return 1 <= float(value) <= 360
+    except (TypeError, ValueError):
+        return False
+
+
 class PilotRole(Role):
     """The AI pilot: always answers; commands only when it accepts."""
     name = "pilot"
@@ -126,12 +134,16 @@ class PilotRole(Role):
     def apply_rules(self, result: LLMResult):
         given = [c for c in result.data.get("commands") or [] if isinstance(c, dict)]
         dropped = len(given) > len(result.commands) # the validation rejected at least one command
+        # a value that does not exist at all - a frequency the validation rejected, or a heading outside 001-360 -
+        # is probably misheard: the pilot asks again (as the prompt says for a heading of 420)
         freq_dropped = (any(str(c.get("type", "")).upper() == "FREQ" for c in given)
                         and not any(c["type"] == "FREQ" for c in result.commands))
+        heading_invalid = any(str(c.get("type", "")).upper() == "HDG" and not _in_heading_range(c.get("value"))
+                              for c in given)
         # an accepted instruction with a rejected value is neither flown nor accepted (all or nothing):
-        # a rejected frequency -> SAY_AGAIN (probably misheard), a rejected level/heading/speed -> UNABLE
+        # a non-existent value -> SAY_AGAIN, a level/speed outside the aircraft's limits -> UNABLE
         if result.label == "ACCEPT" and dropped:
-            result.label = "SAY_AGAIN" if freq_dropped else "UNABLE"
+            result.label = "SAY_AGAIN" if (freq_dropped or heading_invalid) else "UNABLE"
             result.warnings.append(f"ACCEPT, but the validation rejected a command -> {result.label}")
             result.commands = []
         if result.label == "ACCEPT" and not result.commands:

@@ -15,4 +15,3 @@ Lufthansa one two charlie, turn left heading zero eight zero, climb flight level
 -----------------------------------
 Lufthansa one two charlie, reduce speed to one four zero knots -> unable
 -----------------------------------
------------------------------------                 

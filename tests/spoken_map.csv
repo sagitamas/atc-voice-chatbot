@@ -1,0 +1,57 @@
+time,case,attempt,use,reference,note
+2026-12-02T19:02:16,1,1,yes,,"callsign heard as ""Wantu"" - no reply"
+2026-12-02T19:02:25,1,2,yes,,
+2026-12-02T19:02:37,2,1,yes,,"callsign heard as ""vantú"" - no reply"
+2026-12-02T19:02:44,2,2,yes,,
+2026-12-02T19:02:57,3,1,yes,,
+2026-12-02T19:03:27,4,1,yes,,
+2026-12-02T19:03:11,5,1,yes,,spoken before case 4
+2026-12-02T19:03:39,6,1,yes,,
+2026-12-02T19:03:51,7,1,yes,,
+2026-12-02T19:04:05,8,1,yes,,
+2026-12-02T19:05:40,9,1,yes,,"model accepted, the old rule turned the rejected heading into UNABLE"
+2026-12-02T19:32:57,9,2,yes,"Lufthansa one two charlie, turn right heading four two zero","retested after the rule fix (heading outside 001-360 -> SAY_AGAIN); ""right"" spoken instead of ""left"""
+2026-12-02T19:06:17,10,1,yes,,"callsign heard as ""Van Tu Csali"" - no reply"
+2026-12-02T19:06:53,10,2,yes,,"callsign heard as ""Van Tujt"" - no reply"
+2026-12-02T19:07:00,10,3,yes,,"value heard as ""two five zero nine"" - say again"
+2026-12-02T19:07:10,10,4,yes,,"callsign heard as ""Van Tuchali"" - no reply"
+2026-12-02T19:07:23,10,5,yes,,
+2026-12-02T19:07:36,11,1,yes,,
+2026-12-02T19:07:52,12,1,yes,,"callsign heard as ""vantú"" - no reply"
+2026-12-02T19:08:02,12,2,yes,,
+2026-12-02T19:08:15,13,1,yes,,"""reduce speed"" heard as ""radio speed"" - say again"
+2026-12-02T19:08:37,13,2,yes,,
+2026-12-02T19:08:52,14,1,yes,,
+2026-12-02T19:09:02,15,1,yes,,
+2026-12-02T19:09:13,16,1,yes,,
+2026-12-02T19:09:37,17,1,yes,,
+2026-12-02T19:09:54,18,1,yes,,"callsign heard as ""one to Charlie"" - no reply"
+2026-12-02T19:10:04,18,2,yes,,
+2026-12-02T19:10:22,19,1,yes,,"callsign heard as ""want to Charlie"" - no reply"
+2026-12-02T19:10:27,19,2,yes,,"callsign heard as ""want to Charlie"" - no reply"
+2026-12-02T19:10:35,19,3,yes,,"callsign heard as ""Van Tu, Charlie"" - no reply"
+2026-12-02T19:10:41,19,4,yes,,
+2026-12-02T19:10:54,20,1,yes,,"""twelve"" heard as ""Twelf"" - no reply"
+2026-12-02T19:11:03,20,2,yes,,"""twelve"" heard as ""Tvalf"" - no reply"
+2026-12-02T19:11:10,20,3,yes,,"""Lufthansa"" heard as ""Sansa"" - no reply"
+2026-12-02T19:11:15,20,4,yes,,"heard as ""Lufthansa, One Earth."" (cut off?) - no reply"
+2026-12-02T19:11:22,20,5,yes,,"""Lufthansa"" heard as ""Flúftansa"" - no reply"
+2026-12-02T19:11:33,20,6,yes,,"""twelve"" written as a word - not resolved, no reply"
+2026-12-02T19:12:18,20,7,yes,,"""twelve"" heard as ""Tváv"" - no reply"
+2026-12-02T19:12:27,20,8,yes,,"""Lufthansa"" heard as ""Tanza"" - no reply"
+2026-12-02T19:12:35,20,9,yes,,"""twelve"" written as ""12"" - resolved"
+2026-12-02T19:13:42,21,1,yes,,garbled transcript - no reply
+2026-12-02T19:13:49,21,2,yes,,"callsign heard as ""want to Charlie"" - no reply"
+2026-12-02T19:13:58,21,3,yes,,garbled transcript - no reply
+2026-12-02T19:14:05,21,4,yes,,"""Lufthansa"" heard as ""Turns out"" - no reply"
+2026-12-02T19:14:16,21,5,yes,,
+2026-12-02T19:14:31,22,1,yes,,
+2026-12-02T19:14:40,22,2,yes,,
+2026-12-02T19:15:15,23,,stt,,aircraft at FL360 (must be below) - forced error could not apply
+2026-12-02T19:16:16,23,1,yes,,"""Lufthansa"" heard as ""Tóftansa"" - no reply"
+2026-12-02T19:16:22,23,2,yes,,
+2026-12-02T19:16:34,24,1,yes,,
+2026-12-02T19:17:00,25,1,yes,,
+2026-12-02T19:17:09,26,1,yes,,"""Lufthansa"" heard as ""Tóftansa"" - no reply"
+2026-12-02T19:17:16,26,2,yes,,
+2026-12-02T19:17:40,27,1,yes,,
