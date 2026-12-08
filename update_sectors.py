@@ -42,6 +42,7 @@ NEIGHBOURS = {
     "LRBB": {"file": "lr.json", "group": "ACC",  "country": "Romania"},
     "LYBA": {"file": "bk-la-ld-lj-lq-lw-ly.json", "group": "LYBA", "country": "Serbia"},
     "LDZO": {"file": "bk-la-ld-lj-lq-lw-ly.json", "group": "LDZO", "country": "Croatia"},
+    "LJLA": {"file": "bk-la-ld-lj-lq-lw-ly.json", "group": "LJLA", "country": "Slovenia"},
 }
 
 # Local flat projection (nautical miles) for the geometry work

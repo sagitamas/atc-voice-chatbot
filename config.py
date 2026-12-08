@@ -69,6 +69,7 @@ TTS_VOICES = {
     "LRBB":  {"model": "en_US-amy-medium"}, # Bucharest Radar
     "LYBA":  {"model": "en_US-john-medium"}, # Beograd Center
     "LDZO":  {"model": "en_US-kristin-medium"}, # Zagreb Radar
+    "LJLA":  {"model": "en_US-lessac-medium"}, # Ljubljana Radar
 }
 
 _PILOT_SPEAKERS = {
